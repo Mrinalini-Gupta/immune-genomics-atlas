@@ -16,3 +16,8 @@ validate:
 
 status:
 	git status --short
+
+.PHONY: smoke
+
+smoke:
+	bash scripts/bash/run_workflow_smoke_tests.sh

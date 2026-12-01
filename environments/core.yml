@@ -1,0 +1,13 @@
+name: iga-core
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  - python=3.11.18
+  - openjdk=21.0.13.1
+  - nextflow=26.04.6
+  - pip=26.2.2
+  - pytest=9.2.0

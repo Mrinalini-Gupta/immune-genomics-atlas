@@ -199,3 +199,19 @@ profile configuration and selected data protection rules.
 
 Scientific workflow execution will be introduced
 in subsequent development milestones.
+
+## Computational Environments and Workflow Tests
+
+- [Environment documentation](docs/computational-environments.md)
+- [Core environment](environments/core.yml)
+- [Snakemake environment](environments/snakemake.yml)
+- [Nextflow smoke test](workflows/nextflow/smoke/main.nf)
+- [Snakemake smoke test](workflows/snakemake/smoke/Snakefile)
+
+After creating the required Conda environments,
+run the automated workflow tests:
+
+    make smoke
+
+The tests use synthetic data and validate computational
+execution rather than biological research hypotheses.

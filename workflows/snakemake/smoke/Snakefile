@@ -1,0 +1,66 @@
+rule all:
+    input:
+        "summary.tsv"
+
+
+rule generate_variants:
+    output:
+        "variants.tsv"
+    threads: 1
+    resources:
+        mem_mb=128
+    shell:
+        """
+        printf 'variant_id\\tchromosome\\tposition\\tp_value\\n' > {output}
+        printf 'sim001\\t1\\t100100\\t0.002\\n' >> {output}
+        printf 'sim002\\t1\\t100200\\t1e-9\\n' >> {output}
+        printf 'sim003\\t2\\t200100\\t0.08\\n' >> {output}
+        printf 'sim004\\t2\\t200200\\t2e-10\\n' >> {output}
+        printf 'sim005\\t3\\t300100\\t0.0001\\n' >> {output}
+        printf 'sim006\\t3\\t300200\\t4e-8\\n' >> {output}
+        """
+
+
+rule filter_significant_variants:
+    input:
+        "variants.tsv"
+    output:
+        "significant_variants.tsv"
+    threads: 1
+    resources:
+        mem_mb=128
+    params:
+        threshold=5e-8
+    shell:
+        """
+        awk -F '\\t' -v threshold={params.threshold} \
+            'NR == 1 || $4 < threshold' \
+            {input} > {output}
+        """
+
+
+rule summarise_variants:
+    input:
+        variants="variants.tsv",
+        significant="significant_variants.tsv"
+    output:
+        "summary.tsv"
+    threads: 1
+    resources:
+        mem_mb=128
+    run:
+        from pathlib import Path
+
+        total = len(
+            Path(input.variants).read_text().splitlines()
+        ) - 1
+
+        significant = len(
+            Path(input.significant).read_text().splitlines()
+        ) - 1
+
+        Path(output[0]).write_text(
+            "metric\tvalue\n"
+            f"total_variants\t{total}\n"
+            f"significant_variants\t{significant}\n"
+        )
