@@ -106,3 +106,10 @@ _freeze/
 htmlcov/
 dist/
 build/
+
+# Dataset manifest documentation
+!/data/manifests/README.md
+
+# Generated analytical results: deny by default
+/results/*
+!/results/README.md

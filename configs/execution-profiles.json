@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "local_test": {
+      "executor": "local",
+      "cpus": 2,
+      "memory_gb": 4,
+      "max_parallel_jobs": 1,
+      "allow_full_dataset": false
+    },
+    "pilot": {
+      "executor": "remote_linux",
+      "cpus": 8,
+      "memory_gb": 32,
+      "max_parallel_jobs": 2,
+      "allow_full_dataset": false
+    },
+    "production": {
+      "executor": "hpc_or_cloud",
+      "cpus": 32,
+      "memory_gb": 128,
+      "max_parallel_jobs": 4,
+      "allow_full_dataset": true
+    }
+  }
+}

@@ -173,3 +173,29 @@ consent conditions and data access agreements.
 
 See [CHANGELOG.md](CHANGELOG.md) for development milestones
 and software release information.
+
+## Software Architecture
+
+The project separates raw sequencing workflows from
+downstream statistical and multi-omics analysis.
+
+- [Architecture documentation](docs/architecture.md)
+- [Execution profiles](configs/execution-profiles.json)
+- [Nextflow workflows](workflows/nextflow/)
+- [Snakemake workflows](workflows/snakemake/)
+- [Python analytical modules](src/python/)
+- [R analytical modules](src/R/)
+
+### Repository validation
+
+Run the following command from the repository root:
+
+```bash
+make validate
+```
+
+This validates the repository foundation, execution
+profile configuration and selected data protection rules.
+
+Scientific workflow execution will be introduced
+in subsequent development milestones.

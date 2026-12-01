@@ -19,9 +19,14 @@ formal software releases.
 - MIT software licence.
 - Citation File Format metadata.
 
+- Modular software architecture.
+- Provisional local, pilot and production execution profiles.
+- Automated repository foundation validation.
+- Makefile command interface.
+- Additional generated-result protection rules.
+
 ### Planned
 
-- Modular repository architecture.
 - Reproducible Python and R environments.
 - Nextflow DSL2 workflow infrastructure.
 - Snakemake workflow infrastructure.

@@ -1,0 +1,18 @@
+.DEFAULT_GOAL := help
+
+PYTHON ?= python3
+
+.PHONY: help validate status
+
+help:
+	@echo "ImmuneGenomics Atlas"
+	@echo ""
+	@echo "Available commands:"
+	@echo "  make validate  Validate repository architecture"
+	@echo "  make status    Display Git repository status"
+
+validate:
+	$(PYTHON) scripts/validate_repository.py
+
+status:
+	git status --short
