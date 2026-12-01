@@ -264,3 +264,14 @@ The environment includes pinned dependencies, an explicit
 platform lockfile and automated functional smoke tests.
 
 See the [genetics environment](environments/genetics.md).
+
+## Exact Computational Environment Locks
+
+All four Conda environments have explicit Apple Silicon
+platform lockfiles. The statistical genomics environment
+is managed separately through renv.
+
+See [environment locks](environments/locks/README.md).
+
+Run `make validate-locks` to check installed package
+builds against the recorded Conda locks.

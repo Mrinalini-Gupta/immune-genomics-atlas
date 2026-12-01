@@ -30,3 +30,7 @@ qc-smoke:
 .PHONY: genetics-smoke
 genetics-smoke:
 	bash scripts/bash/run_genetics_smoke.sh
+
+.PHONY: validate-locks
+validate-locks:
+	python3 tests/validate_environment_locks.py

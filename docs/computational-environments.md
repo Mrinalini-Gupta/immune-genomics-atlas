@@ -118,3 +118,14 @@ See [genomic infrastructure](../environments/genetics.md)
 for installation, exact platform locking and validation.
 
 The functional test can be executed with `make genetics-smoke`.
+
+## Exact platform locking
+
+All four Conda environments have validated explicit
+osx-arm64 lockfiles containing exact package builds
+and repository checksums.
+
+See [platform lockfiles](../environments/locks/README.md).
+
+Independent restoration and Linux/HPC validation
+remain outstanding.

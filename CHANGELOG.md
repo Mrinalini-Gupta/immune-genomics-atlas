@@ -53,6 +53,10 @@ formal software releases.
 - Automated alignment and variant processing smoke tests.
 - Independent genotype allele-count verification.
 
+- Exact platform locks for all four Conda environments.
+- Automated installed-package and lockfile validation.
+- Integrated computational workflow regression checks.
+
 ### Planned
 
 - Reproducible Python and R environments.
