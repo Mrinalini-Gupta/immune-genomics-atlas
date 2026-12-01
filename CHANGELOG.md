@@ -40,6 +40,13 @@ formal software releases.
 - Cache-assisted restoration into a separate project library.
 - Functional genomic interval and Bioconductor validation.
 
+- Synthetic RNA-seq experiment with 2,000 genes and 12 samples.
+- DESeq2, edgeR and limma-voom differential expression.
+- Independent statistical regression validation in Python.
+- Fixed-seed simulation reproducibility checks.
+- PCA, volcano, MA, heatmap and performance visualisations.
+- Scientific warning capture and analysis provenance.
+
 ### Planned
 
 - Reproducible Python and R environments.

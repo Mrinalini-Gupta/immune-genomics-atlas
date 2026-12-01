@@ -243,3 +243,13 @@ manifest and a validated 70-package renv lockfile.
 
 See the [statistical genomics environment](environments/r/README.md)
 for restoration instructions and validation details.
+
+## Synthetic RNA-seq Validation
+
+A controlled transcriptomics experiment compares DESeq2,
+edgeR and limma-voom against known simulation ground truth.
+
+The module includes independent numerical validation,
+fixed-seed reproducibility checks and scientific plots.
+
+See the [transcriptomics module](src/R/transcriptomics/README.md).
