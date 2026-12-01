@@ -26,3 +26,7 @@ smoke:
 
 qc-smoke:
 	bash scripts/bash/run_ngs_qc_test.sh
+
+.PHONY: genetics-smoke
+genetics-smoke:
+	bash scripts/bash/run_genetics_smoke.sh

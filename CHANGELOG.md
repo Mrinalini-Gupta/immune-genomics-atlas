@@ -47,6 +47,12 @@ formal software releases.
 - PCA, volcano, MA, heatmap and performance visualisations.
 - Scientific warning capture and analysis provenance.
 
+- Native ARM64 genomic command-line environment.
+- Pinned SAMtools, BCFtools, HTSlib, BEDTools and PLINK 2.
+- Explicit macOS ARM64 genetics environment lockfile.
+- Automated alignment and variant processing smoke tests.
+- Independent genotype allele-count verification.
+
 ### Planned
 
 - Reproducible Python and R environments.

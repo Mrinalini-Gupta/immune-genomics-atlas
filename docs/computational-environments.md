@@ -108,3 +108,13 @@ library was successfully validated on Apple Silicon.
 See the [R environment documentation](../environments/r/README.md)
 for setup, validation evidence, compiler troubleshooting
 and reproducibility limitations.
+
+## Genomic command-line environment
+
+The `iga-genetics` environment provides SAMtools,
+BCFtools, HTSlib, BEDTools and PLINK 2.
+
+See [genomic infrastructure](../environments/genetics.md)
+for installation, exact platform locking and validation.
+
+The functional test can be executed with `make genetics-smoke`.

@@ -253,3 +253,14 @@ The module includes independent numerical validation,
 fixed-seed reproducibility checks and scientific plots.
 
 See the [transcriptomics module](src/R/transcriptomics/README.md).
+
+## Genomic Command-Line Infrastructure
+
+Native Apple Silicon genomic tools support alignment
+processing, variant filtering, genomic intersections
+and genotype conversion.
+
+The environment includes pinned dependencies, an explicit
+platform lockfile and automated functional smoke tests.
+
+See the [genetics environment](environments/genetics.md).
