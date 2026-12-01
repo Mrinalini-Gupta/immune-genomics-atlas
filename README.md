@@ -133,3 +133,43 @@ Candidate therapeutic targets require further scientific
 and experimental validation.
 
 The project is not intended for clinical decision-making.
+
+## Scientific Research Documentation
+
+- [Research protocol](docs/research/protocol.md)
+- [Statistical analysis plan](docs/research/statistical-analysis-plan.md)
+- [Data governance policy](docs/research/data-governance.md)
+- [Reference database](docs/research/references.bib)
+
+The protocol and analysis plan are prospective development
+documents. Dataset eligibility and methodological assumptions
+will be reviewed before formal scientific analyses.
+
+## Project Author
+
+Mrinalini Gupta
+
+Independent computational genomics research project.
+
+## Citation
+
+If you use ImmuneGenomics Atlas in academic or computational
+research, please cite the repository using the metadata
+provided in [CITATION.cff](CITATION.cff).
+
+Please also cite the original publications and datasets
+used in your analyses.
+
+## Licence
+
+Original project software and documentation are distributed
+under the [MIT License](LICENSE).
+
+Third-party software, research datasets, reference genomes
+and derived data remain subject to their respective licences,
+consent conditions and data access agreements.
+
+## Development History
+
+See [CHANGELOG.md](CHANGELOG.md) for development milestones
+and software release information.

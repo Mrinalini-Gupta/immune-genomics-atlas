@@ -1,0 +1,37 @@
+# Changelog
+
+All notable changes to ImmuneGenomics Atlas will be
+documented in this file.
+
+The project intends to follow semantic versioning for
+formal software releases.
+
+## [Unreleased]
+
+### Added
+
+- Initial Git repository and project documentation.
+- Public GitHub repository.
+- Scientific research protocol.
+- Provisional statistical analysis plan.
+- Data governance and research integrity policy.
+- Scientific reference database.
+- MIT software licence.
+- Citation File Format metadata.
+
+### Planned
+
+- Modular repository architecture.
+- Reproducible Python and R environments.
+- Nextflow DSL2 workflow infrastructure.
+- Snakemake workflow infrastructure.
+- Dataset acquisition and provenance tracking.
+- Automated validation and continuous integration.
+- Initial test datasets and workflow smoke tests.
+
+### Known limitations
+
+- Scientific analyses have not yet been implemented.
+- Dataset access and licensing audits remain pending.
+- Computational environments have not yet been validated.
+- No formal software release has been published.

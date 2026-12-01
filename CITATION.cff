@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "ImmuneGenomics Atlas"
+type: software
+authors:
+  - family-names: Gupta
+    given-names: Mrinalini
+repository-code: "https://github.com/Mrinalini-Gupta/immune-genomics-atlas"
+url: "https://github.com/Mrinalini-Gupta/immune-genomics-atlas"
+license: MIT
+abstract: >-
+  An independent computational genomics research project
+  developing reproducible workflows for statistical genetics,
+  bulk and single-cell transcriptomics, functional genomics,
+  and therapeutic target prioritisation in rheumatoid arthritis.
+keywords:
+  - bioinformatics
+  - computational biology
+  - statistical genetics
+  - multi-omics
+  - rheumatoid arthritis
+  - genome-wide association studies
+  - fine-mapping
+  - colocalisation
+  - Mendelian randomisation
+  - single-cell transcriptomics
+  - Nextflow
+  - Snakemake
+  - reproducible research
+  - therapeutic target discovery
