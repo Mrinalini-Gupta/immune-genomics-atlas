@@ -25,6 +25,14 @@ formal software releases.
 - Makefile command interface.
 - Additional generated-result protection rules.
 
+- Dedicated NGS quality-control environment.
+- Modular Nextflow FastQC and MultiQC pipeline.
+- Workflow-level output publishing.
+- Deterministic synthetic FASTQ fixture generation.
+- Phred encoding regression validation.
+- Automated NGS quality-control smoke test.
+- Execution trace validation and reproducibility testing.
+
 ### Planned
 
 - Reproducible Python and R environments.

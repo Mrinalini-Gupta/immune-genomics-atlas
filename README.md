@@ -215,3 +215,19 @@ run the automated workflow tests:
 
 The tests use synthetic data and validate computational
 execution rather than biological research hypotheses.
+
+## Modular NGS Quality Control
+
+The project includes a modular Nextflow workflow
+for FastQC analysis and MultiQC aggregation.
+
+See the [NGS quality-control pipeline documentation](
+workflows/nextflow/ngs-qc/README.md).
+
+After creating the required Conda environments:
+
+    make qc-smoke
+
+The test generates synthetic FASTQ files and verifies
+quality encoding, sequence counts and expected
+FastQC module outcomes.

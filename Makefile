@@ -21,3 +21,8 @@ status:
 
 smoke:
 	bash scripts/bash/run_workflow_smoke_tests.sh
+
+.PHONY: qc-smoke
+
+qc-smoke:
+	bash scripts/bash/run_ngs_qc_test.sh

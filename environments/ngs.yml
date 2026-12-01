@@ -1,0 +1,12 @@
+name: iga-ngs
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  - python=3.12.16
+  - openjdk=21.0.13.1
+  - fastqc=0.12.1
+  - multiqc=1.35
