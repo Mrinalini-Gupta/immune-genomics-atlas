@@ -1,0 +1,108 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+renv/staging/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials/
+secrets/
+
+# Research data: excluded by default
+/data/*
+!/data/manifests/
+/data/manifests/*
+!/data/manifests/*.yaml
+!/data/manifests/*.tsv
+!/data/test_fixtures/
+/data/test_fixtures/*
+!/data/test_fixtures/README.md
+
+# Downloads and temporary storage
+downloads/
+scratch/
+tmp/
+cache/
+
+# Genomic and sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+*.vcf
+*.vcf.gz
+*.bcf
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+
+# Large analytical objects
+*.h5
+*.h5ad
+*.hdf5
+*.rds
+*.RDS
+*.loom
+*.zarr/
+
+# Nextflow
+.nextflow/
+.nextflow.log*
+work/
+
+# Snakemake
+.snakemake/
+
+# Computational outputs
+logs/
+outputs/
+*.log
+
+# Containers
+*.sif
+
+# Quarto
+.quarto/
+_freeze/
+
+# Coverage and builds
+.coverage
+htmlcov/
+dist/
+build/
