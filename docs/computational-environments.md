@@ -94,3 +94,17 @@ hard operating-system memory limits.
 
 No production genomic datasets have been analysed
 as part of these smoke tests.
+
+## Statistical genomics
+
+The isolated R environment is maintained in `environments/r/`.
+
+It uses R 4.6.0, Bioconductor 3.24 and renv, with
+70 verified locked package versions.
+
+A cache-assisted restoration into a separate project
+library was successfully validated on Apple Silicon.
+
+See the [R environment documentation](../environments/r/README.md)
+for setup, validation evidence, compiler troubleshooting
+and reproducibility limitations.

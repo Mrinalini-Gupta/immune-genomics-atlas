@@ -33,6 +33,13 @@ formal software releases.
 - Automated NGS quality-control smoke test.
 - Execution trace validation and reproducibility testing.
 
+- Isolated R 4.6.0 and Bioconductor 3.24 environment.
+- Explicit renv dependency manifest and 70-package lockfile.
+- Bioconductor source repository consistency validation.
+- Documented Apple SDK compilation workaround.
+- Cache-assisted restoration into a separate project library.
+- Functional genomic interval and Bioconductor validation.
+
 ### Planned
 
 - Reproducible Python and R environments.

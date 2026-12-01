@@ -231,3 +231,15 @@ After creating the required Conda environments:
 The test generates synthetic FASTQ files and verifies
 quality encoding, sequence counts and expected
 FastQC module outcomes.
+
+## Statistical Genomics Environment
+
+The project provides an isolated R and Bioconductor
+environment supporting DESeq2, edgeR, limma,
+GenomicRanges and SummarizedExperiment.
+
+The environment includes an explicit dependency
+manifest and a validated 70-package renv lockfile.
+
+See the [statistical genomics environment](environments/r/README.md)
+for restoration instructions and validation details.

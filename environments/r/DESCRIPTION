@@ -1,0 +1,22 @@
+Type: project
+Title: ImmuneGenomics Atlas Statistical Genomics Environment
+Version: 0.0.1
+Description: Explicit dependencies for reproducible statistical
+    genomics and transcriptomics research workflows.
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.6.0)
+Imports:
+    renv,
+    BiocManager,
+    BiocVersion,
+    BiocParallel,
+    SparseArray,
+    DESeq2,
+    edgeR,
+    limma,
+    GenomicRanges,
+    SummarizedExperiment,
+    ggplot2,
+    testthat
