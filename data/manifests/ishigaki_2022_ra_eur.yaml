@@ -1,0 +1,108 @@
+manifest_version: '1.0'
+dataset_id: ishigaki_2022_ra_eur
+accession: GCST90132223
+title: Ishigaki et al. 2022 European-ancestry rheumatoid arthritis GWAS
+publication:
+  first_author: Kazuyoshi Ishigaki
+  year: 2022
+  journal: Nature Genetics
+  doi: 10.1038/s41588-022-01213-w
+  url: https://doi.org/10.1038/s41588-022-01213-w
+source:
+  repository: NHGRI-EBI GWAS Catalog
+  study_url: https://www.ebi.ac.uk/gwas/studies/GCST90132223
+  authors_repository: https://github.com/immunogenomics/RA_GWAS
+study_population:
+  phenotype: rheumatoid arthritis
+  ancestry: European
+  cases: 22350
+  controls: 74823
+  total_participants: 97173
+  cohorts: 25
+data_characteristics:
+  data_type: GWAS summary statistics
+  individual_level_data: false
+  genome_build: GRCh37
+  file_type: pre-GWAS-SSF
+  is_harmonised: false
+  is_sorted: false
+  variant_types:
+  - single nucleotide variants
+  - insertions and deletions
+  columns:
+  - variant_id
+  - chromosome
+  - base_pair_location
+  - effect_allele
+  - other_allele
+  - beta
+  - standard_error
+  - p_value
+  - variant_id_hg19
+  - base_pair_location_grch38
+  allele_frequency_available: false
+  per_variant_sample_size_available: false
+  per_variant_imputation_quality_available: false
+local_storage:
+  directory: data/raw/gwas/ishigaki_2022/GCST90132223
+  raw_data_version_controlled: false
+governance:
+  access: public_download
+  general_terms_reviewed: true
+  terms_review_date: '2026-12-02'
+  catalog_default_license: CC0-1.0 unless otherwise specified
+  dataset_specific_license: unconfirmed
+  terms_url: https://www.ebi.ac.uk/about/terms-of-use/
+  catalog_policy_url: https://www.ebi.ac.uk/gwas/docs/faq/
+  local_technical_qc: permitted_by_project_policy
+  scientific_reuse_status: pending_specific_terms_confirmation
+  redistribution: on_hold
+  commercial_use: on_hold
+  attribution_required_by_project: true
+  reidentification_attempts: prohibited_by_project
+verification:
+  verified_at_utc: '2026-12-02T17:57:33.049696+00:00'
+  data_md5_verified: true
+  metadata_md5_verified: false
+  gzip_integrity_verified: true
+  initial_schema_audit:
+    rows_inspected: 1000
+    valid_rows: 1000
+    rows_requiring_review: 0
+  open_issue: IGA-DATA-001
+  issue_document: docs/research/IGA-DATA-001.md
+files:
+- filename: GCST90132223_buildGRCh37.tsv.gz
+  source_url: https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90132001-GCST90133000/GCST90132223/GCST90132223_buildGRCh37.tsv.gz
+  size_bytes: 323861720
+  md5: 6150b0bc3448467e9112a39cfea16616
+  sha256: bce30ae497edda9201d8a03fd02798f57bd8cede608a5684f83c5f7380510615
+  publisher_md5: 6150b0bc3448467e9112a39cfea16616
+  publisher_md5_verified: true
+- filename: GCST90132223_buildGRCh37.tsv.gz-meta.yaml
+  source_url: https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90132001-GCST90133000/GCST90132223/GCST90132223_buildGRCh37.tsv.gz-meta.yaml
+  size_bytes: 4732
+  md5: 6c548e06b54c83eb5a460d2e9bedca59
+  sha256: ab14faeba62ae392975d6c31c1f8f998cf4a216b7b270051150fcdca3dc9aee3
+  publisher_md5: 8c12725af37f63296c5742a84238bb97
+  publisher_md5_verified: false
+- filename: README.txt
+  source_url: https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90132001-GCST90133000/GCST90132223/README.txt
+  size_bytes: 3904
+  md5: e29768da27faf11b9a120391abde9e86
+  sha256: 0cf4eb62c2c9c50f832378d9162bfdd208b9160de9001ff1dcb2e344cf3a0857
+  publisher_md5: null
+  publisher_md5_verified: null
+- filename: md5sum.txt
+  source_url: https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90132001-GCST90133000/GCST90132223/md5sum.txt
+  size_bytes: 140
+  md5: d902906c410626de746e8d05e075eb0e
+  sha256: 3d9a90c077064d632bf3c55ace18a6ff3a53dd812819d2d60abcaf250c1d1511
+  publisher_md5: null
+  publisher_md5_verified: null
+processing_status:
+  acquisition: verified_with_metadata_exception
+  full_statistical_qc: pending
+  standardisation: pending
+  allele_harmonisation: pending
+  scientific_analysis: not_started
