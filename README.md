@@ -275,3 +275,17 @@ See [environment locks](environments/locks/README.md).
 
 Run `make validate-locks` to check installed package
 builds against the recorded Conda locks.
+
+## Rheumatoid arthritis GWAS pilot
+
+The project includes streaming GWAS quality control,
+reference allele verification, conservative SNP standardisation,
+indexed genomic retrieval, association diagnostics and
+MHC sensitivity analysis.
+
+See [GWAS pilot documentation](docs/gwas-pilot.md)
+for execution instructions and scientific limitations.
+
+Run the synthetic module tests:
+
+    bash scripts/bash/run_gwas_pilot.sh --self-test

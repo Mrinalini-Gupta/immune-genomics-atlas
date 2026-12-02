@@ -72,3 +72,15 @@ formal software releases.
 - Dataset access and licensing audits remain pending.
 - Computational environments have not yet been validated.
 - No formal software release has been published.
+
+## GWAS pilot development — 2026-12-02
+
+- Added seven Python GWAS processing modules.
+- Added R diagnostic and MHC sensitivity visualisations.
+- Validated individual modules on published RA summary statistics.
+- Implemented underflow-safe p-value processing.
+- Added a dataset-specific integrated replay runner.
+- Added scientific documentation and synthetic module tests.
+- Preserved raw data protection and open governance exceptions.
+
+Independent integrated replay remains pending.
