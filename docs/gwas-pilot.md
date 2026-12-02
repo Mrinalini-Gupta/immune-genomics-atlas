@@ -50,10 +50,9 @@ This is a dataset-specific pilot runner. Expected input hashes,
 record counts and selected output statistics are checked against
 the validated local experiment.
 
-The individual processing modules were executed successfully
-on the original dataset. The newly integrated runner requires
-a separate end-to-end replay before being classified as fully
-validated.
+The individual processing modules and integrated runner passed
+real-data execution on Apple Silicon. A fresh same-machine
+end-to-end replay was completed on 2 December 2026.
 
 ## Scientific decisions
 
@@ -101,3 +100,28 @@ to redistribute the original research data.
 - https://www.ebi.ac.uk/gwas/studies/GCST90132223
 - https://www.ebi.ac.uk/gwas/docs/faq/
 - https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/
+
+
+## Integrated reproducibility validation
+
+- Date: 2 December 2026
+- Tested source commit: 958c313
+- Platform: macOS Apple Silicon
+- Wall-clock runtime: 7 minutes 20.643 seconds
+- Original records: 13,297,690
+- Retained unique SNPs: 11,840,928
+- Significant SNPs: 31,944
+- Significant MHC SNPs: 28,526
+- Significant non-MHC SNPs: 3,418
+- Genomic inflation factor: 1.13398352948459
+- MHC-excluded inflation factor: 1.12174100335334
+- All seven diagnostic figures regenerated.
+- Compressed SNP data, index and selected association tables
+  verified byte-identical to the initial execution.
+
+This establishes same-machine end-to-end reproducibility,
+not independent biological replication or cross-platform
+validation.
+
+The metadata checksum and dataset-specific licence
+exceptions remain open.

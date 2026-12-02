@@ -83,4 +83,4 @@ formal software releases.
 - Added scientific documentation and synthetic module tests.
 - Preserved raw data protection and open governance exceptions.
 
-Independent integrated replay remains pending.
+Same-machine integrated replay passed on 2 December 2026. Cross-platform validation remains pending.

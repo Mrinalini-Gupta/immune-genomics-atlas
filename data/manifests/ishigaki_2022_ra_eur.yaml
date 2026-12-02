@@ -107,4 +107,12 @@ processing_status:
   allele_harmonisation: within_study_GRCh37_SNP_reference_verified
   scientific_analysis: local_technical_diagnostics_only
   association_extraction: validated
-  integrated_pipeline_replay: pending
+  integrated_pipeline_replay: validated_same_machine
+reproducibility_validation:
+  date: '2026-12-02'
+  tested_commit: 958c313
+  wall_clock_seconds: 440.643
+  compressed_snp_byte_identity: true
+  index_byte_identity: true
+  association_table_byte_identity: true
+  cross_platform_validation: pending
