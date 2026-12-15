@@ -79,3 +79,17 @@ A standalone integrated reference workflow is still pending.
 
 GWAS governance exceptions remain open.
 LD analysis has not yet started.
+
+## Update: 15 December 2026
+
+Autosomal relatedness screening completed across all
+22 chromosomes. No pair exceeded the 0.0884 threshold.
+All 503 reference individuals retained.
+
+The regional harmonisation and signed LD workflow passed
+same-machine replay and independent correlation checks.
+
+See [Regional LD workflow](ld-regional-workflow.md).
+
+Genome-wide LD construction, cross-platform validation,
+fine-mapping and governance review remain outstanding.
