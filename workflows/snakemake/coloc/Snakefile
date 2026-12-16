@@ -1,0 +1,123 @@
+import json
+from pathlib import Path
+
+ROOT = config["root"]
+RUN = config["out"]
+PY = config["python"]
+RS = config["rscript"]
+LIB = config["r_library"]
+
+PYSRC = ROOT + "/src/python/genetics"
+RSRC = ROOT + "/src/R/genetics"
+
+LOCK = ROOT + "/environments/r-coloc/renv.lock"
+SUSIE_LOCK = ROOT + "/environments/r-susie/renv.lock"
+
+PACKAGE_FILES = [
+    LIB + "/" + name + "/DESCRIPTION"
+    for name in json.loads(
+        Path(LOCK).read_text()
+    )["Packages"]
+]
+
+rule all:
+    input:
+        RUN + "/validation.json"
+
+rule synthetic_validation:
+    input:
+        module=PYSRC + "/coloc_abf.py",
+        script=PYSRC + "/validate_coloc_synthetic.py"
+    output:
+        stats=RUN + "/run1/synthetic_summary_statistics.tsv",
+        hypotheses=RUN + "/run1/hypothesis_validation.tsv",
+        priors=RUN + "/run1/prior_sensitivity.tsv",
+        report=RUN + "/run1/validation_report.json"
+    params:
+        python=PY,
+        dest=RUN + "/run1"
+    threads: 1
+    resources:
+        mem_mb=512
+    log:
+        RUN + "/logs/python_validation.log"
+    shell:
+        "{params.python:q} -B {input.script:q} "
+        "{params.dest:q} > {log:q} 2>&1"
+
+rule conditional_snp_probabilities:
+    input:
+        stats=rules.synthetic_validation.output.stats,
+        module=PYSRC + "/coloc_abf.py",
+        script=PYSRC + "/prepare_coloc_benchmark.py"
+    output:
+        RUN + "/official/python_conditional_h4.tsv"
+    params:
+        python=PY
+    threads: 1
+    resources:
+        mem_mb=512
+    log:
+        RUN + "/logs/conditional_snp.log"
+    shell:
+        "{params.python:q} -B {input.script:q} "
+        "{input.stats:q} {output:q} > {log:q} 2>&1"
+
+rule official_coloc_validation:
+    input:
+        stats=rules.synthetic_validation.output.stats,
+        priors=rules.synthetic_validation.output.priors,
+        conditional=rules.conditional_snp_probabilities.output,
+        script=RSRC + "/compare_official_coloc.R",
+        lock=LOCK,
+        susie_lock=SUSIE_LOCK,
+        packages=PACKAGE_FILES
+    output:
+        posterior=RUN + "/official/official_posterior_comparison.tsv",
+        snps=RUN + "/official/official_snp_comparison.tsv",
+        lock=RUN + "/official/renv.lock",
+        warnings=RUN + "/official/coloc_warnings.txt",
+        session=RUN + "/official/R_session_info.txt"
+    params:
+        root=ROOT,
+        run=RUN,
+        dest=RUN + "/official",
+        library=LIB,
+        rscript=RS
+    threads: 2
+    resources:
+        mem_mb=2048
+    log:
+        RUN + "/logs/official_coloc.log"
+    shell:
+        "cd {params.dest:q}; "
+        "env IGA_ROOT={params.root:q} "
+        "IGA_SYN={params.run:q} "
+        "IGA_OUT={params.dest:q} "
+        "IGA_COLOC_LIBRARY={params.library:q} "
+        "RENV_CONFIG_AUTO_SNAPSHOT=false "
+        "OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 "
+        "VECLIB_MAXIMUM_THREADS=2 "
+        "{params.rscript:q} --vanilla {input.script:q} "
+        "> {log:q} 2>&1"
+
+rule final_validation:
+    input:
+        synthetic=rules.synthetic_validation.output,
+        benchmark=rules.conditional_snp_probabilities.output,
+        official=rules.official_coloc_validation.output,
+        script=PYSRC + "/validate_coloc_workflow.py",
+        lock=LOCK
+    output:
+        RUN + "/validation.json"
+    params:
+        python=PY,
+        run=RUN
+    threads: 1
+    resources:
+        mem_mb=512
+    log:
+        RUN + "/logs/final_validation.log"
+    shell:
+        "{params.python:q} -B {input.script:q} "
+        "{params.run:q} {input.lock:q} > {log:q} 2>&1"
