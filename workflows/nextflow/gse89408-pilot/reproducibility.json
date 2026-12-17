@@ -1,0 +1,101 @@
+{
+  "analysis_track": "two_sample_raw_rnaseq_technical_pilot",
+  "dataset": "GSE89408",
+  "duplicate_aware_sensitivity": {
+    "conservative_TPM_renormalised": false,
+    "conservative_matrix_genes": 77681,
+    "cross_gene_duplicate_relationships": 1133,
+    "full_matrix_genes": 78277,
+    "mapping_sensitivity_experiment_rerun": false,
+    "missing_targets_explained": 1305,
+    "missing_transcript_targets": 1305,
+    "potentially_affected_reference_genes": 1043,
+    "represented_genes_excluded": 596,
+    "retained_fragment_percent_range": [
+      99.061394,
+      99.44345
+    ],
+    "retained_gene_percent": 99.238601,
+    "technical_pilot_samples": 2,
+    "unexplained_targets": 0
+  },
+  "expression_reproducibility": {
+    "byte_identical_outputs": 12,
+    "compared_outputs": 12,
+    "output_hashes_independently_rechecked": true,
+    "rds_content_equal": true,
+    "same_machine_replay": true,
+    "text_outputs_byte_identical": true
+  },
+  "historical_input_and_output_verification": {
+    "affected_gene_list_verified": true,
+    "expression_checksums_verified": 15,
+    "index_checksums_verified": 20,
+    "large_inputs_rehashed_in_prior_replay": true,
+    "large_inputs_rehashed_in_release_audit": false,
+    "metadata_checksums_verified": 6,
+    "publisher_fastq_md5_checks": 4,
+    "quantification_checksums_verified": 42,
+    "raw_fastq_files_verified": 4,
+    "raw_qc_checksums_verified": 38,
+    "reference_checksums_verified": 4,
+    "sha256_verification_entries": 174,
+    "source_checksums_verified": 24,
+    "trimming_checksums_verified": 20
+  },
+  "historical_nextflow_execution": {
+    "fresh_nextflow_execution_in_replay": false,
+    "index_tasks": 1,
+    "preprocessing_tasks": 5,
+    "quantification_tasks": 2,
+    "raw_qc_tasks": 3,
+    "successful_trace_records_verified": true,
+    "total_tasks": 11
+  },
+  "limitations": {
+    "biological_inference": false,
+    "cross_platform_restore_tested": false,
+    "dataset_specific_rights_confirmation": "not_established",
+    "differential_expression_performed": false,
+    "fresh_end_to_end_replay_verified": false,
+    "independent_biological_replication": false,
+    "mapping_quality_review": "open",
+    "unmapped_read_composition_established": false
+  },
+  "project": "ImmuneGenomics Atlas",
+  "publication_scope": {
+    "aggregate_technical_evidence_only": true,
+    "clinical_metadata_included": false,
+    "dataset_redistribution_authorised": false,
+    "individual_expression_matrices_included": false,
+    "local_absolute_paths_included": false,
+    "raw_sequencing_files_included": false
+  },
+  "reference": {
+    "assembly": "GRCh38.p14",
+    "provider": "GENCODE",
+    "quantified_transcripts": 384354,
+    "reference_transcripts": 385659,
+    "release": 47
+  },
+  "schema_version": "1.0",
+  "separate_statistical_track": {
+    "statistical_models_refitted_in_this_audit": false,
+    "status": "full_statistical_same_machine_replay_passed",
+    "uses_two_sample_raw_pilot_as_cohort_input": false
+  },
+  "software": {
+    "fastp": "0.24.3",
+    "genome_decoys": false,
+    "salmon": "1.10.3",
+    "salmon_index": "sparse_transcriptome_only",
+    "tximport": "1.42.0",
+    "workflow_engine": "Nextflow"
+  },
+  "source_integrity": {
+    "original_analytical_sources": 24,
+    "release_controller_sha256": "ce6f9728d8ff491a075b78b8c391e2e9331a8b1df0754a910f3017aec0887dbd",
+    "source_checksum_manifest_sha256": "e36b5f294eac22f5c0d4f8b2a20fbc856f1473103a5b7de0f9a12a74c2e052ed"
+  },
+  "status": "historical_integrity_and_expression_replay_verified"
+}

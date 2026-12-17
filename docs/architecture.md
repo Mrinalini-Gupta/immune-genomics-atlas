@@ -21,35 +21,54 @@ The architecture prioritises:
 
 Primary responsibility: raw sequencing data processing.
 
-Planned components:
+Implemented components include:
 
-- Input sample sheet validation
-- FASTQ quality assessment
-- Read filtering and trimming
-- Reference genome alignment
-- Gene expression quantification
-- Aggregated quality reporting
+- Synthetic sequencing quality-control workflows.
+- Paired-end FASTQ quality assessment.
+- Aggregated FastQC and MultiQC reporting.
+- fastp read preprocessing.
+- Salmon transcriptome indexing.
+- Paired-end transcript quantification.
+- Historical execution and output validation.
+
+The GSE89408 raw sequencing workflow is documented in
+the [technical pilot guide](../workflows/nextflow/gse89408-pilot/README.md).
+
+Reference-genome alignment, production-scale sequencing
+and portable execution remain future development areas.
 
 ### Snakemake
 
-Primary responsibility: downstream research analysis.
+Primary responsibility: downstream research orchestration.
 
-Planned components:
+Implemented components include:
 
-- GWAS harmonisation
-- Variant quality control
-- Linkage disequilibrium analysis
-- Statistical fine-mapping
-- Molecular QTL integration
-- Colocalisation
-- Mendelian randomisation
-- Transcriptomic analysis
-- Multi-omics evidence integration
+- Synthetic workflow smoke testing.
+- Bulk transcriptomics statistical replay.
+- Differential-expression replay.
+- Annotation and enrichment replay.
+- Integrated pathway evidence validation.
+
+The [statistical transcriptomics workflow](../workflows/snakemake/bulk_transcriptomics/README.md)
+documents the current replay implementation.
+
+Statistical genetics modules also exist as standalone
+Python, R and Bash components.
+
+Complete orchestration of statistical genetics, molecular
+QTL analysis, fine-mapping and multi-omics integration
+remains a separate development objective.
 
 ## 3. Workflow interoperability
 
-Workflow engines will communicate through documented,
-validated file interfaces rather than internal state.
+Workflow components use documented file interfaces
+rather than shared internal state.
+
+The raw RNA-seq and cohort statistical tracks currently
+operate on distinct research inputs.
+
+The two-sample raw sequencing pilot does not feed the
+publisher-supplied cohort differential-expression analysis.
 
 Expected interfaces include:
 
@@ -63,8 +82,11 @@ Expected interfaces include:
 | Gene-level evidence | Parquet |
 | Computational parameters | YAML or JSON |
 
-Each interface will eventually have an explicit schema,
-validation rules and version information.
+Implemented pilots include validated TSV, JSON and RDS
+interfaces, source checksums and checkpoint reports.
+
+Formal versioned schemas across all prospective
+multi-omics interfaces remain future work.
 
 ## 4. Programming responsibilities
 
@@ -135,7 +157,64 @@ computational infrastructure when available.
 
 ## 9. Implementation status
 
-This document describes the intended architecture.
+| Component | Current status |
+|---|---|
+| Repository foundation | Validated |
+| Nextflow and Snakemake smoke tests | Implemented and tested |
+| Modular NGS quality control | Implemented and tested |
+| Synthetic RNA-seq inference | Implemented and validated |
+| GWAS processing pilot | Same-machine replay documented |
+| Raw RNA-seq technical pilot | Historical workflow execution validated |
+| Gene-level expression replay | 12 byte-identical outputs |
+| Statistical cohort replay | 11 stages replayed |
+| Cross-platform restoration | Not established |
+| Fresh raw end-to-end replay | Implemented but untested |
+| Full multi-omics integration | Prospective |
+| Production-scale deployment | Not established |
 
-No analytical workflow is currently implemented
-or scientifically validated.
+## 10. Transcriptomics architecture
+
+```mermaid
+flowchart TD
+    A[Verified FASTQ inputs] --> B[Nextflow QC and trimming]
+    C[GENCODE transcriptome] --> D[Salmon index]
+    B --> E[Transcript quantification]
+    D --> E
+    E --> F[Mapping and duplicate audit]
+    E --> G[tximport aggregation]
+    F --> G
+    G --> H[Full and conservative matrices]
+    H --> I[Expression replay validation]
+
+    J[Publisher cohort matrix] --> K[Cohort and exploratory audit]
+    K --> L[Statistical inference]
+    L --> M[Annotation reconciliation]
+    M --> N[ORA and GSEA]
+    N --> O[Integrated pathway evidence]
+    O --> P[Statistical replay validation]
+```
+
+There is no analytical input connection between the two
+tracks in the current implementation.
+
+They share engineering principles, reference annotation
+resources where applicable, reproducibility standards
+and scientific governance.
+
+## 11. Validation boundaries
+
+Historical task completion and output-integrity checks
+are distinct from fresh analytical execution.
+
+Same-machine replay is distinct from independent
+biological replication and cross-platform reproducibility.
+
+Current real-data workflows require historical local
+checkpoints and compatible environments.
+
+Mapping-quality concerns, historical annotation ambiguity
+and potential cohort confounding remain important
+scientific limitations.
+
+Only permitted software, documentation and reviewed
+aggregate evidence should be prepared for publication.

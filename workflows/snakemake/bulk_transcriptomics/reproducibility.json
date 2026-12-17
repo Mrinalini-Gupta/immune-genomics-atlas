@@ -1,0 +1,17 @@
+{
+  "analysis_stages": 11,
+  "compared_tables": 148,
+  "comparison_modes": {
+    "byte_identical": 147,
+    "reconstructed_and_verified_by_gene_id": 1
+  },
+  "cross_platform_restore_tested": false,
+  "dataset": "GSE89408",
+  "execution_seconds": 240.316061,
+  "fresh_clone_execution_tested": false,
+  "incremental_dry_run_passed": true,
+  "independent_biological_replication": false,
+  "original_validation_sha256": "4277c7341904e996a1cb897f5b2b6ed061dcd33b896f857f1ac1576fc547cb96",
+  "snakemake_jobs": 13,
+  "status": "full_statistical_same_machine_replay_passed"
+}

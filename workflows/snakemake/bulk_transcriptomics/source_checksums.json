@@ -1,0 +1,20 @@
+{
+  "environments/locks/fgsea-osx-arm64.lock.txt": "d9e25e986ccc32aa50caebb31d31e3e1caae595268c535f32336777ad8229f42",
+  "workflows/snakemake/bulk_transcriptomics/build_replay.py": "50ec784b47b8e8dd81598656fdfa0cc8fa89b6317cc0494c77627cc9c2815b7c",
+  "workflows/snakemake/bulk_transcriptomics/scripts/annotation/audit_annotation.py": "dedf7375a948f601831b5d590e43f39aeea06f0103967794276e5edd85116267",
+  "workflows/snakemake/bulk_transcriptomics/scripts/audit/audit_cohort_v2.py": "7106083ea693bf99ff5f7f47b168957140018a0eaab5947d9bc1cc974b0123ef",
+  "workflows/snakemake/bulk_transcriptomics/scripts/deseq2/deseq2_analysis.R": "b193683e672eb01defbd8a789444368fc2157eef07d096a21a069ec8ed7007cb",
+  "workflows/snakemake/bulk_transcriptomics/scripts/eda/cohort_eda.R": "44dc3b221fdc9f969dc9f0499fe4cd37fbb8f727ac1ec6cb7b95dc8621f0c933",
+  "workflows/snakemake/bulk_transcriptomics/scripts/gsea/run_gsea.R": "05832ad62c359cd2b0f79711ab04452418ff011d2c7c62c155117c012e57163e",
+  "workflows/snakemake/bulk_transcriptomics/scripts/gsea/validate_gsea.py": "02740f2e172a88b6960222ecc09cabd3aa0dd1e8dc8d821c64d2b941759cca9e",
+  "workflows/snakemake/bulk_transcriptomics/scripts/historical/reconcile_annotations.py": "8347567f86e7d3773b565f66b21f091484944e4268cbe8f3a2e10881e52bb6de",
+  "workflows/snakemake/bulk_transcriptomics/scripts/integration/integrate_pathways.py": "1a46607b6469a54eb41721a40376edabba5711d3619dc3b63e4682df023189b0",
+  "workflows/snakemake/bulk_transcriptomics/scripts/integration/publication_figures.R": "1da3ba79142f4dcc4766e4f4685904a83853f346b209fa9fe07beff599e10d69",
+  "workflows/snakemake/bulk_transcriptomics/scripts/integration/publication_figures.original.R": "79b10f6e72178d537c85f6fccc9ed5b2bdd4d820e352b9e07c4043b23eab18fa",
+  "workflows/snakemake/bulk_transcriptomics/scripts/integration/validate_integration.py": "d84d13d5d255ca5981dabc58243d7965e7815318f2c377645aa04576f7816cbd",
+  "workflows/snakemake/bulk_transcriptomics/scripts/ora/enrichment.R": "9087097e6cd0028643da6ef2da756835d6ace8aed1f45d5553befc7ee7779f00",
+  "workflows/snakemake/bulk_transcriptomics/scripts/ora/prepare_enrichment.py": "3124330b02abf9d14724f53f08067ac4027ed5683427e3707271c2f05e3ec29e",
+  "workflows/snakemake/bulk_transcriptomics/scripts/primary/edger_primary.R": "9fd6cdd26c1a12f729c6af9c69802d933a539e02e1d8479bfd2b2e9884b97510",
+  "workflows/snakemake/bulk_transcriptomics/scripts/secondary/edger_secondary.R": "c4e63e10fb1c91d281ea83a7366d917cb89b46e304c408d3c582e5cb570ee349",
+  "workflows/snakemake/bulk_transcriptomics/scripts/voom/limma_voom.R": "a5de3317b793414f0c649588d7a94aa4f9d76abc60829a96b9aa24193d04b50b"
+}

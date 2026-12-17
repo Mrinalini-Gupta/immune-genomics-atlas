@@ -19,6 +19,152 @@ The project integrates statistical genetics, bulk RNA sequencing,
 single-cell transcriptomics and functional genomics through
 reproducible and scalable computational workflows.
 
+## Current Implementation Status
+
+ImmuneGenomics Atlas is an independent computational
+genomics research project investigating rheumatoid
+arthritis through statistical genetics, transcriptomics
+and functional genomic evidence integration.
+
+The repository contains implemented research software,
+validated computational pilots and prospective research
+components.
+
+The current release candidate demonstrates:
+
+- Modular Nextflow workflows for raw sequencing analysis.
+- Snakemake-based statistical transcriptomics replay.
+- Streaming GWAS quality control and association diagnostics.
+- Controlled synthetic differential-expression experiments.
+- Explicit computational environment specifications.
+- Source, input and output integrity verification.
+- Scientific sensitivity analyses and reproducibility checks.
+
+Implementation and validation status differ between
+research components. Planned methods listed below are
+not necessarily completed analyses.
+
+## Research and Computational Highlights
+
+### Bulk transcriptomics
+
+The GSE89408 transcriptomics component contains two
+scientifically distinct analytical tracks.
+
+| Metric | Raw sequencing pilot | Statistical cohort |
+|---|---:|---:|
+| Original analytical samples | 2 | 218 |
+| Primary inference samples | Not applicable | 165 |
+| Gene or feature rows | 78,277 | 20,177 tested |
+| Workflow engine | Nextflow | Snakemake |
+| Same-machine reproduction | 12 identical outputs | 148 table comparisons |
+
+The raw sequencing pilot demonstrates technical processing
+and reproducibility. The statistical cohort analysis uses
+a separately obtained publisher-supplied expression matrix.
+
+The two-sample raw pilot was not the source of the
+cohort expression matrix.
+
+### Raw RNA-seq technical validation
+
+- 160,235,418 historical paired-end read pairs.
+- 11 verified historical Nextflow task records.
+- GENCODE v47, GRCh38.p14 reference annotation.
+- FastQC, MultiQC, fastp, Salmon and tximport.
+- 174 historical SHA-256 verification entries.
+- Four publisher FASTQ MD5 checks.
+- 12 byte-identical expression replay outputs.
+- Duplicate-aware expression sensitivity matrices.
+
+Historical Salmon mapping rates of approximately 40.70%
+and 58.27% require further investigation.
+
+Fresh end-to-end replay and cross-platform restoration
+remain untested.
+
+### Statistical cohort analysis
+
+The primary analysis used age- and sex-adjusted edgeR
+quasi-likelihood inference with complementary DESeq2
+and limma-voom sensitivity analyses.
+
+Exploratory analytical results included:
+
+| Result | Count |
+|---|---:|
+| Three-method consensus features | 12,446 |
+| Multi-contrast consensus features | 10,423 |
+| Multi-contrast large-effect features | 4,590 |
+| Historically supported gene mappings | 18,723 |
+| Robust GSEA pathways | 389 |
+| ORA-supported robust pathways | 200 |
+| Leading-edge expression candidates | 1,173 |
+
+Eleven statistical stages were replayed through Snakemake,
+with 148 successful table comparisons.
+
+These candidates and pathway results remain exploratory.
+Agreement across methods is not independent biological
+replication or a validated joint error-control procedure.
+
+No therapeutic target has been clinically validated
+through this analysis.
+
+## Research Software Architecture
+
+```mermaid
+flowchart TD
+    A[External research datasets] --> B[Raw RNA-seq pilot]
+    A --> C[Publisher-supplied cohort matrix]
+    A --> D[GWAS summary statistics]
+    B --> E[Nextflow sequencing workflows]
+    E --> F[Transcript and gene quantification]
+    F --> G[Technical sensitivity and replay]
+    C --> H[Statistical transcriptomics]
+    H --> I[Differential expression]
+    I --> J[Annotation and pathway enrichment]
+    J --> K[Exploratory expression evidence]
+    D --> L[GWAS quality control and diagnostics]
+    K -. Future integration .-> M[Multi-omics evidence integration]
+    L -. Future integration .-> M
+```
+
+The diagram distinguishes implemented analytical tracks
+from prospective cross-omics integration.
+
+## Research Documentation and Reproduction Guides
+
+| Component | Documentation |
+|---|---|
+| Raw RNA-seq methodology | [Scientific methods](docs/raw-rnaseq-pilot.md) |
+| Nextflow technical pilot | [Workflow guide](workflows/nextflow/gse89408-pilot/README.md) |
+| Raw reproducibility evidence | [Validation summary](workflows/nextflow/gse89408-pilot/reproducibility.json) |
+| Statistical transcriptomics | [Cohort analysis](docs/bulk-transcriptomics-pilot.md) |
+| Snakemake statistical replay | [Workflow guide](workflows/snakemake/bulk_transcriptomics/README.md) |
+| Statistical reproducibility | [Validation summary](workflows/snakemake/bulk_transcriptomics/reproducibility.json) |
+| Statistical genetics | [GWAS pilot](docs/gwas-pilot.md) |
+| Software architecture | [Architecture](docs/architecture.md) |
+| Computational environments | [Environment guide](docs/computational-environments.md) |
+| Research governance | [Data governance](docs/research/data-governance.md) |
+
+## Reproducibility Scope
+
+Current reproducibility evidence primarily concerns
+historical computational validation and same-machine
+replay.
+
+The real-data replay controllers require existing
+external research inputs, historical checkpoints and
+compatible computational environments.
+
+A clean clone alone is insufficient to reproduce
+all real-data analyses.
+
+The repository does not establish independent biological
+replication, unrestricted dataset redistribution rights,
+cross-platform restoration or production-scale portability.
+
 ## Central Research Question
 
 Can integration of genetic association, regulatory genomics
@@ -197,8 +343,10 @@ make validate
 This validates the repository foundation, execution
 profile configuration and selected data protection rules.
 
-Scientific workflow execution will be introduced
-in subsequent development milestones.
+Scientific workflows are validated through separate
+smoke tests, analytical checkpoints and replay procedures.
+
+`make validate` does not itself rerun scientific analyses.
 
 ## Computational Environments and Workflow Tests
 
@@ -221,8 +369,7 @@ execution rather than biological research hypotheses.
 The project includes a modular Nextflow workflow
 for FastQC analysis and MultiQC aggregation.
 
-See the [NGS quality-control pipeline documentation](
-workflows/nextflow/ngs-qc/README.md).
+See the [NGS quality-control pipeline documentation](workflows/nextflow/ngs-qc/README.md).
 
 After creating the required Conda environments:
 

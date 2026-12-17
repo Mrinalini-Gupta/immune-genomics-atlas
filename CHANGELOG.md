@@ -59,18 +59,20 @@ formal software releases.
 
 ### Planned
 
-- Reproducible Python and R environments.
-- Nextflow DSL2 workflow infrastructure.
-- Snakemake workflow infrastructure.
-- Dataset acquisition and provenance tracking.
-- Automated validation and continuous integration.
-- Initial test datasets and workflow smoke tests.
+- Extend cross-platform environment restoration.
+- Validate fresh end-to-end real-data workflow execution.
+- Expand automated integration and continuous integration tests.
+- Develop production-scale execution profiles.
+- Continue statistical genetics and functional genomics integration.
+- Extend single-cell and multi-omics analytical workflows.
 
 ### Known limitations
 
-- Scientific analyses have not yet been implemented.
-- Dataset access and licensing audits remain pending.
-- Computational environments have not yet been validated.
+- Dataset-specific reuse and redistribution rights remain unresolved.
+- Cross-platform environment restoration remains untested.
+- Fresh end-to-end raw RNA-seq replay remains untested.
+- Independent biological replication remains outstanding.
+- Production-scale deployment has not been established.
 - No formal software release has been published.
 
 ## GWAS pilot development — 2026-12-02
@@ -84,3 +86,52 @@ formal software releases.
 - Preserved raw data protection and open governance exceptions.
 
 Same-machine integrated replay passed on 2 December 2026. Cross-platform validation remains pending.
+
+
+## Transcriptomics pilot development — 2026-12-17
+
+### Added
+
+- GSE89408 two-sample raw RNA-seq technical pilot.
+- Checksum-verified paired-end FASTQ acquisition.
+- Modular Nextflow raw QC and preprocessing workflows.
+- GENCODE v47 reference and transcript-to-gene mapping.
+- Salmon sparse transcriptome indexing and quantification.
+- Duplicate-transcript mapping diagnostics.
+- Independent tximport gene-level aggregation validation.
+- Full and duplicate-aware conservative expression matrices.
+- Permanent raw RNA-seq replay controller.
+- Consolidated analytical source checksums.
+- Aggregate reproducibility evidence and workflow documentation.
+- Publisher-supplied cohort expression analysis.
+- Age- and sex-adjusted edgeR quasi-likelihood inference.
+- Complementary DESeq2 and limma-voom analyses.
+- Historical annotation reconciliation.
+- ORA, GSEA and integrated pathway evidence.
+- Snakemake statistical replay infrastructure.
+
+### Validated
+
+- 174 historical SHA-256 verification entries.
+- Four publisher FASTQ MD5 checks.
+- Eleven historical Nextflow task records.
+- Twelve byte-identical gene-expression replay outputs.
+- Full expression matrices with 78,277 gene rows.
+- Conservative matrices with 77,681 gene rows.
+- Eleven statistical replay stages.
+- 148 successful statistical table comparisons.
+- Repository foundation and selected data-protection checks.
+
+### Scientific and computational limitations
+
+- The raw and statistical cohort tracks use separate inputs.
+- The two-sample raw pilot does not support disease inference.
+- Historical Salmon mapping-quality concerns remain open.
+- Fresh raw end-to-end replay remains untested.
+- Some original inline statistical validators were not replayed.
+- Cross-platform restoration and biological replication remain untested.
+- Candidate genes and pathways are exploratory findings.
+- Dataset-specific reuse rights remain unresolved.
+
+This entry describes development and validation milestones,
+not a published software version or clinical validation.
