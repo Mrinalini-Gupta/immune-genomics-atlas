@@ -1,0 +1,92 @@
+{
+  "development": {
+    "clean_count_total": 6842328,
+    "challenge_count_total": 7555613,
+    "baseline": {
+      "auroc": 0.8063901960530124,
+      "average_precision": 0.5599793690796525,
+      "clean_singlet_retention": 0.9970760233918129,
+      "heterotypic_removal": 0.41388888888888886,
+      "homotypic_removal": 0.0,
+      "overall_abnormality_removal": 0.5676767676767677,
+      "final_retained": 8953,
+      "residual_doublets": 391,
+      "doublet_sensitivity": 0.2759259259259259,
+      "doublet_precision": 0.9430379746835443
+    },
+    "candidate": {
+      "auroc": 0.9642584598365722,
+      "average_precision": 0.7336427976188309,
+      "clean_singlet_retention": 0.9501754385964912,
+      "heterotypic_removal": 0.9194444444444444,
+      "homotypic_removal": 0.4111111111111111,
+      "overall_abnormality_removal": 0.8262626262626263,
+      "final_retained": 8296,
+      "residual_doublets": 135,
+      "doublet_sensitivity": 0.75,
+      "doublet_precision": 0.49693251533742333
+    },
+    "model_targets_met": true,
+    "basic_qc_low_depth_sensitivity": 0.8629629629629629
+  },
+  "independent": {
+    "clean_count_total": 5986618,
+    "challenge_count_total": 6600308,
+    "baseline": {
+      "auroc": 0.8012037252719759,
+      "average_precision": 0.5355885448083426,
+      "clean_singlet_retention": 0.9974269005847953,
+      "heterotypic_removal": 0.3277777777777778,
+      "homotypic_removal": 0.0,
+      "overall_abnormality_removal": 0.5222222222222223,
+      "final_retained": 9001,
+      "residual_doublets": 422,
+      "doublet_sensitivity": 0.21851851851851853,
+      "doublet_precision": 0.944
+    },
+    "candidate": {
+      "auroc": 0.9628881210583982,
+      "average_precision": 0.7310264369311822,
+      "clean_singlet_retention": 0.9507602339181287,
+      "heterotypic_removal": 0.9333333333333333,
+      "homotypic_removal": 0.35,
+      "overall_abnormality_removal": 0.806060606060606,
+      "final_retained": 8321,
+      "residual_doublets": 141,
+      "doublet_sensitivity": 0.7388888888888889,
+      "doublet_precision": 0.4956521739130435
+    },
+    "model_targets_met": true,
+    "basic_qc_low_depth_sensitivity": 0.8111111111111111
+  },
+  "stress": {
+    "clean_count_total": 6688251,
+    "challenge_count_total": 7055617,
+    "baseline": {
+      "auroc": 0.7456334989791594,
+      "average_precision": 0.31494646319132064,
+      "clean_singlet_retention": 0.9943859649122807,
+      "heterotypic_removal": 0.16666666666666666,
+      "homotypic_removal": 0.0,
+      "overall_abnormality_removal": 0.38484848484848483,
+      "final_retained": 9111,
+      "residual_doublets": 480,
+      "doublet_sensitivity": 0.1111111111111111,
+      "doublet_precision": 0.7317073170731707
+    },
+    "candidate": {
+      "auroc": 0.7089923854283036,
+      "average_precision": 0.13708623934373773,
+      "clean_singlet_retention": 0.9093567251461988,
+      "heterotypic_removal": 0.3138888888888889,
+      "homotypic_removal": 0.14444444444444443,
+      "overall_abnormality_removal": 0.46464646464646464,
+      "final_retained": 8305,
+      "residual_doublets": 401,
+      "doublet_sensitivity": 0.2574074074074074,
+      "doublet_precision": 0.15653153153153154
+    },
+    "model_targets_met": false,
+    "basic_qc_low_depth_sensitivity": 0.5222222222222223
+  }
+}

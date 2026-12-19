@@ -1,0 +1,25 @@
+{
+  "clean_seed": 180421,
+  "challenge_seed": 180422,
+  "thinning_seed": 180423,
+  "donor_gene_log_sd": 0.4,
+  "cell_library_log_sd": 0.5,
+  "cell_type_depth_factors": [
+    1.35,
+    1.15,
+    0.85,
+    0.75,
+    1.1,
+    0.9
+  ],
+  "doublet_retention_probability_range": [
+    0.45,
+    0.75
+  ],
+  "same_donor_doublets": true,
+  "fixed_droplets_per_donor": 530,
+  "variable_prevalence_tested": false,
+  "model_threshold": 0.8424556213017751,
+  "scrublet_weight": 0.25,
+  "synthetic_only": true
+}

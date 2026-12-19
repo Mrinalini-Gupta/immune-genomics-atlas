@@ -1,0 +1,14 @@
+{
+  "synthetic_only": true,
+  "development_dataset_only": true,
+  "baseline_threshold": 0.2,
+  "minimum_clean_singlet_retention": 0.95,
+  "heterotypic_removal_target": 0.8,
+  "overall_abnormality_removal_target": 0.8,
+  "scrublet_auroc_target": 0.85,
+  "threshold_comparison": "score strictly greater than threshold",
+  "basic_qc_decisions_fixed": true,
+  "selection_objective": "Maximise overall abnormality removal subject to at least 95% clean singlet retention",
+  "tie_breaking": "Prefer higher clean retention, then higher threshold",
+  "independent_validation_required": true
+}

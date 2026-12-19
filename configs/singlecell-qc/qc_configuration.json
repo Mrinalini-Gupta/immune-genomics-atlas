@@ -1,0 +1,19 @@
+{
+  "synthetic_only": true,
+  "seed": 180403,
+  "threads": 2,
+  "qc_unit": "donor",
+  "lower_threshold_transform": "log1p",
+  "mad_multiplier": 3.0,
+  "mad_consistency_factor": 1.4826,
+  "maximum_mitochondrial_percent": 10.0,
+  "expected_doublet_rate": 0.06,
+  "sim_doublet_ratio": 2.0,
+  "scrublet_pca_components": 15,
+  "scrublet_threshold": 0.2,
+  "scrublet_use_approx_neighbors": false,
+  "scrublet_after_basic_qc": true,
+  "high_count_filter_enabled": false,
+  "ground_truth_used_for_prediction": false,
+  "thresholds_validated_for_real_data": false
+}

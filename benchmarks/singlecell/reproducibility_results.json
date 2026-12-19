@@ -1,0 +1,172 @@
+{
+  "synthetic_only": true,
+  "scenarios_replayed": 3,
+  "droplets_per_scenario": 9540,
+  "historical_metrics_reproduced": true,
+  "cell_level_decisions_reproduced": true,
+  "all_three_scenarios_reproduced": true,
+  "negative_stress_test_reproduced": true,
+  "platform": "osx-arm64",
+  "package_builds": 171,
+  "automated_tests": 9,
+  "automated_tests_passed": true,
+  "replay_results": {
+    "development": {
+      "elapsed_seconds": 29.956,
+      "candidate_metric_comparisons": {
+        "auroc": true,
+        "average_precision": true,
+        "clean_singlet_retention": true,
+        "heterotypic_removal": true,
+        "homotypic_removal": true,
+        "overall_abnormality_removal": true,
+        "final_retained": true,
+        "residual_doublets": true,
+        "doublet_sensitivity": true,
+        "doublet_precision": true
+      },
+      "candidate_metrics_reproduced": true,
+      "baseline_and_candidate_metric_comparisons": {
+        "baseline/auroc": true,
+        "baseline/average_precision": true,
+        "baseline/clean_singlet_retention": true,
+        "baseline/heterotypic_removal": true,
+        "baseline/homotypic_removal": true,
+        "baseline/overall_abnormality_removal": true,
+        "baseline/final_retained": true,
+        "baseline/residual_doublets": true,
+        "baseline/doublet_sensitivity": true,
+        "baseline/doublet_precision": true,
+        "candidate/auroc": true,
+        "candidate/average_precision": true,
+        "candidate/clean_singlet_retention": true,
+        "candidate/heterotypic_removal": true,
+        "candidate/homotypic_removal": true,
+        "candidate/overall_abnormality_removal": true,
+        "candidate/final_retained": true,
+        "candidate/residual_doublets": true,
+        "candidate/doublet_sensitivity": true,
+        "candidate/doublet_precision": true
+      },
+      "model_targets_met": true,
+      "baseline_cell_replay": {
+        "droplets_compared": 9540,
+        "cell_decisions_identical": true,
+        "maximum_score_absolute_difference": 0.0,
+        "tsv_byte_identical": true
+      },
+      "candidate_cell_replay": {
+        "droplets_compared": 9540,
+        "cell_decisions_identical": true,
+        "maximum_score_absolute_difference": 0.0,
+        "tsv_byte_identical": true
+      }
+    },
+    "independent": {
+      "elapsed_seconds": 27.16,
+      "candidate_metric_comparisons": {
+        "auroc": true,
+        "average_precision": true,
+        "clean_singlet_retention": true,
+        "heterotypic_removal": true,
+        "homotypic_removal": true,
+        "overall_abnormality_removal": true,
+        "final_retained": true,
+        "residual_doublets": true,
+        "doublet_sensitivity": true,
+        "doublet_precision": true
+      },
+      "candidate_metrics_reproduced": true,
+      "baseline_and_candidate_metric_comparisons": {
+        "baseline/auroc": true,
+        "baseline/average_precision": true,
+        "baseline/clean_singlet_retention": true,
+        "baseline/heterotypic_removal": true,
+        "baseline/homotypic_removal": true,
+        "baseline/overall_abnormality_removal": true,
+        "baseline/final_retained": true,
+        "baseline/residual_doublets": true,
+        "baseline/doublet_sensitivity": true,
+        "baseline/doublet_precision": true,
+        "candidate/auroc": true,
+        "candidate/average_precision": true,
+        "candidate/clean_singlet_retention": true,
+        "candidate/heterotypic_removal": true,
+        "candidate/homotypic_removal": true,
+        "candidate/overall_abnormality_removal": true,
+        "candidate/final_retained": true,
+        "candidate/residual_doublets": true,
+        "candidate/doublet_sensitivity": true,
+        "candidate/doublet_precision": true
+      },
+      "model_targets_met": true,
+      "baseline_cell_replay": {
+        "droplets_compared": 9540,
+        "cell_decisions_identical": true,
+        "maximum_score_absolute_difference": 0.0,
+        "tsv_byte_identical": true
+      },
+      "candidate_cell_replay": {
+        "droplets_compared": 9540,
+        "cell_decisions_identical": true,
+        "maximum_score_absolute_difference": 0.0,
+        "tsv_byte_identical": true
+      }
+    },
+    "stress": {
+      "elapsed_seconds": 28.487,
+      "candidate_metric_comparisons": {
+        "auroc": true,
+        "average_precision": true,
+        "clean_singlet_retention": true,
+        "heterotypic_removal": true,
+        "homotypic_removal": true,
+        "overall_abnormality_removal": true,
+        "final_retained": true,
+        "residual_doublets": true,
+        "doublet_sensitivity": true,
+        "doublet_precision": true
+      },
+      "candidate_metrics_reproduced": true,
+      "baseline_and_candidate_metric_comparisons": {
+        "baseline/auroc": true,
+        "baseline/average_precision": true,
+        "baseline/clean_singlet_retention": true,
+        "baseline/heterotypic_removal": true,
+        "baseline/homotypic_removal": true,
+        "baseline/overall_abnormality_removal": true,
+        "baseline/final_retained": true,
+        "baseline/residual_doublets": true,
+        "baseline/doublet_sensitivity": true,
+        "baseline/doublet_precision": true,
+        "candidate/auroc": true,
+        "candidate/average_precision": true,
+        "candidate/clean_singlet_retention": true,
+        "candidate/heterotypic_removal": true,
+        "candidate/homotypic_removal": true,
+        "candidate/overall_abnormality_removal": true,
+        "candidate/final_retained": true,
+        "candidate/residual_doublets": true,
+        "candidate/doublet_sensitivity": true,
+        "candidate/doublet_precision": true
+      },
+      "model_targets_met": false,
+      "baseline_cell_replay": {
+        "droplets_compared": 9540,
+        "cell_decisions_identical": true,
+        "maximum_score_absolute_difference": 0.0,
+        "tsv_byte_identical": true
+      },
+      "candidate_cell_replay": {
+        "droplets_compared": 9540,
+        "cell_decisions_identical": true,
+        "maximum_score_absolute_difference": 0.0,
+        "tsv_byte_identical": true
+      }
+    }
+  },
+  "real_data_approved": false,
+  "cross_platform_replay_established": false,
+  "cold_cache_environment_reconstruction_tested_here": false,
+  "full_matrix_byte_identity_established": false
+}

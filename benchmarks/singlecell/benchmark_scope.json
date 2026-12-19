@@ -1,0 +1,24 @@
+{
+  "synthetic_only": true,
+  "scenarios": [
+    "development",
+    "independent",
+    "stress"
+  ],
+  "droplets_per_scenario": 9540,
+  "donors_per_scenario": 18,
+  "genes": 3000,
+  "methods_evaluated": 8,
+  "development_thresholds_evaluated": 39326,
+  "same_simulation_family_independent_test": true,
+  "stress_changes": [
+    "donor and cell depth variability",
+    "cell-type-specific depth",
+    "doublet count thinning"
+  ],
+  "variable_prevalence_tested": false,
+  "real_data_approved": false,
+  "environment_replay_platform": "osx-arm64",
+  "historical_source_count": 21,
+  "historical_unique_source_count": 18
+}

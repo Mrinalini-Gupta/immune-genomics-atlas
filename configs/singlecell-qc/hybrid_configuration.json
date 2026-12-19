@@ -1,0 +1,23 @@
+{
+  "synthetic_only": true,
+  "development_dataset_only": true,
+  "minimum_clean_singlet_retention": 0.95,
+  "minimum_heterotypic_removal": 0.8,
+  "minimum_overall_abnormality_removal": 0.8,
+  "minimum_doublet_auroc": 0.85,
+  "scrublet_rank_weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "rank_reference": "basic_QC_passing_droplets_within_donor",
+  "rank_method": "average",
+  "rank_percentile": true,
+  "threshold_rule": "strictly_greater_than",
+  "mad_consistency_factor": 1.4826,
+  "basic_qc_decisions_fixed": true,
+  "independent_validation_required": true,
+  "real_data_threshold_approved": false
+}

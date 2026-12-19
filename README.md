@@ -436,3 +436,26 @@ for execution instructions and scientific limitations.
 Run the synthetic module tests:
 
     bash scripts/bash/run_gwas_pilot.sh --self-test
+
+## Single-cell RNA-seq QC and doublet-detection benchmark
+
+The single-cell research module provides reproducible
+synthetic quality-control and doublet-detection experiments.
+
+- Three synthetic scenarios, each containing 9,540 droplets,
+  3,000 genes and 18 simulated donors.
+- Eight candidate doublet-scoring methods.
+- Independent same-family synthetic validation.
+- Methodological stress testing with negative findings retained.
+- An exact macOS arm64 Conda environment lock.
+- Automated tests and a portable benchmark execution interface.
+
+All six historical prediction tables were reproduced
+byte-for-byte in the locked environment.
+
+The experimental hybrid model is not approved for real
+biological data.
+
+See [single-cell methodology](docs/singlecell/README.md),
+[benchmark results](docs/singlecell/benchmark_results.md)
+and [reproducibility evidence](docs/singlecell/reproducibility.md).

@@ -135,3 +135,24 @@ Same-machine integrated replay passed on 2 December 2026. Cross-platform validat
 
 This entry describes development and validation milestones,
 not a published software version or clinical validation.
+
+## Single-cell simulation and QC benchmarking milestone
+
+### Added
+
+- Locked single-cell computational environment.
+- Synthetic cohort and quality-control challenge generators.
+- Donor-specific QC and Scrublet evaluation.
+- Complementary doublet-score calibration and benchmarking.
+- Independent synthetic validation and methodological stress testing.
+- Portable command-line benchmark controller.
+- Nine automated release tests.
+- Aggregate benchmark and reproducibility evidence.
+
+### Scientific limitations
+
+- Hybrid doublet detection met pooled development and
+  same-family independent validation targets but failed
+  all four model targets under stress.
+- Real-data applicability and cross-platform reproducibility
+  have not been established.

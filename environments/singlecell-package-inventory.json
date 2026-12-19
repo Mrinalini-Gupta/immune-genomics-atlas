@@ -1,0 +1,857 @@
+{
+  "_openmp_mutex": {
+    "version": "4.5",
+    "build": "8_kmp_llvm",
+    "platform": "osx-arm64"
+  },
+  "anndata": {
+    "version": "0.12.19",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "arpack": {
+    "version": "3.9.1",
+    "build": "nompi_h1f29f7c_102",
+    "platform": "osx-arm64"
+  },
+  "array-api-compat": {
+    "version": "1.16.0",
+    "build": "pyhc364b38_0",
+    "platform": "noarch"
+  },
+  "aws-c-auth": {
+    "version": "1.1.0",
+    "build": "hcc7bc54_1",
+    "platform": "osx-arm64"
+  },
+  "aws-c-cal": {
+    "version": "1.0.0",
+    "build": "h8632edb_2",
+    "platform": "osx-arm64"
+  },
+  "aws-c-common": {
+    "version": "1.0.7",
+    "build": "h4c53d1a_1",
+    "platform": "osx-arm64"
+  },
+  "aws-c-compression": {
+    "version": "1.0.0",
+    "build": "h8632edb_2",
+    "platform": "osx-arm64"
+  },
+  "aws-c-http": {
+    "version": "1.3.2",
+    "build": "h90b88a9_0",
+    "platform": "osx-arm64"
+  },
+  "aws-c-io": {
+    "version": "1.1.4",
+    "build": "hdd71482_2",
+    "platform": "osx-arm64"
+  },
+  "aws-c-s3": {
+    "version": "1.5.3",
+    "build": "h7b7d1fe_2",
+    "platform": "osx-arm64"
+  },
+  "aws-c-sdkutils": {
+    "version": "1.0.1",
+    "build": "h8632edb_1",
+    "platform": "osx-arm64"
+  },
+  "aws-checksums": {
+    "version": "1.0.1",
+    "build": "h8632edb_2",
+    "platform": "osx-arm64"
+  },
+  "brotli": {
+    "version": "1.2.1",
+    "build": "hf00d406_1",
+    "platform": "osx-arm64"
+  },
+  "brotli-bin": {
+    "version": "1.2.1",
+    "build": "he4a93e4_1",
+    "platform": "osx-arm64"
+  },
+  "bzip2": {
+    "version": "1.0.8",
+    "build": "h4e30115_10",
+    "platform": "osx-arm64"
+  },
+  "c-ares": {
+    "version": "1.34.9",
+    "build": "h74c22ad_0",
+    "platform": "osx-arm64"
+  },
+  "ca-certificates": {
+    "version": "2026.11.20",
+    "build": "hbd8a1cb_0",
+    "platform": "noarch"
+  },
+  "cached-property": {
+    "version": "2.0.1",
+    "build": "pyhcf101f3_0",
+    "platform": "noarch"
+  },
+  "cached_property": {
+    "version": "2.0.1",
+    "build": "pyhcf101f3_0",
+    "platform": "noarch"
+  },
+  "cairo": {
+    "version": "1.18.6",
+    "build": "h659d059_3",
+    "platform": "osx-arm64"
+  },
+  "cloudpickle": {
+    "version": "3.1.3",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "colorama": {
+    "version": "0.4.6",
+    "build": "pyhd8ed1ab_1",
+    "platform": "noarch"
+  },
+  "contourpy": {
+    "version": "1.4.0",
+    "build": "py312h9b1493e_3",
+    "platform": "osx-arm64"
+  },
+  "cycler": {
+    "version": "0.12.1",
+    "build": "pyhcf101f3_2",
+    "platform": "noarch"
+  },
+  "donfig": {
+    "version": "0.8.1.post1",
+    "build": "pyhd8ed1ab_1",
+    "platform": "noarch"
+  },
+  "et_xmlfile": {
+    "version": "2.0.0",
+    "build": "pyhd8ed1ab_1",
+    "platform": "noarch"
+  },
+  "exceptiongroup": {
+    "version": "1.3.2",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "font-ttf-dejavu-sans-mono": {
+    "version": "2.37",
+    "build": "hab24e00_0",
+    "platform": "noarch"
+  },
+  "font-ttf-inconsolata": {
+    "version": "3.000",
+    "build": "h77eed37_0",
+    "platform": "noarch"
+  },
+  "font-ttf-source-code-pro": {
+    "version": "2.038",
+    "build": "h77eed37_0",
+    "platform": "noarch"
+  },
+  "font-ttf-ubuntu": {
+    "version": "0.83",
+    "build": "h77eed37_4",
+    "platform": "noarch"
+  },
+  "fontconfig": {
+    "version": "2.18.4",
+    "build": "he47a414_0",
+    "platform": "osx-arm64"
+  },
+  "fonts-conda-ecosystem": {
+    "version": "1",
+    "build": "0",
+    "platform": "noarch"
+  },
+  "fonts-conda-forge": {
+    "version": "1",
+    "build": "hc364b38_1",
+    "platform": "noarch"
+  },
+  "fonttools": {
+    "version": "4.69.1",
+    "build": "py312h70663e9_1",
+    "platform": "osx-arm64"
+  },
+  "formulaic": {
+    "version": "1.2.2",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "freetype": {
+    "version": "2.15.0",
+    "build": "hce30654_0",
+    "platform": "osx-arm64"
+  },
+  "fribidi": {
+    "version": "1.0.18",
+    "build": "hb001647_0",
+    "platform": "osx-arm64"
+  },
+  "glpk": {
+    "version": "5.0",
+    "build": "h6d7a090_0",
+    "platform": "osx-arm64"
+  },
+  "gmp": {
+    "version": "6.3.0",
+    "build": "hf5e55b1_3",
+    "platform": "osx-arm64"
+  },
+  "google-crc32c": {
+    "version": "1.9.1",
+    "build": "py312hb83af16_0",
+    "platform": "osx-arm64"
+  },
+  "graphite2": {
+    "version": "1.3.15",
+    "build": "h784d473_1",
+    "platform": "osx-arm64"
+  },
+  "h5py": {
+    "version": "3.16.0",
+    "build": "nompi_py312hbcbdda9_105",
+    "platform": "osx-arm64"
+  },
+  "hdf5": {
+    "version": "2.3.0",
+    "build": "nompi_hea262d1_100",
+    "platform": "osx-arm64"
+  },
+  "icu": {
+    "version": "79.1",
+    "build": "py311h7f96da7_0",
+    "platform": "osx-arm64"
+  },
+  "igraph": {
+    "version": "1.0.1",
+    "build": "h1ee73af_0",
+    "platform": "osx-arm64"
+  },
+  "imageio": {
+    "version": "2.38.2",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "iniconfig": {
+    "version": "2.3.1",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "interface_meta": {
+    "version": "1.3.0",
+    "build": "pyhd8ed1ab_1",
+    "platform": "noarch"
+  },
+  "joblib": {
+    "version": "1.6.0",
+    "build": "pyhcf101f3_0",
+    "platform": "noarch"
+  },
+  "kiwisolver": {
+    "version": "1.5.1",
+    "build": "py312h9b1493e_5",
+    "platform": "osx-arm64"
+  },
+  "krb5": {
+    "version": "1.22.3",
+    "build": "hb6bde72_1",
+    "platform": "osx-arm64"
+  },
+  "lazy-loader": {
+    "version": "0.6",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "lcms2": {
+    "version": "2.20",
+    "build": "hce41798_0",
+    "platform": "osx-arm64"
+  },
+  "legacy-api-wrap": {
+    "version": "1.5",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "leidenalg": {
+    "version": "0.12.0",
+    "build": "py312h3812f11_1",
+    "platform": "osx-arm64"
+  },
+  "lerc": {
+    "version": "4.3.0",
+    "build": "h0699d0c_0",
+    "platform": "osx-arm64"
+  },
+  "libaec": {
+    "version": "1.1.8",
+    "build": "he95cea4_1",
+    "platform": "osx-arm64"
+  },
+  "libblas": {
+    "version": "3.11.0",
+    "build": "12_h51639a9_openblas",
+    "platform": "osx-arm64"
+  },
+  "libbrotlicommon": {
+    "version": "1.2.1",
+    "build": "h1dcdb26_1",
+    "platform": "osx-arm64"
+  },
+  "libbrotlidec": {
+    "version": "1.2.1",
+    "build": "h5295a6a_1",
+    "platform": "osx-arm64"
+  },
+  "libbrotlienc": {
+    "version": "1.2.1",
+    "build": "h2ddc9cb_1",
+    "platform": "osx-arm64"
+  },
+  "libcblas": {
+    "version": "3.11.0",
+    "build": "12_hb0561ab_openblas",
+    "platform": "osx-arm64"
+  },
+  "libcrc32c": {
+    "version": "1.1.2",
+    "build": "ha89b795_1",
+    "platform": "osx-arm64"
+  },
+  "libcurl": {
+    "version": "8.24.0",
+    "build": "h48bb406_0",
+    "platform": "osx-arm64"
+  },
+  "libcxx": {
+    "version": "23.1.7",
+    "build": "hc645fd0_0",
+    "platform": "osx-arm64"
+  },
+  "libdeflate": {
+    "version": "1.27",
+    "build": "h62135d0_0",
+    "platform": "osx-arm64"
+  },
+  "libedit": {
+    "version": "3.1.20260512",
+    "build": "pl5321h26f1114_0",
+    "platform": "osx-arm64"
+  },
+  "libev": {
+    "version": "4.33",
+    "build": "h1a92334_3",
+    "platform": "osx-arm64"
+  },
+  "libexpat": {
+    "version": "2.11.0",
+    "build": "h367fcd6_0",
+    "platform": "osx-arm64"
+  },
+  "libffi": {
+    "version": "3.7.0",
+    "build": "h47dc5ef_1",
+    "platform": "osx-arm64"
+  },
+  "libfreetype": {
+    "version": "2.15.0",
+    "build": "hce30654_0",
+    "platform": "osx-arm64"
+  },
+  "libfreetype6": {
+    "version": "2.15.0",
+    "build": "h2127bc0_0",
+    "platform": "osx-arm64"
+  },
+  "libgcc": {
+    "version": "16.2.0",
+    "build": "h3cf6597_8",
+    "platform": "osx-arm64"
+  },
+  "libgfortran": {
+    "version": "16.2.0",
+    "build": "h07b0088_8",
+    "platform": "osx-arm64"
+  },
+  "libgfortran5": {
+    "version": "16.2.0",
+    "build": "hdb7a957_8",
+    "platform": "osx-arm64"
+  },
+  "libglib": {
+    "version": "2.90.2",
+    "build": "h082bad5_0",
+    "platform": "osx-arm64"
+  },
+  "libharfbuzz": {
+    "version": "15.2.0",
+    "build": "h8b06bb6_1",
+    "platform": "osx-arm64"
+  },
+  "libhwloc": {
+    "version": "2.15.0",
+    "build": "default_h98d0dc1_1001",
+    "platform": "osx-arm64"
+  },
+  "libiconv": {
+    "version": "1.18",
+    "build": "he4c29f2_3",
+    "platform": "osx-arm64"
+  },
+  "libintl": {
+    "version": "1.0",
+    "build": "hae62183_1",
+    "platform": "osx-arm64"
+  },
+  "libjpeg-turbo": {
+    "version": "3.2.1",
+    "build": "hb001647_0",
+    "platform": "osx-arm64"
+  },
+  "liblapack": {
+    "version": "3.11.0",
+    "build": "12_hd9741b5_openblas",
+    "platform": "osx-arm64"
+  },
+  "libleidenalg": {
+    "version": "0.13.0",
+    "build": "h4ddebb9_0",
+    "platform": "osx-arm64"
+  },
+  "liblzma": {
+    "version": "5.8.5",
+    "build": "hd9a3630_0",
+    "platform": "osx-arm64"
+  },
+  "libnghttp2": {
+    "version": "1.71.0",
+    "build": "hf8569fa_1",
+    "platform": "osx-arm64"
+  },
+  "libopenblas": {
+    "version": "0.3.34",
+    "build": "openmp_h5e6e99c_1",
+    "platform": "osx-arm64"
+  },
+  "libpng": {
+    "version": "1.6.59",
+    "build": "hf5e6511_0",
+    "platform": "osx-arm64"
+  },
+  "libpsl": {
+    "version": "0.23.1",
+    "build": "h697dbc8_4",
+    "platform": "osx-arm64"
+  },
+  "libpython": {
+    "version": "3.12.16",
+    "build": "h0677fcb_0_cpython",
+    "platform": "osx-arm64"
+  },
+  "libraqm": {
+    "version": "0.11.0",
+    "build": "h9b2621b_1",
+    "platform": "osx-arm64"
+  },
+  "libsqlite": {
+    "version": "3.55.0",
+    "build": "he18a9e5_0",
+    "platform": "osx-arm64"
+  },
+  "libssh2": {
+    "version": "1.11.1",
+    "build": "hbf2880b_3",
+    "platform": "osx-arm64"
+  },
+  "libtiff": {
+    "version": "4.7.2",
+    "build": "h9c541d4_4",
+    "platform": "osx-arm64"
+  },
+  "libwebp-base": {
+    "version": "1.6.0",
+    "build": "h202fb40_1",
+    "platform": "osx-arm64"
+  },
+  "libxcb": {
+    "version": "1.17.0",
+    "build": "hbffa61f_3",
+    "platform": "osx-arm64"
+  },
+  "libxml2-16": {
+    "version": "2.15.4",
+    "build": "ha49afa4_2",
+    "platform": "osx-arm64"
+  },
+  "libxml2": {
+    "version": "2.15.4",
+    "build": "h70d4af1_2",
+    "platform": "osx-arm64"
+  },
+  "libxml2-devel": {
+    "version": "2.15.4",
+    "build": "h70d4af1_2",
+    "platform": "osx-arm64"
+  },
+  "libzlib": {
+    "version": "1.3.2",
+    "build": "hd9a3630_4",
+    "platform": "osx-arm64"
+  },
+  "llvm-openmp": {
+    "version": "23.1.7",
+    "build": "ha11b98b_0",
+    "platform": "osx-arm64"
+  },
+  "llvmlite": {
+    "version": "0.50.0",
+    "build": "py312h7d94360_2",
+    "platform": "osx-arm64"
+  },
+  "matplotlib-base": {
+    "version": "3.11.2",
+    "build": "py312hf313280_2",
+    "platform": "osx-arm64"
+  },
+  "msgpack-python": {
+    "version": "1.2.4",
+    "build": "py312hbf67821_1",
+    "platform": "osx-arm64"
+  },
+  "msgspec": {
+    "version": "0.23.0",
+    "build": "py312hdb742fa_0",
+    "platform": "osx-arm64"
+  },
+  "munkres": {
+    "version": "1.1.4",
+    "build": "pyhd8ed1ab_1",
+    "platform": "noarch"
+  },
+  "narwhals": {
+    "version": "2.31.0",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "natsort": {
+    "version": "8.4.0",
+    "build": "pyhcf101f3_2",
+    "platform": "noarch"
+  },
+  "ncurses": {
+    "version": "6.6",
+    "build": "he64c551_1",
+    "platform": "osx-arm64"
+  },
+  "networkx": {
+    "version": "3.7",
+    "build": "pyhc364b38_0",
+    "platform": "noarch"
+  },
+  "numba": {
+    "version": "0.68.1",
+    "build": "py312h046b616_1",
+    "platform": "osx-arm64"
+  },
+  "numcodecs": {
+    "version": "0.17.1",
+    "build": "py312h23212ae_1",
+    "platform": "osx-arm64"
+  },
+  "numpy": {
+    "version": "2.5.5",
+    "build": "py312h5b140a5_1",
+    "platform": "osx-arm64"
+  },
+  "openjpeg": {
+    "version": "2.5.4",
+    "build": "h4d1e80c_2",
+    "platform": "osx-arm64"
+  },
+  "openpyxl": {
+    "version": "3.1.5",
+    "build": "py312h710b748_5",
+    "platform": "osx-arm64"
+  },
+  "openssl": {
+    "version": "3.6.5",
+    "build": "h55eecbc_0",
+    "platform": "osx-arm64"
+  },
+  "packaging": {
+    "version": "26.4",
+    "build": "pyhc364b38_0",
+    "platform": "noarch"
+  },
+  "pandas": {
+    "version": "2.3.3",
+    "build": "py312h5978115_2",
+    "platform": "osx-arm64"
+  },
+  "patsy": {
+    "version": "1.0.3",
+    "build": "pyhcf101f3_0",
+    "platform": "noarch"
+  },
+  "pcre2": {
+    "version": "10.49",
+    "build": "he63d830_0",
+    "platform": "osx-arm64"
+  },
+  "pillow": {
+    "version": "13.0.0",
+    "build": "py312h20572eb_1",
+    "platform": "osx-arm64"
+  },
+  "pip": {
+    "version": "26.3.1",
+    "build": "pyh8b19718_0",
+    "platform": "noarch"
+  },
+  "pixman": {
+    "version": "0.46.4",
+    "build": "h784d473_3",
+    "platform": "osx-arm64"
+  },
+  "pluggy": {
+    "version": "1.7.0",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "psutil": {
+    "version": "7.2.2",
+    "build": "py312h4de8a2e_4",
+    "platform": "osx-arm64"
+  },
+  "pthread-stubs": {
+    "version": "0.4",
+    "build": "hb001647_1004",
+    "platform": "osx-arm64"
+  },
+  "pygments": {
+    "version": "2.21.0",
+    "build": "pyhcf101f3_0",
+    "platform": "noarch"
+  },
+  "pynndescent": {
+    "version": "0.8.0",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "pyparsing": {
+    "version": "3.3.4",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "pytest": {
+    "version": "9.2.0",
+    "build": "pyhc364b38_1",
+    "platform": "noarch"
+  },
+  "python": {
+    "version": "3.12.16",
+    "build": "hd05a0c4_0_cpython",
+    "platform": "osx-arm64"
+  },
+  "python-dateutil": {
+    "version": "4.0.0",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "python-igraph": {
+    "version": "1.0.0",
+    "build": "py312hc3711ca_2",
+    "platform": "osx-arm64"
+  },
+  "python-tzdata": {
+    "version": "2026.6",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "python_abi": {
+    "version": "3.12",
+    "build": "9_cp312",
+    "platform": "noarch"
+  },
+  "pytz": {
+    "version": "2026.6",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "pyyaml": {
+    "version": "6.0.5",
+    "build": "py312h70663e9_0",
+    "platform": "osx-arm64"
+  },
+  "qhull": {
+    "version": "2020.2",
+    "build": "h48a1422_6",
+    "platform": "osx-arm64"
+  },
+  "readline": {
+    "version": "8.3",
+    "build": "hf868849_2",
+    "platform": "osx-arm64"
+  },
+  "s2n": {
+    "version": "1.7.15",
+    "build": "h6d59769_1",
+    "platform": "osx-arm64"
+  },
+  "scanpy": {
+    "version": "1.11.5",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "scikit-image": {
+    "version": "0.26.0",
+    "build": "np2py312h7a8c01c_1",
+    "platform": "osx-arm64"
+  },
+  "scikit-learn": {
+    "version": "1.10.0",
+    "build": "np2py312hf8d781a_0",
+    "platform": "osx-arm64"
+  },
+  "scipy": {
+    "version": "1.18.1",
+    "build": "py312h3c5d247_5",
+    "platform": "osx-arm64"
+  },
+  "scverse-misc": {
+    "version": "0.1.10",
+    "build": "pyhc364b38_0",
+    "platform": "noarch"
+  },
+  "seaborn": {
+    "version": "0.13.2",
+    "build": "hd8ed1ab_3",
+    "platform": "noarch"
+  },
+  "seaborn-base": {
+    "version": "0.13.2",
+    "build": "pyhd8ed1ab_3",
+    "platform": "noarch"
+  },
+  "session-info2": {
+    "version": "0.4.2",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "setuptools": {
+    "version": "84.2.1",
+    "build": "pyhe730653_0",
+    "platform": "noarch"
+  },
+  "statsmodels": {
+    "version": "0.15.0",
+    "build": "np2py312h8bcb24d_2",
+    "platform": "osx-arm64"
+  },
+  "tbb": {
+    "version": "2023.2.0",
+    "build": "h81c76ee_0",
+    "platform": "osx-arm64"
+  },
+  "texttable": {
+    "version": "1.7.5",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "threadpoolctl": {
+    "version": "3.8.0",
+    "build": "pyhc455866_0",
+    "platform": "noarch"
+  },
+  "tifffile": {
+    "version": "2026.12.12",
+    "build": "pyhc364b38_0",
+    "platform": "noarch"
+  },
+  "tk": {
+    "version": "8.6.13",
+    "build": "hbeba79b_4",
+    "platform": "osx-arm64"
+  },
+  "tomli": {
+    "version": "2.5.0",
+    "build": "pyh5ded981_0",
+    "platform": "noarch"
+  },
+  "tqdm": {
+    "version": "4.70.2",
+    "build": "pyhfa0c392_0",
+    "platform": "noarch"
+  },
+  "typing-extensions": {
+    "version": "4.16.0",
+    "build": "h69aa097_0",
+    "platform": "noarch"
+  },
+  "typing_extensions": {
+    "version": "4.16.0",
+    "build": "pyhcf101f3_0",
+    "platform": "noarch"
+  },
+  "tzdata": {
+    "version": "2026e",
+    "build": "h5d301ff_0",
+    "platform": "noarch"
+  },
+  "umap-learn": {
+    "version": "0.6.0",
+    "build": "py312h1f38498_0",
+    "platform": "osx-arm64"
+  },
+  "unicodedata2": {
+    "version": "18.0.0",
+    "build": "py312hdb742fa_2",
+    "platform": "osx-arm64"
+  },
+  "wheel": {
+    "version": "0.48.0",
+    "build": "pyhd8ed1ab_0",
+    "platform": "noarch"
+  },
+  "wrapt": {
+    "version": "2.5.2",
+    "build": "py312h4de8a2e_0",
+    "platform": "osx-arm64"
+  },
+  "xorg-libxau": {
+    "version": "1.0.12",
+    "build": "hb001647_2",
+    "platform": "osx-arm64"
+  },
+  "xorg-libxdmcp": {
+    "version": "1.1.5",
+    "build": "hb001647_2",
+    "platform": "osx-arm64"
+  },
+  "yaml": {
+    "version": "0.2.7",
+    "build": "h4c53d1a_0",
+    "platform": "osx-arm64"
+  },
+  "zarr": {
+    "version": "3.4.2",
+    "build": "pyhc364b38_0",
+    "platform": "noarch"
+  },
+  "zlib-ng": {
+    "version": "2.3.3",
+    "build": "h31dac16_1",
+    "platform": "osx-arm64"
+  },
+  "zstd": {
+    "version": "1.6.0",
+    "build": "hc9dc16f_0",
+    "platform": "osx-arm64"
+  }
+}
