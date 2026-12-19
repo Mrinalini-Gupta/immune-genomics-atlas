@@ -1,0 +1,13 @@
+arm	method	qc_class	doublets	assigned_to_population	unclassified	abstention_fraction	assigned_to_either_parent	assigned_to_neither_parent
+A_baseline_qc	cluster_annotation	heterotypic_doublet	242	242	0	0.0	242	0
+A_baseline_qc	cluster_annotation	homotypic_doublet	180	180	0	0.0	180	0
+A_baseline_qc	cell_marker_annotation	heterotypic_doublet	242	145	97	0.40082644628099173	145	0
+A_baseline_qc	cell_marker_annotation	homotypic_doublet	180	180	0	0.0	180	0
+B_hybrid_qc	cluster_annotation	heterotypic_doublet	24	24	0	0.0	24	0
+B_hybrid_qc	cluster_annotation	homotypic_doublet	117	117	0	0.0	117	0
+B_hybrid_qc	cell_marker_annotation	heterotypic_doublet	24	11	13	0.5416666666666666	11	0
+B_hybrid_qc	cell_marker_annotation	homotypic_doublet	117	117	0	0.0	117	0
+C_clean_reference	cluster_annotation	heterotypic_doublet	0	0	0		0	0
+C_clean_reference	cluster_annotation	homotypic_doublet	0	0	0		0	0
+C_clean_reference	cell_marker_annotation	heterotypic_doublet	0	0	0		0	0
+C_clean_reference	cell_marker_annotation	homotypic_doublet	0	0	0		0	0

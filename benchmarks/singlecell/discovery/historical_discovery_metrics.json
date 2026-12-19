@@ -1,0 +1,638 @@
+{
+  "synthetic_only": true,
+  "historical_qc_commit": "fd6581cae211d476f8539409ed17757a25b57459",
+  "discovery": {
+    "analytical_arms": 3,
+    "total_arm_cell_records": 26322,
+    "leiden_partitions_evaluated": 36,
+    "seed_stability_comparisons": 36,
+    "arm_results": {
+      "A_baseline_qc": {
+        "analytical_arm": "A_baseline_qc",
+        "cells": 9001,
+        "genes": 3000,
+        "donors": 18,
+        "raw_count_total": 6231226,
+        "normalisation_max_absolute_error": 0.0029296875,
+        "highly_variable_genes": 1500,
+        "principal_components": 30,
+        "pca_variance_explained": 0.12586255371570587,
+        "neighbour_graph_nnz": 194058,
+        "primary_resolution": 0.5,
+        "primary_seed": 180431,
+        "primary_clusters": 6,
+        "primary_cluster_sizes": {
+          "0": 2035,
+          "1": 1939,
+          "2": 1904,
+          "3": 1328,
+          "4": 940,
+          "5": 855
+        },
+        "primary_resolution_mean_seed_ari": 0.9979835429617365,
+        "primary_resolution_minimum_seed_ari": 0.9969751713431159,
+        "leiden_partitions_evaluated": 12,
+        "seed_stability_comparisons": 12,
+        "raw_counts_preserved": true,
+        "exact_processed_roundtrip": true,
+        "ground_truth_loaded": false
+      },
+      "B_hybrid_qc": {
+        "analytical_arm": "B_hybrid_qc",
+        "cells": 8321,
+        "genes": 3000,
+        "donors": 18,
+        "raw_count_total": 5369898,
+        "normalisation_max_absolute_error": 0.0029296875,
+        "highly_variable_genes": 1500,
+        "principal_components": 30,
+        "pca_variance_explained": 0.12454701215028763,
+        "neighbour_graph_nnz": 178542,
+        "primary_resolution": 0.5,
+        "primary_seed": 180431,
+        "primary_clusters": 6,
+        "primary_cluster_sizes": {
+          "0": 1889,
+          "1": 1762,
+          "2": 1743,
+          "3": 1219,
+          "4": 893,
+          "5": 815
+        },
+        "primary_resolution_mean_seed_ari": 1.0,
+        "primary_resolution_minimum_seed_ari": 1.0,
+        "leiden_partitions_evaluated": 12,
+        "seed_stability_comparisons": 12,
+        "raw_counts_preserved": true,
+        "exact_processed_roundtrip": true,
+        "ground_truth_loaded": false
+      },
+      "C_clean_reference": {
+        "analytical_arm": "C_clean_reference",
+        "cells": 9000,
+        "genes": 3000,
+        "donors": 18,
+        "raw_count_total": 5986618,
+        "normalisation_max_absolute_error": 0.0029296875,
+        "highly_variable_genes": 1500,
+        "principal_components": 30,
+        "pca_variance_explained": 0.12378450483083725,
+        "neighbour_graph_nnz": 192628,
+        "primary_resolution": 0.5,
+        "primary_seed": 180431,
+        "primary_clusters": 6,
+        "primary_cluster_sizes": {
+          "0": 2046,
+          "1": 1930,
+          "2": 1895,
+          "3": 1334,
+          "4": 936,
+          "5": 859
+        },
+        "primary_resolution_mean_seed_ari": 1.0,
+        "primary_resolution_minimum_seed_ari": 1.0,
+        "leiden_partitions_evaluated": 12,
+        "seed_stability_comparisons": 12,
+        "raw_counts_preserved": true,
+        "exact_processed_roundtrip": true,
+        "ground_truth_loaded": false
+      }
+    }
+  },
+  "clustering_evaluation": {
+    "arm_results": {
+      "A_baseline_qc": {
+        "total_droplets": 9001,
+        "clean_singlets": 8528,
+        "primary_clean_metrics": {
+          "cells_evaluated": 8528,
+          "ari": 0.9996581398374319,
+          "nmi": 0.9994244389067858,
+          "homogeneity": 0.9994268632141494,
+          "completeness": 0.9994220146111834,
+          "v_measure": 0.9994244389067858,
+          "purity": 0.9998827392120075
+        },
+        "residual_doublets": 422,
+        "residual_doublet_fraction": 0.04688367959115654,
+        "donors": 18,
+        "primary_clusters": 6
+      },
+      "B_hybrid_qc": {
+        "total_droplets": 8321,
+        "clean_singlets": 8129,
+        "primary_clean_metrics": {
+          "cells_evaluated": 8129,
+          "ari": 0.999282152369115,
+          "nmi": 0.9988016919864088,
+          "homogeneity": 0.9988016919864088,
+          "completeness": 0.9988016919864088,
+          "v_measure": 0.9988016919864088,
+          "purity": 0.999753967277648
+        },
+        "residual_doublets": 141,
+        "residual_doublet_fraction": 0.01694507871650042,
+        "donors": 18,
+        "primary_clusters": 6
+      },
+      "C_clean_reference": {
+        "total_droplets": 9000,
+        "clean_singlets": 9000,
+        "primary_clean_metrics": {
+          "cells_evaluated": 9000,
+          "ari": 1.0,
+          "nmi": 1.0000000000000002,
+          "homogeneity": 1.0,
+          "completeness": 1.0000000000000002,
+          "v_measure": 1.0000000000000002,
+          "purity": 1.0
+        },
+        "residual_doublets": 0,
+        "residual_doublet_fraction": 0.0,
+        "donors": 18,
+        "primary_clusters": 6
+      }
+    },
+    "shared_clean_cells": 8124,
+    "matched_cell_metrics": {
+      "A_baseline_qc": {
+        "cells_evaluated": 8124,
+        "ari": 0.9996406872292718,
+        "nmi": 0.9994004405853548,
+        "homogeneity": 0.9994033335547595,
+        "completeness": 0.9993975476326986,
+        "v_measure": 0.9994004405853547,
+        "purity": 0.9998769079271295
+      },
+      "B_hybrid_qc": {
+        "cells_evaluated": 8124,
+        "ari": 0.999281583989006,
+        "nmi": 0.9988009193188535,
+        "homogeneity": 0.9988009193188535,
+        "completeness": 0.9988009193188534,
+        "v_measure": 0.9988009193188535,
+        "purity": 0.9997538158542589
+      },
+      "C_clean_reference": {
+        "cells_evaluated": 8124,
+        "ari": 1.0,
+        "nmi": 1.0,
+        "homogeneity": 1.0,
+        "completeness": 0.9999999999999999,
+        "v_measure": 0.9999999999999999,
+        "purity": 1.0
+      }
+    },
+    "matched_partition_agreement": [
+      {
+        "first_arm": "A_baseline_qc",
+        "second_arm": "B_hybrid_qc",
+        "shared_clean_cells": 8124,
+        "partition_ari": 0.9996406872292718,
+        "partition_nmi": 0.9994004405853548
+      },
+      {
+        "first_arm": "A_baseline_qc",
+        "second_arm": "C_clean_reference",
+        "shared_clean_cells": 8124,
+        "partition_ari": 0.9996406872292718,
+        "partition_nmi": 0.9994004405853548
+      },
+      {
+        "first_arm": "B_hybrid_qc",
+        "second_arm": "C_clean_reference",
+        "shared_clean_cells": 8124,
+        "partition_ari": 0.999281583989006,
+        "partition_nmi": 0.9988009193188534
+      }
+    ]
+  },
+  "annotation": {
+    "arm_results": {
+      "A_baseline_qc": {
+        "cells": 9001,
+        "clusters": 6,
+        "confidently_annotated_clusters": 6,
+        "distinct_assigned_populations": 6,
+        "cluster_annotation_counts": {
+          "T_cell": 2035,
+          "Macrophage": 1939,
+          "Fibroblast": 1904,
+          "Monocyte": 1328,
+          "Endothelial": 940,
+          "B_cell": 855
+        },
+        "direct_cell_unclassified": 111,
+        "direct_cell_annotation_coverage": 0.9876680368847905,
+        "cluster_annotation_unclassified": 0,
+        "cluster_annotation_coverage": 1.0,
+        "confident_cell_cluster_agreement": 0.9870014442839684,
+        "minimum_cluster_marker_margin": 1.1808263072609426,
+        "minimum_confident_cell_support": 0.9784663865546218,
+        "individual_ground_truth_loaded": false
+      },
+      "B_hybrid_qc": {
+        "cells": 8321,
+        "clusters": 6,
+        "confidently_annotated_clusters": 6,
+        "distinct_assigned_populations": 6,
+        "cluster_annotation_counts": {
+          "T_cell": 1889,
+          "Macrophage": 1762,
+          "Fibroblast": 1743,
+          "Monocyte": 1219,
+          "Endothelial": 893,
+          "B_cell": 815
+        },
+        "direct_cell_unclassified": 27,
+        "direct_cell_annotation_coverage": 0.996755197692585,
+        "cluster_annotation_unclassified": 0,
+        "cluster_annotation_coverage": 1.0,
+        "confident_cell_cluster_agreement": 0.9966350198293474,
+        "minimum_cluster_marker_margin": 1.185249020031805,
+        "minimum_confident_cell_support": 0.9931153184165232,
+        "individual_ground_truth_loaded": false
+      },
+      "C_clean_reference": {
+        "cells": 9000,
+        "clusters": 6,
+        "confidently_annotated_clusters": 6,
+        "distinct_assigned_populations": 6,
+        "cluster_annotation_counts": {
+          "T_cell": 2046,
+          "Macrophage": 1930,
+          "Fibroblast": 1895,
+          "Monocyte": 1334,
+          "Endothelial": 936,
+          "B_cell": 859
+        },
+        "direct_cell_unclassified": 13,
+        "direct_cell_annotation_coverage": 0.9985555555555555,
+        "cluster_annotation_unclassified": 0,
+        "cluster_annotation_coverage": 1.0,
+        "confident_cell_cluster_agreement": 0.9985555555555555,
+        "minimum_cluster_marker_margin": 1.1902762388179535,
+        "minimum_confident_cell_support": 0.9963060686015831,
+        "individual_ground_truth_loaded": false
+      }
+    },
+    "marker_populations": 6,
+    "predefined_marker_genes": 240,
+    "minimum_marker_margin": 0.25,
+    "minimum_confident_cell_support": 0.65
+  },
+  "annotation_evaluation": {
+    "arm_results": {
+      "A_baseline_qc": {
+        "droplets": 9001,
+        "clean_singlets": 8528,
+        "all_singlets": 8579,
+        "residual_doublets": 422,
+        "methods": {
+          "cluster_annotation": {
+            "clean_singlets": {
+              "cells": 8528,
+              "classified": 8528,
+              "correct": 8527,
+              "unclassified": 0,
+              "wrong_assigned": 1,
+              "coverage": 1.0,
+              "accuracy": 0.9998827392120075,
+              "selective_accuracy": 0.9998827392120075,
+              "balanced_accuracy": 0.9999137336093858,
+              "macro_precision": 0.9999073044123099,
+              "macro_f1": 0.9999104949528298,
+              "minimum_population_recall": 0.9994824016563147
+            },
+            "all_singlets": {
+              "cells": 8579,
+              "classified": 8579,
+              "correct": 8577,
+              "unclassified": 0,
+              "wrong_assigned": 2,
+              "coverage": 1.0,
+              "accuracy": 0.9997668725958736,
+              "selective_accuracy": 0.9997668725958736
+            },
+            "doublets": {
+              "doublets": 422,
+              "assigned_to_population": 422,
+              "unclassified": 0,
+              "abstention_fraction": 0.0,
+              "assigned_to_either_parent": 422,
+              "assigned_to_neither_parent": 0
+            }
+          },
+          "cell_marker_annotation": {
+            "clean_singlets": {
+              "cells": 8528,
+              "classified": 8516,
+              "correct": 8516,
+              "unclassified": 12,
+              "wrong_assigned": 0,
+              "coverage": 0.9985928705440901,
+              "accuracy": 0.9985928705440901,
+              "selective_accuracy": 1.0,
+              "balanced_accuracy": 0.9988177804675517,
+              "macro_precision": 1.0,
+              "macro_f1": 0.9994080906085671,
+              "minimum_population_recall": 0.9961046188091264
+            },
+            "all_singlets": {
+              "cells": 8579,
+              "classified": 8565,
+              "correct": 8565,
+              "unclassified": 14,
+              "wrong_assigned": 0,
+              "coverage": 0.9983681081711155,
+              "accuracy": 0.9983681081711155,
+              "selective_accuracy": 1.0
+            },
+            "doublets": {
+              "doublets": 422,
+              "assigned_to_population": 325,
+              "unclassified": 97,
+              "abstention_fraction": 0.22985781990521326,
+              "assigned_to_either_parent": 325,
+              "assigned_to_neither_parent": 0
+            }
+          }
+        }
+      },
+      "B_hybrid_qc": {
+        "droplets": 8321,
+        "clean_singlets": 8129,
+        "all_singlets": 8180,
+        "residual_doublets": 141,
+        "methods": {
+          "cluster_annotation": {
+            "clean_singlets": {
+              "cells": 8129,
+              "classified": 8129,
+              "correct": 8127,
+              "unclassified": 0,
+              "wrong_assigned": 2,
+              "coverage": 1.0,
+              "accuracy": 0.999753967277648,
+              "selective_accuracy": 0.999753967277648,
+              "balanced_accuracy": 0.9998116177786903,
+              "macro_precision": 0.9998116177786903,
+              "macro_f1": 0.9998116177786903,
+              "minimum_population_recall": 0.9994114184814596
+            },
+            "all_singlets": {
+              "cells": 8180,
+              "classified": 8180,
+              "correct": 8178,
+              "unclassified": 0,
+              "wrong_assigned": 2,
+              "coverage": 1.0,
+              "accuracy": 0.9997555012224939,
+              "selective_accuracy": 0.9997555012224939
+            },
+            "doublets": {
+              "doublets": 141,
+              "assigned_to_population": 141,
+              "unclassified": 0,
+              "abstention_fraction": 0.0,
+              "assigned_to_either_parent": 141,
+              "assigned_to_neither_parent": 0
+            }
+          },
+          "cell_marker_annotation": {
+            "clean_singlets": {
+              "cells": 8129,
+              "classified": 8117,
+              "correct": 8117,
+              "unclassified": 12,
+              "wrong_assigned": 0,
+              "coverage": 0.9985238036658876,
+              "accuracy": 0.9985238036658876,
+              "selective_accuracy": 1.0,
+              "balanced_accuracy": 0.9987506156725138,
+              "macro_precision": 1.0,
+              "macro_f1": 0.9993744137402606,
+              "minimum_population_recall": 0.9958799293702177
+            },
+            "all_singlets": {
+              "cells": 8180,
+              "classified": 8166,
+              "correct": 8166,
+              "unclassified": 14,
+              "wrong_assigned": 0,
+              "coverage": 0.9982885085574572,
+              "accuracy": 0.9982885085574572,
+              "selective_accuracy": 1.0
+            },
+            "doublets": {
+              "doublets": 141,
+              "assigned_to_population": 128,
+              "unclassified": 13,
+              "abstention_fraction": 0.09219858156028368,
+              "assigned_to_either_parent": 128,
+              "assigned_to_neither_parent": 0
+            }
+          }
+        }
+      },
+      "C_clean_reference": {
+        "droplets": 9000,
+        "clean_singlets": 9000,
+        "all_singlets": 9000,
+        "residual_doublets": 0,
+        "methods": {
+          "cluster_annotation": {
+            "clean_singlets": {
+              "cells": 9000,
+              "classified": 9000,
+              "correct": 9000,
+              "unclassified": 0,
+              "wrong_assigned": 0,
+              "coverage": 1.0,
+              "accuracy": 1.0,
+              "selective_accuracy": 1.0,
+              "balanced_accuracy": 1.0,
+              "macro_precision": 1.0,
+              "macro_f1": 1.0,
+              "minimum_population_recall": 1.0
+            },
+            "all_singlets": {
+              "cells": 9000,
+              "classified": 9000,
+              "correct": 9000,
+              "unclassified": 0,
+              "wrong_assigned": 0,
+              "coverage": 1.0,
+              "accuracy": 1.0,
+              "selective_accuracy": 1.0
+            },
+            "doublets": {
+              "doublets": 0,
+              "assigned_to_population": 0,
+              "unclassified": 0,
+              "abstention_fraction": null,
+              "assigned_to_either_parent": 0,
+              "assigned_to_neither_parent": 0
+            }
+          },
+          "cell_marker_annotation": {
+            "clean_singlets": {
+              "cells": 9000,
+              "classified": 8987,
+              "correct": 8987,
+              "unclassified": 13,
+              "wrong_assigned": 0,
+              "coverage": 0.9985555555555555,
+              "accuracy": 0.9985555555555555,
+              "selective_accuracy": 1.0,
+              "balanced_accuracy": 0.998755360842673,
+              "macro_precision": 1.0,
+              "macro_f1": 0.9993768451352237,
+              "minimum_population_recall": 0.9963060686015831
+            },
+            "all_singlets": {
+              "cells": 9000,
+              "classified": 8987,
+              "correct": 8987,
+              "unclassified": 13,
+              "wrong_assigned": 0,
+              "coverage": 0.9985555555555555,
+              "accuracy": 0.9985555555555555,
+              "selective_accuracy": 1.0
+            },
+            "doublets": {
+              "doublets": 0,
+              "assigned_to_population": 0,
+              "unclassified": 0,
+              "abstention_fraction": null,
+              "assigned_to_either_parent": 0,
+              "assigned_to_neither_parent": 0
+            }
+          }
+        }
+      }
+    },
+    "matched_cell_results": {
+      "A_baseline_qc": {
+        "cluster_annotation": {
+          "cells": 8124,
+          "classified": 8124,
+          "correct": 8123,
+          "unclassified": 0,
+          "wrong_assigned": 1,
+          "coverage": 1.0,
+          "accuracy": 0.9998769079271295,
+          "selective_accuracy": 0.9998769079271295
+        },
+        "cell_marker_annotation": {
+          "cells": 8124,
+          "classified": 8112,
+          "correct": 8112,
+          "unclassified": 12,
+          "wrong_assigned": 0,
+          "coverage": 0.9985228951255539,
+          "accuracy": 0.9985228951255539,
+          "selective_accuracy": 1.0
+        }
+      },
+      "B_hybrid_qc": {
+        "cluster_annotation": {
+          "cells": 8124,
+          "classified": 8124,
+          "correct": 8122,
+          "unclassified": 0,
+          "wrong_assigned": 2,
+          "coverage": 1.0,
+          "accuracy": 0.9997538158542589,
+          "selective_accuracy": 0.9997538158542589
+        },
+        "cell_marker_annotation": {
+          "cells": 8124,
+          "classified": 8112,
+          "correct": 8112,
+          "unclassified": 12,
+          "wrong_assigned": 0,
+          "coverage": 0.9985228951255539,
+          "accuracy": 0.9985228951255539,
+          "selective_accuracy": 1.0
+        }
+      },
+      "C_clean_reference": {
+        "cluster_annotation": {
+          "cells": 8124,
+          "classified": 8124,
+          "correct": 8124,
+          "unclassified": 0,
+          "wrong_assigned": 0,
+          "coverage": 1.0,
+          "accuracy": 1.0,
+          "selective_accuracy": 1.0
+        },
+        "cell_marker_annotation": {
+          "cells": 8124,
+          "classified": 8112,
+          "correct": 8112,
+          "unclassified": 12,
+          "wrong_assigned": 0,
+          "coverage": 0.9985228951255539,
+          "accuracy": 0.9985228951255539,
+          "selective_accuracy": 1.0
+        }
+      }
+    },
+    "matched_annotation_agreement": [
+      {
+        "first_arm": "A_baseline_qc",
+        "second_arm": "B_hybrid_qc",
+        "method": "cluster_annotation",
+        "shared_clean_cells": 8124,
+        "exact_label_agreement": 0.9998769079271295
+      },
+      {
+        "first_arm": "A_baseline_qc",
+        "second_arm": "B_hybrid_qc",
+        "method": "cell_marker_annotation",
+        "shared_clean_cells": 8124,
+        "exact_label_agreement": 1.0
+      },
+      {
+        "first_arm": "A_baseline_qc",
+        "second_arm": "C_clean_reference",
+        "method": "cluster_annotation",
+        "shared_clean_cells": 8124,
+        "exact_label_agreement": 0.9998769079271295
+      },
+      {
+        "first_arm": "A_baseline_qc",
+        "second_arm": "C_clean_reference",
+        "method": "cell_marker_annotation",
+        "shared_clean_cells": 8124,
+        "exact_label_agreement": 1.0
+      },
+      {
+        "first_arm": "B_hybrid_qc",
+        "second_arm": "C_clean_reference",
+        "method": "cluster_annotation",
+        "shared_clean_cells": 8124,
+        "exact_label_agreement": 0.9997538158542589
+      },
+      {
+        "first_arm": "B_hybrid_qc",
+        "second_arm": "C_clean_reference",
+        "method": "cell_marker_annotation",
+        "shared_clean_cells": 8124,
+        "exact_label_agreement": 1.0
+      }
+    ],
+    "population_metric_records": 36,
+    "donor_metric_records": 108
+  },
+  "limitations": {
+    "strong_simulated_marker_effects": true,
+    "predefined_simulation_marker_panels": true,
+    "graph_stability_across_backends_established": false,
+    "hybrid_qc_approved_for_real_data": false,
+    "real_data_approved": false,
+    "cross_platform_replay_established": false
+  }
+}

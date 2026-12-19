@@ -1,0 +1,37 @@
+{
+  "synthetic_only": true,
+  "published_commit": "fd6581cae211d476f8539409ed17757a25b57459",
+  "cohort_seed": 180411,
+  "challenge_seed": 180412,
+  "target_counts": 10000,
+  "normalisation": "library_size",
+  "transformation": "log1p",
+  "hvg_flavor": "seurat",
+  "n_highly_variable_genes": 1500,
+  "mitochondrial_genes_excluded_from_pca": true,
+  "n_pcs": 30,
+  "pca_solver": "arpack",
+  "n_neighbors": 15,
+  "distance_metric": "euclidean",
+  "neighbor_search_backend": "sklearn_exact_brute_force",
+  "sparse_graph_adapter": "process_local_csr_matrix",
+  "primary_seed": 180431,
+  "leiden_seeds": [
+    180431,
+    180432,
+    180433
+  ],
+  "leiden_resolutions": [
+    0.3,
+    0.5,
+    0.8,
+    1.0
+  ],
+  "primary_resolution": 0.5,
+  "leiden_iterations": 2,
+  "batch_correction": false,
+  "raw_counts_layer": "counts",
+  "ground_truth_used_for_clustering": false,
+  "real_data_approved": false,
+  "threads": 2
+}

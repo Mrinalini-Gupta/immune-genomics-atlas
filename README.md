@@ -459,3 +459,45 @@ biological data.
 See [single-cell methodology](docs/singlecell/README.md),
 [benchmark results](docs/singlecell/benchmark_results.md)
 and [reproducibility evidence](docs/singlecell/reproducibility.md).
+
+## Synthetic single-cell cellular discovery and annotation
+
+The cellular discovery benchmark extends the published
+single-cell QC workflow with sparse normalisation, highly
+variable gene selection, PCA, exact nearest-neighbour search,
+UMAP, Leiden clustering and donor-balanced marker annotation.
+
+The benchmark evaluates three analytical arms using an
+independent synthetic cohort of 18 donors and six predefined
+cell populations.
+
+Reproducibility results in the locked macOS arm64 environment:
+
+- Five analytical stages reproduced.
+- 464 scientific scalar values reproduced with zero numerical difference.
+- 36 Leiden partitions and 315,864 partition-cell assignments reproduced.
+- 52,644 annotation labels reproduced.
+- Ten aggregate tables and six prediction tables reproduced byte-for-byte.
+- Ten automated release tests passed.
+
+Baseline QC and cluster-based annotation remain the primary
+synthetic workflow. Hybrid QC is retained as an experimental
+sensitivity analysis.
+
+Residual doublets remain a source of potential bias despite
+near-perfect synthetic singlet annotation accuracy.
+
+See [cellular discovery documentation](docs/singlecell/discovery/README.md)
+and [reproducibility documentation](docs/singlecell/discovery/reproducibility.md).
+
+Reproduce the benchmark from a clean checkout:
+
+```bash
+conda activate iga-singlecell
+python src/python/singlecell/discovery/run_discovery_benchmark.py --verify-only
+python src/python/singlecell/discovery/run_discovery_benchmark.py --output scratch/discovery-replay
+```
+
+The workflow is a synthetic benchmark. Real-data validity,
+cross-platform reproducibility and suitability for clinical
+use have not been established.

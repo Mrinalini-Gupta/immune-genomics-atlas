@@ -1,0 +1,129 @@
+{
+  "synthetic_only": true,
+  "platform": "osx-arm64",
+  "locked_package_builds": 171,
+  "automated_tests_passed": 10,
+  "portable_replay": {
+    "status": "portable_discovery_benchmark_reproduced",
+    "synthetic_only": true,
+    "independent_qc_regenerated": true,
+    "analytical_stages_completed": 5,
+    "analytical_arms": 3,
+    "leiden_partitions": 36,
+    "annotation_records": 26322,
+    "shared_clean_cells": 8124,
+    "historical_aggregate_metrics_reproduced": true,
+    "metric_comparison": {
+      "scalar_values_compared": 464,
+      "maximum_float_difference": 0.0
+    },
+    "aggregate_tables_compared": 10,
+    "aggregate_table_results": {
+      "all_partition_performance.tsv": {
+        "rows": 36,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "cluster_composition_and_purity.tsv": {
+        "rows": 18,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "matched_cell_partition_agreement.tsv": {
+        "rows": 3,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "resolution_accuracy_summary.tsv": {
+        "rows": 12,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "population_classification_metrics.tsv": {
+        "rows": 36,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "qc_class_annotation_performance.tsv": {
+        "rows": 18,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "doublet_annotation_performance.tsv": {
+        "rows": 12,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "marker_margin_by_qc_class.tsv": {
+        "rows": 9,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "matched_annotation_agreement.tsv": {
+        "rows": 6,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      },
+      "synthetic_marker_panels.tsv": {
+        "rows": 240,
+        "numerical_and_label_agreement": true,
+        "byte_identical": true
+      }
+    },
+    "scientific_configurations_reproduced": true,
+    "raw_counts_preserved": true,
+    "stage_runtime_seconds": {
+      "01_independent_qc": 30.015,
+      "02_cellular_discovery": 74.109,
+      "03_clustering_evaluation": 3.393,
+      "04_cellular_annotation": 2.588,
+      "05_annotation_evaluation": 2.379
+    },
+    "total_runtime_seconds": 112.484,
+    "real_data_approved": false,
+    "hybrid_model_approved": false
+  },
+  "historical_cell_level_replay": {
+    "cell_level_replay_verified": true,
+    "cells_compared": 26322,
+    "partitions_compared": 36,
+    "partition_cell_assignments_compared": 315864,
+    "annotation_label_comparisons": 52644,
+    "arm_results": {
+      "A_baseline_qc": {
+        "cells_compared": 9001,
+        "leiden_partitions_compared": 12,
+        "cluster_assignments_identical": true,
+        "annotation_labels_identical": true,
+        "marker_scores_reproduced": true,
+        "maximum_marker_score_difference": 0.0,
+        "cluster_table_byte_identical": true,
+        "annotation_table_byte_identical": true
+      },
+      "B_hybrid_qc": {
+        "cells_compared": 8321,
+        "leiden_partitions_compared": 12,
+        "cluster_assignments_identical": true,
+        "annotation_labels_identical": true,
+        "marker_scores_reproduced": true,
+        "maximum_marker_score_difference": 0.0,
+        "cluster_table_byte_identical": true,
+        "annotation_table_byte_identical": true
+      },
+      "C_clean_reference": {
+        "cells_compared": 9000,
+        "leiden_partitions_compared": 12,
+        "cluster_assignments_identical": true,
+        "annotation_labels_identical": true,
+        "marker_scores_reproduced": true,
+        "maximum_marker_score_difference": 0.0,
+        "cluster_table_byte_identical": true,
+        "annotation_table_byte_identical": true
+      }
+    }
+  },
+  "cross_platform_reproducibility_established": false,
+  "full_h5ad_byte_identity_established": false,
+  "real_data_approved": false,
+  "hybrid_model_approved": false
+}

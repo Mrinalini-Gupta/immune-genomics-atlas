@@ -1,0 +1,4 @@
+first_arm	second_arm	shared_clean_cells	partition_ari	partition_nmi
+A_baseline_qc	B_hybrid_qc	8124	0.9996406872292718	0.9994004405853548
+A_baseline_qc	C_clean_reference	8124	0.9996406872292718	0.9994004405853548
+B_hybrid_qc	C_clean_reference	8124	0.999281583989006	0.9988009193188534

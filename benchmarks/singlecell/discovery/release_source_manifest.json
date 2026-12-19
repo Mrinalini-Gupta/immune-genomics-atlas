@@ -1,0 +1,29 @@
+{
+  "synthetic_only": true,
+  "files": {
+    "benchmarks/singlecell/discovery/all_partition_performance.tsv": "bcaeb96169e27eabd5bb47ff6ee8828d88cec1e57e0d64caf15899480b4a5205",
+    "benchmarks/singlecell/discovery/cluster_composition_and_purity.tsv": "7c5d8b5726fbdb23953ce9bd9456595ec6c06581acc642d8d70eedabb7b483d7",
+    "benchmarks/singlecell/discovery/doublet_annotation_performance.tsv": "1e3e5a5281446f47526d3f2e5832a2e59e2ff67c203b13da07da64ea45646c5c",
+    "benchmarks/singlecell/discovery/historical_discovery_metrics.json": "98dcea8e4e21fb3ccb42889a8e0da980ed3a14b98ea9a7638942a31fef1551c6",
+    "benchmarks/singlecell/discovery/marker_margin_by_qc_class.tsv": "a3f0ccc6cf08effb2b41546e76a5b494370852dddf920bb91f07069891c43163",
+    "benchmarks/singlecell/discovery/matched_annotation_agreement.tsv": "ee9214275c34ee05080be3fbf3e3e25dde2d315b69ea91d28b216ceabd5bd879",
+    "benchmarks/singlecell/discovery/matched_cell_partition_agreement.tsv": "0602acd68cc8881f0f34bc00b1efbf6a329c1cf7564f86ccb769b5e1a8e3344e",
+    "benchmarks/singlecell/discovery/population_classification_metrics.tsv": "221660a80492ac8b747e9749db2d2a6caf4bbcdfdadcfd987b193f84ba921e6a",
+    "benchmarks/singlecell/discovery/qc_class_annotation_performance.tsv": "1a82e7f56a6308e3902c25c56e2e26b986b8bb5d8fee5a54153a8216176d3bc8",
+    "benchmarks/singlecell/discovery/reproducibility_results.json": "f9ba08dc066a4866e500d4111e454a3984308cd421a948fe27857e7088d50abf",
+    "benchmarks/singlecell/discovery/resolution_accuracy_summary.tsv": "08dfefcaf252f59cdaba533d475634bba942517189b5db8a156e71541dc18c88",
+    "benchmarks/singlecell/discovery/source_lineage.json": "9edca4b3e96298614d321f135d9d27e4a24cca77a7eddc586b2e7b53ecc71399",
+    "benchmarks/singlecell/discovery/synthetic_marker_panels.tsv": "807f6c037cf70fcc229a46aeb33c1b2a21528fe384a75a61566517b7a16c1575",
+    "configs/singlecell-discovery/annotation_configuration.json": "e28c0ce4768adef4c878c4bdbb08e1a78e4e728ca8b5f1bf38000b9b9007e161",
+    "configs/singlecell-discovery/discovery_configuration.json": "bf384e6c76c9146f2c22838e8fa2cfca99ae92f884a8732d69880419db6b36f9",
+    "docs/singlecell/discovery/README.md": "8caf4a678c663c64978bd10ccaaace4a0880a3b1cdb90fa0560ae73d478ee125",
+    "docs/singlecell/discovery/reproducibility.md": "773543c06104593dccf81ee33032c88323e8037b234f7ee12e5f7bb45221084f",
+    "src/python/singlecell/discovery/annotate_cellular_populations.py": "bba788c9830d7e78368c3cdce9d490b2624165004664ccc9afd46bfc87c6f30e",
+    "src/python/singlecell/discovery/evaluate_cellular_annotations.py": "00c423805c1b79ab29c9f9b19bfae4587cb2d060a3e83905fcf9b69f41ad2d1f",
+    "src/python/singlecell/discovery/evaluate_cellular_discovery.py": "b70d4ccc313205075f11b542316aacd115178bbd8f68109fb388c358b5d0b328",
+    "src/python/singlecell/discovery/run_cellular_discovery.py": "90aa2addc92c5c39347c883193cd311b3a7e86b60fa5bfb0f9a1b760497179e6",
+    "src/python/singlecell/discovery/run_discovery_benchmark.py": "25b8a05afa2fdbc00bee13d26313db08aa8d67d2dfe33e616903cf8ebd54c4aa",
+    "tests/singlecell/discovery/compare_historical_cell_outputs.py": "9124284d6fe5d1371fb045389177c573001494a894ceda90a5d79e9f537e71d1",
+    "tests/singlecell/discovery/test_discovery_release.py": "efd8a5dfbaa299d4dd3e03287050b6729628cac0a39395a291d6f73202d4a0e7"
+  }
+}

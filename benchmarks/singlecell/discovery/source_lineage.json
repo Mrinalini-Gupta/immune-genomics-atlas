@@ -1,0 +1,36 @@
+[
+  {
+    "source_name": "run_cellular_discovery.py",
+    "historical_sha256": "f25be92fe288a966666b1a8f4d933b13320cb409ddfa200b2595974c37e6c78e",
+    "portable_sha256": "90aa2addc92c5c39347c883193cd311b3a7e86b60fa5bfb0f9a1b760497179e6",
+    "syntax_validated": true,
+    "portable_source_replay_completed": true,
+    "prepared_source_sha256": "65460eb4302aa47301188a5569cd1dfa1c811068c4fec36a68265a0969a9b3cf",
+    "environment_count_portability_adjusted": true
+  },
+  {
+    "source_name": "evaluate_cellular_discovery.py",
+    "historical_sha256": "2da693a30057e612cf27b04aeaf1bdd679dab6bd813aa3cb24dabae87ab8bb9c",
+    "portable_sha256": "b70d4ccc313205075f11b542316aacd115178bbd8f68109fb388c358b5d0b328",
+    "syntax_validated": true,
+    "portable_source_replay_completed": true
+  },
+  {
+    "source_name": "annotate_cellular_populations.py",
+    "historical_sha256": "bee3d7c6741c071a965700f5078b19a2adf9e4be52775a4cf8ee3cb24d61cabe",
+    "portable_sha256": "bba788c9830d7e78368c3cdce9d490b2624165004664ccc9afd46bfc87c6f30e",
+    "syntax_validated": true,
+    "portable_source_replay_completed": true,
+    "prepared_source_sha256": "9f2d230534361cdd6fe321ab58ef7bf117b9bf561cf40314406e0a1dd4446c7e",
+    "environment_count_portability_adjusted": true
+  },
+  {
+    "source_name": "evaluate_cellular_annotations.py",
+    "historical_sha256": "bec88f9206f1598e0b651dab06b611161132977edde7cc18c3e48a1d470748c5",
+    "portable_sha256": "00c423805c1b79ab29c9f9b19bfae4587cb2d060a3e83905fcf9b69f41ad2d1f",
+    "syntax_validated": true,
+    "portable_source_replay_completed": true,
+    "prepared_source_sha256": "72194420afc0e2bd69feab6b76d9a4a5bf11cbef5bfa47ea89400c8ffd2753b3",
+    "environment_count_portability_adjusted": true
+  }
+]

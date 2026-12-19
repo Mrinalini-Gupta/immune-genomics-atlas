@@ -1,0 +1,7 @@
+first_arm	second_arm	method	shared_clean_cells	exact_label_agreement
+A_baseline_qc	B_hybrid_qc	cluster_annotation	8124	0.9998769079271295
+A_baseline_qc	B_hybrid_qc	cell_marker_annotation	8124	1.0
+A_baseline_qc	C_clean_reference	cluster_annotation	8124	0.9998769079271295
+A_baseline_qc	C_clean_reference	cell_marker_annotation	8124	1.0
+B_hybrid_qc	C_clean_reference	cluster_annotation	8124	0.9997538158542589
+B_hybrid_qc	C_clean_reference	cell_marker_annotation	8124	1.0

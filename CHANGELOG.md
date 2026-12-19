@@ -6,6 +6,20 @@ documented in this file.
 The project intends to follow semantic versioning for
 formal software releases.
 
+## 2026-12-19 - Synthetic cellular discovery and annotation
+
+- Added portable cellular discovery and marker annotation workflows.
+- Added an exact neighbour-search sparse-matrix compatibility adapter.
+- Added clustering recovery, resolution and seed-stability evaluation.
+- Added donor-balanced annotation and uncertainty assessment.
+- Added population-level classification and residual doublet audits.
+- Added a unified five-stage synthetic benchmark controller.
+- Reproduced 464 scientific scalar values with zero numerical difference.
+- Reproduced 36 Leiden partitions and 52,644 annotation labels.
+- Verified 16 byte-identical comparison tables.
+- Added ten automated release regression tests.
+- Preserved negative QC findings and limitations on real-data validity.
+
 ## [Unreleased]
 
 ### Added
