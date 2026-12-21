@@ -1,0 +1,42 @@
+{
+  "synthetic_only": true,
+  "primary_dataset": "A1",
+  "primary_model": "log_odds",
+  "biological_replication_unit": "donor",
+  "equal_donor_weights": true,
+  "design_formula": "~ technical_batch + disease_group",
+  "reference_disease": "HC",
+  "reference_batch": "A",
+  "biological_populations": [
+    "Macrophage",
+    "Monocyte",
+    "T_cell",
+    "B_cell",
+    "Fibroblast",
+    "Endothelial"
+  ],
+  "contrasts": [
+    "RA_vs_HC",
+    "PsA_vs_HC",
+    "RA_vs_PsA"
+  ],
+  "models": [
+    "log_odds",
+    "percentage_points",
+    "clr"
+  ],
+  "pseudocount": 0,
+  "primary_denominator": "all_other_retained_droplets",
+  "percentage_point_denominator": "all_retained_droplets",
+  "clr_reference": "geometric_mean_of_six_biological_populations",
+  "unclassified_excluded_only_from_clr_reference": true,
+  "confidence_level": 0.95,
+  "confidence_intervals_multiplicity_adjusted": false,
+  "fdr_method": "Benjamini-Hochberg",
+  "hypotheses_per_testing_family": 18,
+  "fdr_threshold": 0.05,
+  "permutation_statistic": "absolute_batch_balanced_pairwise_log_odds_difference",
+  "permutation_allocations_per_contrast": 400,
+  "permutation_null_assumption": "within_batch_exchangeability",
+  "real_data_approved": false
+}

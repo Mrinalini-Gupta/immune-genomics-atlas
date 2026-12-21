@@ -1,0 +1,24 @@
+{
+  "runtime_R": "4.6.0",
+  "verified_packages": {
+    "edgeR": "5.0.0",
+    "DESeq2": "1.54.0",
+    "limma": "4.0.0"
+  },
+  "historical_package_build_warnings": [
+    "1: package \u2018DESeq2\u2019 was built under R version 4.6.2",
+    "2: package \u2018S4Vectors\u2019 was built under R version 4.6.2",
+    "3: package \u2018BiocGenerics\u2019 was built under R version 4.6.2",
+    "4: package \u2018IRanges\u2019 was built under R version 4.6.2",
+    "5: package \u2018GenomicRanges\u2019 was built under R version 4.6.2",
+    "6: package \u2018Seqinfo\u2019 was built under R version 4.6.2",
+    "7: package \u2018SummarizedExperiment\u2019 was built under R version 4.6.2",
+    "8: package \u2018MatrixGenerics\u2019 was built under R version 4.6.2",
+    "9: package \u2018Biobase\u2019 was built under R version 4.6.2"
+  ],
+  "historical_build_warning_count": 9,
+  "package_installations_performed": false,
+  "R_upgrade_performed": false,
+  "complete_R_binary_reconstruction_verified": false,
+  "cross_platform_reproducibility_verified": false
+}

@@ -1,0 +1,27 @@
+{
+  "synthetic_only": true,
+  "biological_replication_unit": "donor",
+  "primary_dataset": "A1",
+  "oracle_dataset": "D1",
+  "aggregation": "sum",
+  "input_layer": "counts",
+  "input_counts_verified_against_original": true,
+  "aggregation_dtype": "int64",
+  "biological_cell_types": [
+    "Macrophage",
+    "Monocyte",
+    "T_cell",
+    "B_cell",
+    "Fibroblast",
+    "Endothelial"
+  ],
+  "all_original_genes_retained": true,
+  "expected_genes": 3000,
+  "expected_donors": 18,
+  "unclassified_counts_audited_separately": true,
+  "normalisation_performed": false,
+  "gene_filtering_performed": false,
+  "sample_exclusion_performed": false,
+  "differential_expression_performed": false,
+  "real_data_approved": false
+}

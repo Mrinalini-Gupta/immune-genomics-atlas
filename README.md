@@ -501,3 +501,23 @@ python src/python/singlecell/discovery/run_discovery_benchmark.py --output scrat
 The workflow is a synthetic benchmark. Real-data validity,
 cross-platform reproducibility and suitability for clinical
 use have not been established.
+
+## Milestone IV: Synthetic single-cell statistical genomics
+
+The statistical genomics benchmark implements donor-level composition,
+batch-adjusted differential abundance, QC bias decomposition,
+sparse pseudobulk aggregation, edgeR and DESeq2 inference,
+and simulation truth evaluation.
+
+- 18 synthetic donors and six biological populations.
+- Seven analytical datasets and three disease contrasts.
+- 210,993 eligible gene-level tests per DE framework.
+- 107 scientific tables reproduced byte-for-byte.
+- 29,087,479 scientific table data fields compared.
+
+See [the statistical genomics documentation](docs/singlecell/statistics/README.md)
+for the scientific results, execution instructions and limitations.
+
+The benchmark remains synthetic. Real-data validity, independent
+R binary reconstruction and cross-platform reproducibility are
+not established.

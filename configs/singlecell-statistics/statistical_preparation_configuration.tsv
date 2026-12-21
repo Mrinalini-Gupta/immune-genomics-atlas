@@ -1,0 +1,15 @@
+parameter	value
+primary_dataset	A1
+oracle_dataset	D1
+replication_unit	donor
+design_formula	~ technical_batch + disease_group
+reference_disease	HC
+reference_batch	A
+min_count	10
+min_total_count	15
+large_n	10
+min_prop	0.7
+normalisation	TMM
+primary_sample_exclusion	none
+gene_truth_used_for_filtering	false
+differential_expression_performed	false

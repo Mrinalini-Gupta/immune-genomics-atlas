@@ -1,0 +1,4 @@
+contrast	donors	donors_removed	design_rank	residual_df	genes_tested	matched_genes	family_fdr_significant	sensitivity_fdr_significant	mean_absolute_logFC_change	logFC_direction_agreement	matched_family_fdr_decision_agreement
+RA_vs_HC	16	2	4	12	1317	1154	0	0	0.110226234703336	0.880415944540728	1
+PsA_vs_HC	16	2	4	12	1317	1154	0	0	0.0069951919541017	0.989601386481802	1
+RA_vs_PsA	16	2	4	12	1317	1154	0	0	0.110485182062984	0.889081455805893	1

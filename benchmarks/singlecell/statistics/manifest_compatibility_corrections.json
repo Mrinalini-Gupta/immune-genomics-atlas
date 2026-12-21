@@ -1,0 +1,79 @@
+{
+  "annotation_artifacts_expected": 27,
+  "candidate_files": 27,
+  "corrected_programs": 4,
+  "corrected_source_manifest_sha256": "64802cc6ccceb4ec7819093aa46072980535d6582fa38a9f85df5caf7edc6d7f",
+  "corrections": [
+    {
+      "after_sha256": "8884d7f938084a2461d4bbaaa9be54d8b51aaa80400a30ff4b26c6d158b77440",
+      "before_sha256": "e3967ac8a26b70f4029548868cf856fe268ba9b69331a1c4e306d44b81665de6",
+      "inventory_replacements": [
+        {
+          "after": 27,
+          "before": 28,
+          "context": "len(manifest) == 28",
+          "line": 214
+        }
+      ],
+      "scientific_model_changes": false,
+      "source": "src/python/singlecell/statistics/build_donor_composition.py"
+    },
+    {
+      "after_sha256": "9bc1def12389dbc5956a05fa21600700cf0e50c67b08ace14f03da95184ed2e9",
+      "before_sha256": "ed725006e2a4b1bfd769e83c44a540c222b7917cea04180c0d0c0acf44765d1e",
+      "inventory_replacements": [
+        {
+          "after": 27,
+          "before": 28,
+          "context": "len(annotation_checksums) == 28",
+          "line": 309
+        }
+      ],
+      "scientific_model_changes": false,
+      "source": "src/python/singlecell/statistics/evaluate_composition_bias.py"
+    },
+    {
+      "after_sha256": "da3594dc1b64fceb1953c076f12cc5b8659d5b055fc52d81dacd7e6ce9cf6ed6",
+      "before_sha256": "604e63165bc7bc7bd393c7dbeac837f38522ef364c10e68fcd9d40a864a1ac6e",
+      "inventory_replacements": [
+        {
+          "after": 41,
+          "before": 44,
+          "context": "verify_manifest(\n        disc,\n        \"frozen_discovery_checksums.json\",\n        _portable_expected('discovery_manifest'),\n        44\n    )",
+          "line": 303
+        },
+        {
+          "after": 27,
+          "before": 28,
+          "context": "verify_manifest(\n        ann,\n        \"frozen_annotation_checksums.json\",\n        _portable_expected('annotation_manifest'),\n        28\n    )",
+          "line": 310
+        }
+      ],
+      "scientific_model_changes": false,
+      "source": "src/python/singlecell/statistics/build_pseudobulk_counts.py"
+    },
+    {
+      "after_sha256": "4805d6dd9b215f93c11cb88c09828a86054a87dca74ef88a334e23274661193f",
+      "before_sha256": "cd23c6aa41de24da2238d72a0f1cdb1501ca7968f6dd3a2812025fa54cdd1dd9",
+      "inventory_replacements": [
+        {
+          "after": 41,
+          "before": 44,
+          "context": "verify_manifest(\n            disc,\n            read(upstream_files[\"discovery_manifest\"]),\n            44\n        )",
+          "line": 445
+        },
+        {
+          "after": 27,
+          "before": 28,
+          "context": "verify_manifest(\n            ann,\n            read(upstream_files[\"annotation_manifest\"]),\n            28\n        )",
+          "line": 453
+        }
+      ],
+      "scientific_model_changes": false,
+      "source": "src/python/singlecell/statistics/run_statistical_benchmark.py"
+    }
+  ],
+  "discovery_artifacts_expected": 41,
+  "inventory_constant_replacements": 6,
+  "scientific_model_changes": false
+}

@@ -1,0 +1,8 @@
+dataset	eligible_genes	valid_tests	unavailable_tests	family_fdr_significant	dataset_fdr_significant
+A1	31506	31506	0	105	85
+A2	31185	31185	0	106	86
+B1	28764	28764	0	108	81
+B2	28617	28617	0	109	82
+C1	30327	30327	0	111	96
+C2	30267	30267	0	112	96
+D1	30327	30327	0	111	96

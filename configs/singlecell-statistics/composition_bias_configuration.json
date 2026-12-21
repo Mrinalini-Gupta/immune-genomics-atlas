@@ -1,0 +1,45 @@
+{
+  "synthetic_only": true,
+  "primary_dataset": "A1",
+  "datasets_decomposed": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+  ],
+  "biological_replication_unit": "donor",
+  "stages": [
+    "oracle",
+    "challenge_singlets",
+    "retained_singlets",
+    "retained_with_doublets",
+    "observed"
+  ],
+  "components": [
+    "challenge",
+    "qc_selection",
+    "residual_doublets",
+    "singlet_annotation"
+  ],
+  "biological_populations": [
+    "Macrophage",
+    "Monocyte",
+    "T_cell",
+    "B_cell",
+    "Fibroblast",
+    "Endothelial"
+  ],
+  "unclassified_retained": true,
+  "retained_doublets_use_predicted_labels": true,
+  "singlet_annotation_component_uses_true_labels": true,
+  "decomposition_order_fixed": true,
+  "effect_scales": [
+    "percentage_points",
+    "log_odds"
+  ],
+  "leave_one_donor_out_primary_model": true,
+  "leave_one_out_family_size": 18,
+  "leave_one_out_fdr_threshold": 0.05,
+  "new_qc_thresholds_selected": false,
+  "real_data_approved": false
+}

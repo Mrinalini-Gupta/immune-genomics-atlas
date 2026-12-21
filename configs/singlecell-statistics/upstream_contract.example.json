@@ -1,0 +1,17 @@
+{
+  "annotation": "scratch/ANNOTATION_CHECKPOINT",
+  "discovery": "scratch/DISCOVERY_CHECKPOINT",
+  "independent": "scratch/INDEPENDENT_CHECKPOINT",
+  "independent_manifest": "scratch/UPSTREAM_INPUT_MANIFEST.json",
+  "schema_version": 1,
+  "sha256": {
+    "annotation_manifest": "REPLACE_WITH_VERIFIED_SHA256",
+    "challenge_truth": "REPLACE_WITH_VERIFIED_SHA256",
+    "clean_truth": "REPLACE_WITH_VERIFIED_SHA256",
+    "discovery_manifest": "REPLACE_WITH_VERIFIED_SHA256",
+    "gene_truth": "REPLACE_WITH_VERIFIED_SHA256",
+    "independent_manifest": "REPLACE_WITH_VERIFIED_SHA256",
+    "independent_validation": "REPLACE_WITH_VERIFIED_SHA256"
+  },
+  "synthetic_only": true
+}

@@ -1,0 +1,15 @@
+parameter	value
+method	DESeq2
+version	1.54.0
+design	~ technical_batch + disease_group
+test	Wald
+size_factor_type	ratio
+requested_dispersion_fit	parametric
+beta_prior	FALSE
+independent_filtering	FALSE
+automatic_count_replacement	FALSE
+cooks_filtering	package_default
+fdr_missing_hypotheses_policy	retain_full_eligible_family_size
+gene_filter	frozen_edgeR_filterByExpr
+fdr_threshold	0.05
+primary_fdr_scope	dataset_wide

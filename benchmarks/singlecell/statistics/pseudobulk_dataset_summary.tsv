@@ -1,0 +1,8 @@
+dataset	source_droplets	genes	biological_pseudobulk_samples	unclassified_audit_columns	biological_droplets	unclassified_droplets	total_raw_counts	biological_raw_counts	unclassified_raw_counts	minimum_cells_per_sample	median_cells_per_sample	maximum_cells_per_sample	minimum_library_size	maximum_library_size	minimum_detected_genes	samples_below_20_cells	samples_below_50_cells	historical_cell_counts_reproduced	per_gene_count_conservation	sample_library_conservation	written_counts_roundtrip_verified
+A1	9001	3000	108	18	9001	0	6231226	6231226	0	13	86.5	195	8797	140203	2187	2	27	True	True	True	True
+A2	9001	3000	108	18	8890	111	6231226	6111853	119373	13	86	194	8797	138931	2187	2	27	True	True	True	True
+B1	8321	3000	108	18	8321	0	5369898	5369898	0	11	78	174	7772	114099	2102	3	29	True	True	True	True
+B2	8321	3000	108	18	8294	27	5369898	5354709	15189	11	77	174	7772	114099	2102	3	29	True	True	True	True
+C1	9000	3000	108	18	9000	0	5986618	5986618	0	14	86.5	201	9238	142971	2224	2	26	True	True	True	True
+C2	9000	3000	108	18	8987	13	5986618	5981756	4862	14	86.5	201	9238	142971	2224	2	26	True	True	True	True
+D1	9000	3000	108	18	9000	0	5986618	5986618	0	14	86.5	201	9238	142971	2224	2	26	True	True	True	True

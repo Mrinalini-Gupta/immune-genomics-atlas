@@ -1,0 +1,343 @@
+[
+  {
+    "historical_lines": 1040,
+    "historical_sha256": "e3967ac8a26b70f4029548868cf856fe268ba9b69331a1c4e306d44b81665de6",
+    "historical_source": "build_donor_composition.py",
+    "manifest_inventory_replacements": [
+      {
+        "after": 27,
+        "before": 28,
+        "context": "len(manifest) == 28",
+        "line": 214
+      }
+    ],
+    "portable_lines": 1040,
+    "portable_sha256": "8884d7f938084a2461d4bbaaa9be54d8b51aaa80400a30ff4b26c6d158b77440",
+    "portable_source": "src/python/singlecell/statistics/build_donor_composition.py",
+    "pre_manifest_compatibility_sha256": "e3967ac8a26b70f4029548868cf856fe268ba9b69331a1c4e306d44b81665de6",
+    "runtime_anchor_replacements": [],
+    "scientific_model_changes": false,
+    "stage": "18D.6A"
+  },
+  {
+    "historical_lines": 1278,
+    "historical_sha256": "a6d1e81947358779a3ce35af3b33ff42100e27f969319b2c305cdb32bda9431c",
+    "historical_source": "run_differential_abundance.py",
+    "portable_lines": 1327,
+    "portable_sha256": "547d24228c06e2da2ea3aaae038ff1555abef52acbc0379166bb63cc8f2a8993",
+    "portable_source": "src/python/singlecell/statistics/run_differential_abundance.py",
+    "runtime_anchor_replacements": [
+      {
+        "historical_line": 420,
+        "historical_literal": "ded3abe4dfbf79d7f462b7ba0cf87488ca5e4bd5d00afa07d09aca00a5f223e9",
+        "runtime_anchor": "composition_counts"
+      },
+      {
+        "historical_line": 423,
+        "historical_literal": "abc02540d28321497f0e4adb98c3a275395996712b8d578466f36cd261d14867",
+        "runtime_anchor": "composition_design"
+      },
+      {
+        "historical_line": 426,
+        "historical_literal": "4235f21ddefcd269cedb87f65152f5fd0da2738d5a73b545ceef5bd1d5857a46",
+        "runtime_anchor": "composition_contrasts"
+      },
+      {
+        "historical_line": 429,
+        "historical_literal": "368934341e55b8136a3f71aa357e76998a376c93d7f4f3388a0f5c8f5f058946",
+        "runtime_anchor": "composition_metadata"
+      }
+    ],
+    "scientific_model_changes": false,
+    "stage": "18D.6B"
+  },
+  {
+    "historical_lines": 1571,
+    "historical_sha256": "78443bad6de187932be37c992ebe41c74702701752560510ce25fb7a362d677a",
+    "historical_source": "evaluate_composition_bias.py",
+    "manifest_inventory_replacements": [
+      {
+        "after": 27,
+        "before": 28,
+        "context": "len(annotation_checksums) == 28",
+        "line": 309
+      }
+    ],
+    "portable_lines": 1620,
+    "portable_sha256": "9bc1def12389dbc5956a05fa21600700cf0e50c67b08ace14f03da95184ed2e9",
+    "portable_source": "src/python/singlecell/statistics/evaluate_composition_bias.py",
+    "pre_manifest_compatibility_sha256": "ed725006e2a4b1bfd769e83c44a540c222b7917cea04180c0d0c0acf44765d1e",
+    "runtime_anchor_replacements": [
+      {
+        "historical_line": 237,
+        "historical_literal": "ded3abe4dfbf79d7f462b7ba0cf87488ca5e4bd5d00afa07d09aca00a5f223e9",
+        "runtime_anchor": "composition_counts"
+      },
+      {
+        "historical_line": 242,
+        "historical_literal": "831c88495ea637658b77c8d4fa7f8ab70235e1f947055ec58293c74e02f3b741",
+        "runtime_anchor": "da_results"
+      },
+      {
+        "historical_line": 247,
+        "historical_literal": "a6d1e81947358779a3ce35af3b33ff42100e27f969319b2c305cdb32bda9431c",
+        "runtime_anchor": "da_source"
+      },
+      {
+        "historical_line": 254,
+        "historical_literal": "c4ccc7e218421a683dd263f498db6f0bd40a40002aec04c4067fbe25d074b141",
+        "runtime_anchor": "annotation_manifest"
+      },
+      {
+        "historical_line": 276,
+        "historical_literal": "e61f954ad48d81d2be59003eaa821c941ad9492e03a2db8cac3149771156a68b",
+        "runtime_anchor": "clean_truth"
+      },
+      {
+        "historical_line": 281,
+        "historical_literal": "2d13cfb677c38b0025a268c9ef944ba0d93c7ec240db96f9f4206e085ee6be10",
+        "runtime_anchor": "challenge_truth"
+      }
+    ],
+    "scientific_model_changes": false,
+    "stage": "18D.6C"
+  },
+  {
+    "historical_lines": 1163,
+    "historical_sha256": "ae94fe996e284475dc89ce1653e19faf6ae1d405822a312425a1de30e706c766",
+    "historical_source": "build_pseudobulk_counts.py",
+    "manifest_inventory_replacements": [
+      {
+        "after": 41,
+        "before": 44,
+        "context": "verify_manifest(\n        disc,\n        \"frozen_discovery_checksums.json\",\n        _portable_expected('discovery_manifest'),\n        44\n    )",
+        "line": 303
+      },
+      {
+        "after": 27,
+        "before": 28,
+        "context": "verify_manifest(\n        ann,\n        \"frozen_annotation_checksums.json\",\n        _portable_expected('annotation_manifest'),\n        28\n    )",
+        "line": 310
+      }
+    ],
+    "portable_lines": 1212,
+    "portable_sha256": "da3594dc1b64fceb1953c076f12cc5b8659d5b055fc52d81dacd7e6ce9cf6ed6",
+    "portable_source": "src/python/singlecell/statistics/build_pseudobulk_counts.py",
+    "pre_manifest_compatibility_sha256": "604e63165bc7bc7bd393c7dbeac837f38522ef364c10e68fcd9d40a864a1ac6e",
+    "runtime_anchor_replacements": [
+      {
+        "historical_line": 253,
+        "historical_literal": "58b156dd9ee6472d1808e8cc9a77eee40aef61e7ccb397f89d55f69fa5fefee0",
+        "runtime_anchor": "discovery_manifest"
+      },
+      {
+        "historical_line": 260,
+        "historical_literal": "c4ccc7e218421a683dd263f498db6f0bd40a40002aec04c4067fbe25d074b141",
+        "runtime_anchor": "annotation_manifest"
+      },
+      {
+        "historical_line": 270,
+        "historical_literal": "9016ff5401d8b3febdcd1d36a85919bd28c84e03171dd0870ef2c8e1303bf8a2",
+        "runtime_anchor": "independent_manifest"
+      },
+      {
+        "historical_line": 288,
+        "historical_literal": "e61f954ad48d81d2be59003eaa821c941ad9492e03a2db8cac3149771156a68b",
+        "runtime_anchor": "clean_truth"
+      },
+      {
+        "historical_line": 321,
+        "historical_literal": "ded3abe4dfbf79d7f462b7ba0cf87488ca5e4bd5d00afa07d09aca00a5f223e9",
+        "runtime_anchor": "composition_counts"
+      },
+      {
+        "historical_line": 326,
+        "historical_literal": "c31ac63972ea235b3e38243cf4fd10e4bd91d887885b33b71e64d7b62088c1d0",
+        "runtime_anchor": "bias_summary"
+      }
+    ],
+    "scientific_model_changes": false,
+    "stage": "18D.7A"
+  },
+  {
+    "historical_lines": 735,
+    "historical_sha256": "855c83c8fdbab350b2d835aa39c8b42c44c1d8f062d8bfcee0e01191c5d41cf5",
+    "historical_source": "prepare_pseudobulk_design.R",
+    "portable_lines": 735,
+    "portable_sha256": "855c83c8fdbab350b2d835aa39c8b42c44c1d8f062d8bfcee0e01191c5d41cf5",
+    "portable_source": "src/R/singlecell/statistics/prepare_pseudobulk_design.R",
+    "runtime_anchor_replacements": [],
+    "scientific_model_changes": false,
+    "stage": "18D.7B"
+  },
+  {
+    "historical_lines": 280,
+    "historical_sha256": "c54c169f201d4f1ba8567c5e5d94f4fafc9f7c5c407e7b8ab83b03c80305c4f0",
+    "historical_source": "verify_and_finalize.py",
+    "portable_lines": 329,
+    "portable_sha256": "b5f331996aaf4ae95592df1b9ff1cb50f291ae47c08b80edf568a437c2323e3f",
+    "portable_source": "src/python/singlecell/statistics/verify_design.py",
+    "runtime_anchor_replacements": [
+      {
+        "historical_line": 18,
+        "historical_literal": "0646807514d382d9ebd10162d8712d8415e70b2c",
+        "runtime_anchor": "repository_commit"
+      },
+      {
+        "historical_line": 77,
+        "historical_literal": "3bf16795c7e01f63afeb4f1ab0714e7c5b0078f794316afe8c10efa279257cfe",
+        "runtime_anchor": "pb_A1_counts"
+      },
+      {
+        "historical_line": 80,
+        "historical_literal": "90c3340dba6cc30a7f0e3b16fd968087cc441caea721f0f9076633b788852eb7",
+        "runtime_anchor": "pb_B1_counts"
+      },
+      {
+        "historical_line": 83,
+        "historical_literal": "25de1cd6d2c6305b3370f99b12066dc4699f302a383cf905f772ed08c4587ac0",
+        "runtime_anchor": "pb_D1_counts"
+      },
+      {
+        "historical_line": 86,
+        "historical_literal": "b4dd7889ff9c2b06e2a2300ed0e94fd44b25f1ae41fd8d3cca8cb7ed168f3d50",
+        "runtime_anchor": "pb_genes"
+      }
+    ],
+    "scientific_model_changes": false,
+    "stage": "18D.7B"
+  },
+  {
+    "historical_lines": 1015,
+    "historical_sha256": "297a8f457b31a5bcd7f6e798b5f44ac5e5835c0dd6bd2830eb625bc31c757a80",
+    "historical_source": "run_pseudobulk_edger.R",
+    "portable_lines": 1015,
+    "portable_sha256": "297a8f457b31a5bcd7f6e798b5f44ac5e5835c0dd6bd2830eb625bc31c757a80",
+    "portable_source": "src/R/singlecell/statistics/run_pseudobulk_edger.R",
+    "runtime_anchor_replacements": [],
+    "scientific_model_changes": false,
+    "stage": "18D.8A"
+  },
+  {
+    "historical_lines": 395,
+    "historical_sha256": "4a56cc338403965032f4ec6fcdb6352704a81cb3844f8ad871020c2815ee35d6",
+    "historical_source": "verify_and_finalize.py",
+    "portable_lines": 444,
+    "portable_sha256": "6e80965d53245674e9bbe13dfcab8890d04cc7b2c2526a8083f3c827b82cabdc",
+    "portable_source": "src/python/singlecell/statistics/verify_edger.py",
+    "runtime_anchor_replacements": [
+      {
+        "historical_line": 18,
+        "historical_literal": "0646807514d382d9ebd10162d8712d8415e70b2c",
+        "runtime_anchor": "repository_commit"
+      },
+      {
+        "historical_line": 119,
+        "historical_literal": "3bf16795c7e01f63afeb4f1ab0714e7c5b0078f794316afe8c10efa279257cfe",
+        "runtime_anchor": "pb_A1_counts"
+      },
+      {
+        "historical_line": 122,
+        "historical_literal": "25de1cd6d2c6305b3370f99b12066dc4699f302a383cf905f772ed08c4587ac0",
+        "runtime_anchor": "pb_D1_counts"
+      },
+      {
+        "historical_line": 125,
+        "historical_literal": "4abc1caf781868f45af3785df6e6560b6abadc63739b3cc786a02220a3c62ebe",
+        "runtime_anchor": "design_filters"
+      },
+      {
+        "historical_line": 128,
+        "historical_literal": "d54b5e9a95b88256c232bbb061bfb186409220c1a321f64571ad53164d632aa2",
+        "runtime_anchor": "design_normalisation"
+      },
+      {
+        "historical_line": 131,
+        "historical_literal": "8fdcab1b9746c77610ff319f681e37fa91668f4ab8e85722f9795fe1cade536f",
+        "runtime_anchor": "design_summary"
+      }
+    ],
+    "scientific_model_changes": false,
+    "stage": "18D.8A"
+  },
+  {
+    "historical_lines": 1044,
+    "historical_sha256": "ac7cefd2a62fd2293f4ab23dae0a9426e42f4c0258f88c9f2b4254930d990379",
+    "historical_source": "run_pseudobulk_deseq2.R",
+    "portable_lines": 1044,
+    "portable_sha256": "ac7cefd2a62fd2293f4ab23dae0a9426e42f4c0258f88c9f2b4254930d990379",
+    "portable_source": "src/R/singlecell/statistics/run_pseudobulk_deseq2.R",
+    "runtime_anchor_replacements": [],
+    "scientific_model_changes": false,
+    "stage": "18D.8B"
+  },
+  {
+    "historical_lines": 416,
+    "historical_sha256": "97b9d3804a1c50c3300a12c62a628458cc6c58a0e9e71ab8443f9b029d0353ac",
+    "historical_source": "verify_and_finalize.py",
+    "portable_lines": 465,
+    "portable_sha256": "3f8013681882f923acfe79186ec689eccaa0c5e851493b530250b0abdf0e97e0",
+    "portable_source": "src/python/singlecell/statistics/verify_deseq2.py",
+    "runtime_anchor_replacements": [
+      {
+        "historical_line": 23,
+        "historical_literal": "0646807514d382d9ebd10162d8712d8415e70b2c",
+        "runtime_anchor": "repository_commit"
+      },
+      {
+        "historical_line": 136,
+        "historical_literal": "3bf16795c7e01f63afeb4f1ab0714e7c5b0078f794316afe8c10efa279257cfe",
+        "runtime_anchor": "pb_A1_counts"
+      },
+      {
+        "historical_line": 139,
+        "historical_literal": "4abc1caf781868f45af3785df6e6560b6abadc63739b3cc786a02220a3c62ebe",
+        "runtime_anchor": "design_filters"
+      },
+      {
+        "historical_line": 142,
+        "historical_literal": "78b545cd1f78e3d3fe57f9a3af60955639053d9c35bab4642904f1345b7b4052",
+        "runtime_anchor": "edger_results"
+      }
+    ],
+    "scientific_model_changes": false,
+    "stage": "18D.8B"
+  },
+  {
+    "historical_lines": 1503,
+    "historical_sha256": "35dea51ce88933da1c4b54d89059c1f9bba77e4736c82971ca71147f06abf909",
+    "historical_source": "evaluate_signal_recovery.py",
+    "portable_lines": 1552,
+    "portable_sha256": "195aaea5b9ebe07cd228ed98ccfb64723ebc4eccbc152f71752ce6792bcda986",
+    "portable_source": "src/python/singlecell/statistics/evaluate_signal_recovery.py",
+    "runtime_anchor_replacements": [
+      {
+        "historical_line": 254,
+        "historical_literal": "b4dd7889ff9c2b06e2a2300ed0e94fd44b25f1ae41fd8d3cca8cb7ed168f3d50",
+        "runtime_anchor": "pb_genes"
+      },
+      {
+        "historical_line": 257,
+        "historical_literal": "4abc1caf781868f45af3785df6e6560b6abadc63739b3cc786a02220a3c62ebe",
+        "runtime_anchor": "design_filters"
+      },
+      {
+        "historical_line": 260,
+        "historical_literal": "78b545cd1f78e3d3fe57f9a3af60955639053d9c35bab4642904f1345b7b4052",
+        "runtime_anchor": "edger_results"
+      },
+      {
+        "historical_line": 263,
+        "historical_literal": "5c920dfd3fe87f0763e5835b41012eea8429fc0e2fefb3d779351c54f4267af8",
+        "runtime_anchor": "deseq2_results"
+      },
+      {
+        "historical_line": 266,
+        "historical_literal": "c786361ec99e7cbf975648f97cd176c2dcb3f29f1330f0d63152abb120a8633c",
+        "runtime_anchor": "matched_de_results"
+      }
+    ],
+    "scientific_model_changes": false,
+    "stage": "18D.8C"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "artifact": "disease_batch_balance.tsv",
+    "sha256": "5cf444f706e30e0445c64ac6e604f5da037e7f9ac95ff010eb2ba0c8ea8de0ad",
+    "stage": "18D.6A"
+  },
+  {
+    "artifact": "disease_group_composition_summary.tsv",
+    "sha256": "d72c5bffd945578e56007a5c3e8d7dca5c9386855cc36c373cdd12224f5da158",
+    "stage": "18D.6A"
+  },
+  {
+    "artifact": "composition_error_summary.tsv",
+    "sha256": "e5355b506d0d25b97b4c40b6a460e978b6bb18f770becc0d5979def1ffa438ea",
+    "stage": "18D.6A"
+  },
+  {
+    "artifact": "descriptive_disease_contrasts.tsv",
+    "sha256": "d08b2d95f2dbcd5d5d28ce96b620fe768f145659bda9e5fefd0bd466d0584b26",
+    "stage": "18D.6A"
+  },
+  {
+    "artifact": "primary_differential_abundance.tsv",
+    "sha256": "bdf96917877a63cb425533c24a58695932075e7e39c29165774e4748864a4644",
+    "stage": "18D.6B"
+  },
+  {
+    "artifact": "oracle_effect_recovery_summary.tsv",
+    "sha256": "5f82e0c6681ae48b71329edf1a4f95106e0b142003da4db88a718632451b3cd2",
+    "stage": "18D.6B"
+  },
+  {
+    "artifact": "model_significance_summary.tsv",
+    "sha256": "b30f77cd1e17b903738fd16dc782606c838dd1487959b25907fde68fc43c5b0d",
+    "stage": "18D.6B"
+  },
+  {
+    "artifact": "population_retention_summary.tsv",
+    "sha256": "67a4e1fc9709119f249ed547ae91d4af75d519d69219eca1b134b4d295579d55",
+    "stage": "18D.6C"
+  },
+  {
+    "artifact": "disease_population_retention_summary.tsv",
+    "sha256": "5af4bd24bc9e7dff134cb20d2f7939613ecd99a6d53aee929a67529d24d2b4be",
+    "stage": "18D.6C"
+  },
+  {
+    "artifact": "qc_class_population_retention_summary.tsv",
+    "sha256": "4060c9434ffca4956f7c76391e94e0dbedfdd0b55869c3edf386640ecb7cdece",
+    "stage": "18D.6C"
+  },
+  {
+    "artifact": "population_bias_component_summary.tsv",
+    "sha256": "51aafc27ca8aaa76a65758c9c8d89c6e1725a2a83740932f0a16a5a91c27962d",
+    "stage": "18D.6C"
+  },
+  {
+    "artifact": "overall_composition_bias_summary.tsv",
+    "sha256": "c31ac63972ea235b3e38243cf4fd10e4bd91d887885b33b71e64d7b62088c1d0",
+    "stage": "18D.6C"
+  },
+  {
+    "artifact": "disease_contrast_bias_summary.tsv",
+    "sha256": "05d6b55f379fdac60b21d095d7a40f32d3aaee71de452eda5eaecf49f424df6d",
+    "stage": "18D.6C"
+  },
+  {
+    "artifact": "leave_one_donor_out_summary.tsv",
+    "sha256": "ee6967becb3aa90936fa48e5a395046d19c272eb0a591eaa1b78d47e01a284ac",
+    "stage": "18D.6C"
+  },
+  {
+    "artifact": "pseudobulk_dataset_summary.tsv",
+    "sha256": "98d668b6720d7a2e844dd15e7c11702de6f07edb9582eec2599b6197af425bb3",
+    "stage": "18D.7A"
+  },
+  {
+    "artifact": "population_pseudobulk_summary.tsv",
+    "sha256": "5a165de8ad28e3f659a68530d8ffa1a67a7f0abbddc59728486ca5f5349eea23",
+    "stage": "18D.7A"
+  },
+  {
+    "artifact": "design_filtering_summary.tsv",
+    "sha256": "8fdcab1b9746c77610ff319f681e37fa91668f4ab8e85722f9795fe1cade536f",
+    "stage": "18D.7B"
+  },
+  {
+    "artifact": "common_gene_summary.tsv",
+    "sha256": "d878803308a7fb5cc0e6fc34789d93a97937dde41244405ad8085d908051133a",
+    "stage": "18D.7B"
+  },
+  {
+    "artifact": "sample_threshold_feasibility.tsv",
+    "sha256": "25c01accc516000dc599d2086361510ed1342d0bfe055c20c84588cceaa8f4ac",
+    "stage": "18D.7B"
+  },
+  {
+    "artifact": "edger_fit_diagnostics.tsv",
+    "sha256": "ae31086390993e94aa7eb3f31756848bd10794f33bf5edb553ff2c2ff09f9422",
+    "stage": "18D.8A"
+  },
+  {
+    "artifact": "edger_contrast_summary.tsv",
+    "sha256": "fb8d6e5c35719419ba0c538556ca961d620401bb9d10dcb8a5dc5f475fbecda2",
+    "stage": "18D.8A"
+  },
+  {
+    "artifact": "endothelial_threshold20_summary.tsv",
+    "sha256": "80921ca1dde01f6714062d436e088f20ce20228d28cc40df411e62350df98b95",
+    "stage": "18D.8A"
+  },
+  {
+    "artifact": "deseq2_fit_diagnostics.tsv",
+    "sha256": "a4bd47e0074a5f6edaca8246c879a7b6cecbd01705920ec45612bd7f8f35c5ff",
+    "stage": "18D.8B"
+  },
+  {
+    "artifact": "deseq2_contrast_summary.tsv",
+    "sha256": "b7afcc783c43ca276b4063ac983c804268503c7c869da2255ed9b497119b114f",
+    "stage": "18D.8B"
+  },
+  {
+    "artifact": "deseq2_dataset_summary.tsv",
+    "sha256": "5273b7836adcd5b05e34c6fc3ac129a0985aa8abf47518de2dd4171a37e4be45",
+    "stage": "18D.8B"
+  },
+  {
+    "artifact": "method_agreement_summary.tsv",
+    "sha256": "61e322c2425f9c5e883af1570db0f37df670591e658f5b445bc55859078036bd",
+    "stage": "18D.8B"
+  },
+  {
+    "artifact": "dataset_signal_recovery.tsv",
+    "sha256": "1642ca396a9e24b5c8869910b490335c9fb78e5350b70fe25c6f38d15d688520",
+    "stage": "18D.8C"
+  },
+  {
+    "artifact": "population_contrast_signal_recovery.tsv",
+    "sha256": "4f3ea1dcc664c850bde078c388c6bd0c52036bbac43a296e25762689e339f424",
+    "stage": "18D.8C"
+  },
+  {
+    "artifact": "common_gene_signal_recovery.tsv",
+    "sha256": "e418f3e990f957d6a4357b6e89d2f602fb05256f1ef043552c987e3002d37539",
+    "stage": "18D.8C"
+  },
+  {
+    "artifact": "directional_signal_recovery.tsv",
+    "sha256": "e532551959b750397a531eceb052e46ff4b5a5abd0ddc6145d5a91fca6258f5b",
+    "stage": "18D.8C"
+  },
+  {
+    "artifact": "programmed_effect_recovery.tsv",
+    "sha256": "483594bb6499a3210e7f7afd0c92c76ee9fe5417fa26d5f7c80fccd22c92522d",
+    "stage": "18D.8C"
+  },
+  {
+    "artifact": "oracle_expression_effect_comparison.tsv",
+    "sha256": "b693ab815052d5f8b446ad7bf94279c4d02143a7ba033b583abaea173b6e7b41",
+    "stage": "18D.8C"
+  },
+  {
+    "artifact": "primary_discovery_truth_audit.tsv",
+    "sha256": "97e609f7c1d252d55b9e6c8369978245b7898263af30cd3bb9dc827b9c41f2c5",
+    "stage": "18D.8C"
+  },
+  {
+    "artifact": "primary_programmed_null_discoveries.tsv",
+    "sha256": "f534aefb2c928841c850c269a9cf63caae490ba2ed7208918439fa029c899cf2",
+    "stage": "18D.8C"
+  }
+]

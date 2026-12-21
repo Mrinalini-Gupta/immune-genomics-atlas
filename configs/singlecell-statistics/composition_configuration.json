@@ -1,0 +1,34 @@
+{
+  "synthetic_only": true,
+  "biological_replication_unit": "donor",
+  "donors": 18,
+  "disease_groups": [
+    "HC",
+    "RA",
+    "PsA"
+  ],
+  "donors_per_group": 6,
+  "biological_cell_types": [
+    "Macrophage",
+    "Monocyte",
+    "T_cell",
+    "B_cell",
+    "Fibroblast",
+    "Endothelial"
+  ],
+  "unclassified_category": "Unclassified",
+  "primary_dataset": "A1",
+  "oracle_dataset": "D1",
+  "proportion_denominator": "all_retained_droplets",
+  "unclassified_cells_retained_in_denominator": true,
+  "disease_reference_group": "HC",
+  "design_formula": "~ technical_batch + disease_group",
+  "contrasts": [
+    "RA_vs_HC",
+    "PsA_vs_HC",
+    "RA_vs_PsA"
+  ],
+  "group_means": "equal_weight_per_donor",
+  "inferential_tests_performed": false,
+  "real_data_approved": false
+}

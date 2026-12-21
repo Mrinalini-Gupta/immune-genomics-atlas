@@ -1,0 +1,7 @@
+cell_type	A1_genes	B1_genes	D1_genes	common_all_seven	common_qc_prediction_arms	common_cluster_and_oracle
+Macrophage	2005	1916	1961	1892	1905	1897
+Monocyte	1738	1558	1675	1529	1532	1555
+T_cell	2166	2019	2117	1994	1998	2015
+B_cell	1312	1155	1254	1145	1154	1145
+Fibroblast	2123	2008	2083	1991	1999	1999
+Endothelial	1158	932	1019	928	932	928

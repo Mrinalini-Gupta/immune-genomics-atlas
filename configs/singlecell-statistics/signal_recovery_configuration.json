@@ -1,0 +1,31 @@
+{
+  "synthetic_only": true,
+  "primary_policy": "edgeR_dataset",
+  "primary_dataset": "A1",
+  "oracle_dataset": "D1",
+  "policies": [
+    "edgeR_dataset",
+    "edgeR_family",
+    "DESeq2_dataset",
+    "DESeq2_family",
+    "consensus_dataset"
+  ],
+  "fdr_threshold": 0.05,
+  "programmed_signal_genes": 60,
+  "programmed_signal_hypotheses_per_dataset": 120,
+  "evaluation_truth": "programmed_disease_expression_coefficients",
+  "relative_expression_null_identical_to_programmed_null": false,
+  "full_universe_includes_filtered_genes": true,
+  "matched_analysis_uses_original_fdr_values": true,
+  "zero_discovery_fdp_defined_as_null": true,
+  "simulation_gene_truth_sha256": "c145191a3e6241f58d223df046c35ca7be210f42a917065057cbdf3ce259abeb",
+  "historical_gene_truth_anchors": [
+    {
+      "source": "scratch/single-cell-qc-independent-k91f_szq/validation.json",
+      "manifest_key": "clean/gene_ground_truth.tsv",
+      "sha256": "c145191a3e6241f58d223df046c35ca7be210f42a917065057cbdf3ce259abeb"
+    }
+  ],
+  "thresholds_retuned": false,
+  "models_refitted": false
+}

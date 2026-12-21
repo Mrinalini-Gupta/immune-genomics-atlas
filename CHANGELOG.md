@@ -170,3 +170,16 @@ not a published software version or clinical validation.
   all four model targets under stress.
 - Real-data applicability and cross-platform reproducibility
   have not been established.
+
+### Milestone IV — Synthetic single-cell statistical genomics
+
+- Added donor-level composition and differential abundance analysis.
+- Added exact batch-stratified permutation tests and QC bias decomposition.
+- Added sparse integer pseudobulk aggregation with count conservation.
+- Added expression filtering, TMM offsets and experimental design checks.
+- Added modern edgeR quasi-likelihood and DESeq2 Wald inference.
+- Added simulation truth, oracle and cross-method signal recovery evaluation.
+- Added portable upstream input contracts and statistical execution.
+- Added permanent exact-table reproducibility verification and regression tests.
+- Verified exact reproduction of all 107 scientific tables.
+- Documented synthetic benchmark scope and unresolved R environment limitations.
