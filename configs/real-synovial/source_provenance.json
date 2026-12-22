@@ -1,0 +1,111 @@
+{
+  "historical_base_commit": "d5ea58003751d3cc5bc9e145f0b1cdbd21d5f122",
+  "snapshot_count": 15,
+  "sources": [
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-differential-abundance-QnYVudMo/run_differential_abundance.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/abundance/run_differential_abundance.py",
+      "sha256": "549219c3486f12fdd71369254c37be8eb33837f12a53cc2883bc6975e645aa1b",
+      "stage": "abundance"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-descriptive-abundance-V1ISCzMW/analyse_descriptive_abundance.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/descriptive_abundance/analyse_descriptive_abundance.py",
+      "sha256": "c746e2279f3bd7bb6266525f33d7fa90aa8ecccf603d97dd097cdaf57852818e",
+      "stage": "descriptive_abundance"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-differential-expression-juL9l5cR/fit_expression.R",
+      "repository_path": "src/R/singlecell/real_synovial/snapshots/expression/fit_expression.R",
+      "sha256": "83eef90bfe31ebf3d8fdeffbf55336286cb22986d8a529a7077443292a00f145",
+      "stage": "expression"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-differential-expression-juL9l5cR/run_complete_expression.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/expression/run_complete_expression.py",
+      "sha256": "1d3d336568396d11c3b7075a6ce31004f396bf6d1e2d2f6f90d957e52961cbdf",
+      "stage": "expression"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-cross-transcriptomic-integration-pfkX8ibE/integrate_transcriptomics.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/integration/integrate_transcriptomics.py",
+      "sha256": "a9b694cb11dfcec345a79ab7f82e66d71eefdd473d3567e0222da66d487cf263",
+      "stage": "integration"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-atlas-normalisation-96Wqqw7Q/build_exploratory_atlas.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/normalisation/build_exploratory_atlas.py",
+      "sha256": "3a46a37f25e906df87bb2c9c6e7401dded5230426bc192473293d507654b3090",
+      "stage": "normalisation"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-pathway-enrichment-3NZUQXR7/run_camera.R",
+      "repository_path": "src/R/singlecell/real_synovial/snapshots/pathways/run_camera.R",
+      "sha256": "23033e5f3734592c77ea8207dc100fd7fd749226402bd70863304682faf952f3",
+      "stage": "pathways"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-pathway-enrichment-3NZUQXR7/run_complete_enrichment.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/pathways/run_complete_enrichment.py",
+      "sha256": "255a531705d4e9d1d9a8737747709b267c2528d46f41276580577cfceb555a08",
+      "stage": "pathways"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-pathway-enrichment-3NZUQXR7/run_fgsea.R",
+      "repository_path": "src/R/singlecell/real_synovial/snapshots/pathways/run_fgsea.R",
+      "sha256": "dcc7f8b18a260795dbd4346554c008ad9eefb532957d018b722bd9a8f3af07f4",
+      "stage": "pathways"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-population-evaluation-yysbRZKN/evaluate_analytical_populations.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/populations/evaluate_analytical_populations.py",
+      "sha256": "7f6b3114f3684bc96fd45394d5813a1b9bb6f60a87b191ef3ae94310a50c4a34",
+      "stage": "populations"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-pseudobulk-UmtgnP7x/construct_pseudobulk.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/pseudobulk/construct_pseudobulk.py",
+      "sha256": "41ef69f88a9bfece819fd14689503812043667ddd04408c4b3c4ccb9eca8d475",
+      "stage": "pseudobulk"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-statistical-design-efQu5mBo/review_statistical_design.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/statistical_design/review_statistical_design.py",
+      "sha256": "f563c97fb357f1cb872b79e4c069332a8f8cadf600a510bf8c7735ab8c845596",
+      "stage": "statistical_design"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-snakemake-reproducibility-BtU2pN4Y/audit_workflow.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/reproducibility/audit_workflow.py",
+      "sha256": "40201afb90ebb48787c72e33376049104f207a34924536b27714d57347f735e1",
+      "stage": "reproducibility"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-snakemake-reproducibility-BtU2pN4Y/prepare_workflow.py",
+      "repository_path": "src/python/singlecell/real_synovial/snapshots/reproducibility/prepare_workflow.py",
+      "sha256": "d631bec6b6ea7e6adfef5560efa69f88f30d8f994823e4241a1aad25046e1c09",
+      "stage": "reproducibility"
+    },
+    {
+      "exact_source_snapshot": true,
+      "original_relative_path": "scratch/real-synovial-snakemake-reproducibility-BtU2pN4Y/Snakefile",
+      "repository_path": "workflows/snakemake/real_synovial/snapshots/Snakefile.18R",
+      "sha256": "a82917f2300bcec67d708f57b80bb07e8988395ffa240e87e1f9c11874288ac3",
+      "stage": "reproducibility"
+    }
+  ]
+}

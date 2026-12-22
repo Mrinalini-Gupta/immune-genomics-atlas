@@ -1,0 +1,123 @@
+from pathlib import Path
+
+RUN = config["run"]
+PY = config["analysis_python"]
+
+SCRIPT = str(
+    Path(RUN) / "audit_workflow.py"
+)
+
+CFG = str(
+    Path(RUN) / "workflow_config.json"
+)
+
+def audit(name):
+    return str(
+        Path(RUN) / "audits" / (name + ".json")
+    )
+
+VERIFIED = audit("sources")
+ABUNDANCE = audit("abundance")
+PSEUDOBULK = audit("pseudobulk")
+EXPRESSION = audit("expression")
+PATHWAYS = audit("pathways")
+REPLAY = audit("integration_replay")
+COMPARISON = audit("integration_comparison")
+
+FINAL = str(
+    Path(RUN) / "validation.json"
+)
+
+
+rule all:
+    input:
+        FINAL
+
+
+rule verify_frozen_sources:
+    input:
+        source_files=config["input_files"],
+        script=SCRIPT,
+        configuration=CFG
+    output:
+        VERIFIED
+    threads: 1
+    shell:
+        "{PY:q} -I -B -u {SCRIPT:q} {CFG:q} sources"
+
+
+rule replay_differential_abundance:
+    input:
+        VERIFIED
+    output:
+        ABUNDANCE
+    threads: 1
+    shell:
+        "{PY:q} -I -B -u {SCRIPT:q} {CFG:q} abundance"
+
+
+rule verify_raw_pseudobulk:
+    input:
+        VERIFIED
+    output:
+        PSEUDOBULK
+    threads: 1
+    shell:
+        "{PY:q} -I -B -u {SCRIPT:q} {CFG:q} pseudobulk"
+
+
+rule audit_differential_expression:
+    input:
+        PSEUDOBULK
+    output:
+        EXPRESSION
+    threads: 1
+    shell:
+        "{PY:q} -I -B -u {SCRIPT:q} {CFG:q} expression"
+
+
+rule audit_functional_enrichment:
+    input:
+        EXPRESSION
+    output:
+        PATHWAYS
+    threads: 1
+    shell:
+        "{PY:q} -I -B -u {SCRIPT:q} {CFG:q} pathways"
+
+
+rule replay_cross_transcriptomic_integration:
+    input:
+        ABUNDANCE,
+        PATHWAYS
+    output:
+        REPLAY
+    threads: 1
+    shell:
+        "{PY:q} -I -B -u {SCRIPT:q} {CFG:q} integration_replay"
+
+
+rule compare_reproduced_integration:
+    input:
+        REPLAY
+    output:
+        COMPARISON
+    threads: 1
+    shell:
+        "{PY:q} -I -B -u {SCRIPT:q} {CFG:q} integration_comparison"
+
+
+rule final_research_integrity:
+    input:
+        VERIFIED,
+        ABUNDANCE,
+        PSEUDOBULK,
+        EXPRESSION,
+        PATHWAYS,
+        REPLAY,
+        COMPARISON
+    output:
+        FINAL
+    threads: 1
+    shell:
+        "{PY:q} -I -B -u {SCRIPT:q} {CFG:q} final"

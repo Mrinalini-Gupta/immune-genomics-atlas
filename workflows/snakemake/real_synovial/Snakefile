@@ -1,0 +1,34 @@
+from pathlib import Path
+
+ROOT = Path(config["root"]).resolve()
+
+PYTHON = config["python"]
+
+SCRIPT = str(
+    ROOT / "src/python/singlecell/real_synovial/verify_checkpoint.py"
+)
+
+CONTRACT = str(
+    ROOT / "configs/real-synovial/release_contract.json"
+)
+
+RECEIPT = config["receipt"]
+
+rule all:
+    input:
+        RECEIPT
+
+rule verify_frozen_checkpoint:
+    input:
+        script=SCRIPT,
+        contract=CONTRACT
+    output:
+        RECEIPT
+    params:
+        root=str(ROOT)
+    threads: 1
+    shell:
+        "{PYTHON:q} -I -B -u {input.script:q} "
+        "--root {params.root:q} "
+        "--contract {input.contract:q} "
+        "--output {output:q}"

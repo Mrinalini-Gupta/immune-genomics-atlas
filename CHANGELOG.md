@@ -183,3 +183,14 @@ not a published software version or clinical validation.
 - Added permanent exact-table reproducibility verification and regression tests.
 - Verified exact reproduction of all 107 scientific tables.
 - Documented synthetic benchmark scope and unresolved R environment limitations.
+
+
+## Milestone V - Real synovial transcriptomic analysis
+
+- Archived validated analytical source implementations.
+- Added the frozen checkpoint verification contract.
+- Added a reusable integrity verifier and Snakemake workflow.
+- Documented expression, pathway and cross-study findings.
+- Preserved negative findings and scientific limitations.
+- Added ten synthetic integrity-verification tests.
+- Excluded individual-level human data files and result tables.

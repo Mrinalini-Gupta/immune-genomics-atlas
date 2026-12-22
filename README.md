@@ -521,3 +521,24 @@ for the scientific results, execution instructions and limitations.
 The benchmark remains synthetic. Real-data validity, independent
 R binary reconstruction and cross-platform reproducibility are
 not established.
+
+
+## Milestone V: Real human synovial transcriptomics
+
+The real synovial analysis extends the synthetic single-cell
+benchmarks through quality control, provisional cellular
+annotation, sample-level statistical modelling, functional
+enrichment and descriptive bulk-single-cell integration.
+
+The historical Snakemake reproducibility audit reproduced
+23 integration tables byte-for-byte and verified 1,198
+protected source files.
+
+See [real synovial analysis documentation](docs/singlecell/real_synovial/README.md).
+
+The repository contains code and aggregate methodological
+documentation, not individual-level expression matrices
+or clinical records.
+
+The current workflow verifies frozen local checkpoints.
+It is not an end-to-end raw-data reconstruction pipeline.

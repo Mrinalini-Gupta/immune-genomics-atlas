@@ -1,0 +1,105 @@
+{
+  "checkpoint_manifest_sha256": "1c47e28b01d4219a55719c2dafdf37f4d274a14cb15f6a5ff35291b494ad62dc",
+  "checkpoint_path": "scratch/real-synovial-snakemake-reproducibility-BtU2pN4Y",
+  "checkpoint_scope": "local_frozen_checkpoint_verification",
+  "expected_reproducibility_metrics": {
+    "CAMERA_BH_families_verified": 6,
+    "GSEA_BH_families_verified": 110,
+    "ORA_probabilities_recomputed": 349044,
+    "abundance_permutation_statistics_verified": 5292,
+    "abundance_tests_replayed": 42,
+    "completed_audit_stages": 7,
+    "expression_BH_families_verified": 93,
+    "expression_gene_design_records_verified": 1039678,
+    "integration_byte_identical_tables": 23,
+    "integration_figures_regenerated": 6,
+    "integration_scalar_metrics_reproduced": 20,
+    "integration_table_cells_compared": 9138432,
+    "integration_table_rows_compared": 235109,
+    "integration_tables_reproduced": 23,
+    "pseudobulk_exported_sample_columns_verified": 245,
+    "pseudobulk_gene_conservation_checks": 112,
+    "source_checkpoints_verified": 9,
+    "stringent_cross_study_gene_candidates": 0,
+    "unique_protected_sources_verified": 1198
+  },
+  "historical_base_commit": "d5ea58003751d3cc5bc9e145f0b1cdbd21d5f122",
+  "limitations": {
+    "CAMERA_models_refitted_in_18R": false,
+    "GSEA_models_refitted_in_18R": false,
+    "clinical_donor_independence_certified": false,
+    "confirmatory_inference": false,
+    "expression_models_refitted_in_18R": false,
+    "full_raw_data_pipeline_reexecuted": false,
+    "human_data_in_release": false,
+    "same_contrast_independent_replication": false,
+    "validated_therapeutic_targets": false
+  },
+  "milestone": 5,
+  "scientific_scope": {
+    "S3_candidate_profiles": 190846,
+    "S4_candidate_profiles": 127173,
+    "bulk_contrast": "RA_minus_HC",
+    "bulk_dataset": "GSE89408",
+    "cross_study_multi_evidence_pathways": 116,
+    "exploratory_candidate_genes": 458,
+    "original_gene_features": 33538,
+    "primary_GSEA_discoveries": 1274,
+    "primary_edgeR_discoveries": 35,
+    "reference_pathway_redundancy_groups": 62,
+    "single_cell_contrast": "RA_minus_PsA",
+    "single_cell_datasets": [
+      "GSE200815",
+      "GSE246416"
+    ],
+    "single_cell_multi_evidence_pathways": 421,
+    "stringent_gene_candidates": 0
+  },
+  "source_checkpoints": {
+    "abundance": {
+      "manifest_sha256": "b1f02ab1f4f9cd2ebf383df7f9f53abb426dab04842ef7444d620dd7d8215c0f",
+      "relative_path": "scratch/real-synovial-differential-abundance-QnYVudMo",
+      "status": "real_synovial_exploratory_abundance_review_ready"
+    },
+    "descriptive_abundance": {
+      "manifest_sha256": "05fe6097d3346587e3b6d8a48c40798a3c500d2dc1fb50e23a9690cd67bed288",
+      "relative_path": "scratch/real-synovial-descriptive-abundance-V1ISCzMW",
+      "status": "real_synovial_descriptive_abundance_review_ready"
+    },
+    "expression": {
+      "manifest_sha256": "117a700be8b88acb05b3510bd84e15428f17e40d84c03da881441ed842feeda3",
+      "relative_path": "scratch/real-synovial-differential-expression-juL9l5cR",
+      "status": "real_synovial_exploratory_expression_review_ready"
+    },
+    "integration": {
+      "manifest_sha256": "80fa26457d51a747994d98709fe48354622e9af46f4fe9c19c01a8e770ce8c06",
+      "relative_path": "scratch/real-synovial-cross-transcriptomic-integration-pfkX8ibE",
+      "status": "real_synovial_cross_transcriptomic_integration_review_ready"
+    },
+    "normalisation": {
+      "manifest_sha256": "2a7fcd2a829c25e46449de8bb7d4c19d31b7ab233c0d958803fd2b8684b0d245",
+      "relative_path": "scratch/real-synovial-atlas-normalisation-96Wqqw7Q",
+      "status": "real_synovial_exploratory_atlas_review_ready"
+    },
+    "pathways": {
+      "manifest_sha256": "8d0d8d5d04d99c045f8249fddb932e6941926c9e0f252c4d6af51ffbf52d7e38",
+      "relative_path": "scratch/real-synovial-pathway-enrichment-3NZUQXR7",
+      "status": "real_synovial_functional_enrichment_review_ready"
+    },
+    "populations": {
+      "manifest_sha256": "738b9f563f3da51eeb16f5569384bc1dbf3625ba01915a24ec2090549c36fa5e",
+      "relative_path": "scratch/real-synovial-population-evaluation-yysbRZKN",
+      "status": "real_synovial_analytical_population_review_ready"
+    },
+    "pseudobulk": {
+      "manifest_sha256": "09e0836c2937a0a87d755ee88df673c57fec8d910d9eab1815d07e725075a8be",
+      "relative_path": "scratch/real-synovial-pseudobulk-UmtgnP7x",
+      "status": "real_synovial_pseudobulk_review_ready"
+    },
+    "statistical_design": {
+      "manifest_sha256": "978cb70d51b480d49392f941e81b90857d05ee300b3b5ce3e63adad38f35085d",
+      "relative_path": "scratch/real-synovial-statistical-design-efQu5mBo",
+      "status": "real_synovial_statistical_design_review_ready"
+    }
+  }
+}
