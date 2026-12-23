@@ -1,5 +1,20 @@
 # ImmuneGenomics Atlas
 
+
+<!-- IGA-LIVE-DASHBOARD -->
+
+[![Launch Interactive Dashboard](https://img.shields.io/badge/Launch-Interactive%20Dashboard-176d70?style=for-the-badge&logo=github)](https://mrinalini-gupta.github.io/immune-genomics-atlas/)
+
+**[Explore the live scientific research dashboard](https://mrinalini-gupta.github.io/immune-genomics-atlas/)**
+
+Browse scientific figures, numerical evidence, interactive charts
+and research documentation without installing any software.
+
+[Scientific reports](reports/README.md) ·
+[Executed notebooks](notebooks/README.md) ·
+[Reproducibility](reproducibility/README.md)
+
+
 <!-- IGA-INFRASTRUCTURE-NAVIGATION -->
 
 ## Explore the research
