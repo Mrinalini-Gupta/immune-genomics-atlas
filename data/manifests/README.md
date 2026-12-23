@@ -1,21 +1,23 @@
-# Manifests
+# Scientific data manifests
 
-Dataset identifiers, public source URLs, checksums, versions and acquisition metadata. No restricted data.
+This directory contains dataset identification and acquisition metadata for the research investigation.
 
-## Status
+## Repository contents
 
-Architecture established. Implementation pending.
+| Component | Tracked files |
+|---|---:|
+| [datasets.yaml](datasets.yaml) | 1 |
+| [ishigaki_2022_ra_eur.yaml](ishigaki_2022_ra_eur.yaml) | 1 |
 
-## Registered research datasets
+## Interpretation and implementation scope
 
-| Dataset | Accession | Acquisition status |
-|---|---|---|
-| [Ishigaki RA European GWAS](ishigaki_2022_ra_eur.yaml) | GCST90132223 | Verified with metadata exception |
+Raw biological inputs are excluded from Git. Consult the acquisition and provenance documentation before retrieving or redistributing original data.
 
-The original scientific data remain outside Git.
+## Related repository components
 
-See [IGA-DATA-001](../../docs/research/IGA-DATA-001.md)
-for the unresolved metadata checksum discrepancy.
-
-Dataset-specific licence confirmation and full
-statistical quality control remain pending.
+- [Main repository](../../README.md)
+- [Scientific results](../../results/README.md)
+- [Research reports](../../reports/README.md)
+- [Reproducibility](../../reproducibility/README.md)
+- [Analytical environments](../../environments/README.md)
+- [Research dashboard](../../dashboard/README.md)

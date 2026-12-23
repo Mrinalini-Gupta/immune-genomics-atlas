@@ -1,0 +1,58 @@
+[
+  {
+    "report": "01_integrated_scientific_results.md",
+    "title": "Integrated scientific results",
+    "words": 846,
+    "embedded_png_figures": 4,
+    "sha256": "6d5a5ca948bbf1045b18b13df04a4d70f8b1c5e3e92f959f74d2a7943c8326b5"
+  },
+  {
+    "report": "02_bulk_transcriptomic_report.md",
+    "title": "Bulk transcriptomic research",
+    "words": 784,
+    "embedded_png_figures": 5,
+    "sha256": "544b9e254141a7c755434879842eaec6087cc2d113cf65e3f1997797ef4b5c94"
+  },
+  {
+    "report": "03_single_cell_research_report.md",
+    "title": "Single-cell research",
+    "words": 1260,
+    "embedded_png_figures": 5,
+    "sha256": "1aa9290635a964a61820117eaea1f21702223e88839b2a45ba62edfb39cd781c"
+  },
+  {
+    "report": "04_statistical_genetics_report.md",
+    "title": "Statistical genetics",
+    "words": 836,
+    "embedded_png_figures": 4,
+    "sha256": "f00958c82aa4a54ed182847ec1c5ea9b643c22abab43e8ec633e56cbb4fedea1"
+  },
+  {
+    "report": "05_multiomics_integration_report.md",
+    "title": "Multi-omics integration",
+    "words": 1581,
+    "embedded_png_figures": 6,
+    "sha256": "03ffd880f04ef527dc9aff23f6d1ea3e96f1a310042639387c39d9e4d06716f8"
+  },
+  {
+    "report": "06_statistical_robustness_report.md",
+    "title": "Statistical robustness",
+    "words": 689,
+    "embedded_png_figures": 3,
+    "sha256": "dc29a08988682e0bb6348fd112ed158d02cb3e0292cd7f86e0e5deb4577d704d"
+  },
+  {
+    "report": "07_reproducibility_report.md",
+    "title": "Computational reproducibility",
+    "words": 676,
+    "embedded_png_figures": 0,
+    "sha256": "1945ff45b4dd6b598efd101182f1883fc12be7d410dc47d62ad56764997237f5"
+  },
+  {
+    "report": "08_research_limitations.md",
+    "title": "Research limitations",
+    "words": 714,
+    "embedded_png_figures": 0,
+    "sha256": "cea8ebeeb1b54eb5a64f50ac0ce6e4ba264a64f9c6ba09dc87eb411d9fe79716"
+  }
+]

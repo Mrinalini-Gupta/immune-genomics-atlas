@@ -1,5 +1,20 @@
 # Changelog
 
+## Research infrastructure extension — 2026-12-23
+
+- Implemented the interactive research dashboard using original scientific outputs.
+- Added ten executed derived-evidence notebooks and deterministic validation.
+- Added eight integrated scientific reports with original PNG figures.
+- Implemented an isolated, checksum-verified portable execution bundle.
+- Added Docker specifications and automated container smoke tests.
+- Added repository CI and optional GitHub Pages dashboard deployment.
+- Replaced outdated architectural placeholder documentation.
+- Preserved original published scientific results and analysis scripts.
+
+Docker engine execution and hosted deployment require successful
+execution of the corresponding GitHub workflows.
+
+
 ## Scientific results consolidation — 2026-12-23
 
 ### Scientific evidence

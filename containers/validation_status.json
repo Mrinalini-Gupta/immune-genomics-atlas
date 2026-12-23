@@ -1,0 +1,18 @@
+{
+  "isolated_execution_bundle": "PASS",
+  "bundle_file_identity": "PASS",
+  "notebook_deterministic_reexecution": "PASS",
+  "dashboard_http_tests": "PASS",
+  "private_directory_exclusion": "PASS",
+  "host_python": "3.9.6",
+  "host_platform": "Darwin",
+  "host_architecture": "arm64",
+  "source_commit": "a4ccc85549612648304b7d47f61428140e1832ab",
+  "bundle_file_count": 166,
+  "docker_image_build": "NOT_TESTED",
+  "docker_runtime_execution": "NOT_TESTED",
+  "docker_base_image_digest": "NOT_PINNED",
+  "independent_R_environment_installation": "NOT_TESTED",
+  "full_raw_data_reproduction": "OUTSIDE_CONTAINER_SCOPE",
+  "browser_interaction_testing": "NOT_TESTED"
+}

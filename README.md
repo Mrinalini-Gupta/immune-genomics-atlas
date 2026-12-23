@@ -1,5 +1,51 @@
 # ImmuneGenomics Atlas
 
+<!-- IGA-INFRASTRUCTURE-NAVIGATION -->
+
+## Explore the research
+
+| Research resource | Description |
+|---|---|
+| [Scientific results](results/README.md) | Ten analytical modules, 52 scientific PNG figures and 71 numerical tables |
+| [Integrated reports](reports/README.md) | Eight research reports with embedded figures and executed numerical evidence |
+| [Interactive dashboard](dashboard/README.md) | Searchable tables, original figures and interactive scientific charts |
+| [Executed notebooks](notebooks/README.md) | Ten notebooks containing 36 executed computational cells |
+| [Portable execution](containers/README.md) | Controlled, checksum-verified execution bundle and Docker specification |
+| [Reproducibility](reproducibility/README.md) | Original-source verification and statistical reproduction evidence |
+| [Benchmarks](benchmarks/README.md) | Computational and statistical benchmark records |
+| [Automated workflows](.github/workflows/README.md) | Continuous integration and optional dashboard deployment |
+
+### Launch the research dashboard locally
+
+```bash
+python3 dashboard/serve.py --port 8765
+```
+
+Open <http://127.0.0.1:8765/dashboard/>.
+
+The dashboard uses the original published PNG images and numerical
+tables. It does not require additional Python or JavaScript packages.
+
+### Read the integrated scientific investigation
+
+Start with the [integrated scientific results](reports/01_integrated_scientific_results.md)
+and the [research limitations](reports/08_research_limitations.md).
+
+### Execution and validation scope
+
+The dashboard, executed notebooks, generated reports and isolated
+host execution bundle have passed their local validation suites.
+
+GitHub Actions provides additional cross-platform checks.
+Docker execution and hosted deployment must be verified from
+actual workflow results.
+
+These infrastructure components do not constitute a new
+biological analysis or independent replication.
+
+<!-- IGA-INFRASTRUCTURE-NAVIGATION-END -->
+
+
 **Integrative computational genomics and statistical investigation of inflammatory arthritis**
 
 An exploratory research project integrating bulk RNA sequencing,

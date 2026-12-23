@@ -1,0 +1,91 @@
+name: Scientific repository validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Repository foundation
+        run: make validate
+
+      - name: Published input integrity
+        run: python3 reproducibility/reproduce.py --module verify
+
+      - name: Dashboard validation
+        run: |
+          node --check dashboard/assets/app.js
+          node dashboard/tests/test_tables.js
+          python3 -m unittest discover -s dashboard/tests -v
+
+      - name: Notebook validation
+        run: |
+          python3 notebooks/build_notebooks.py --check
+          python3 -m unittest discover -s notebooks/tests -v
+
+      - name: Scientific report validation
+        run: |
+          python3 reports/build_reports.py --check
+          python3 -m unittest discover -s reports/tests -v
+
+      - name: Restricted static website
+        run: |
+          python3 dashboard/build_site.py \
+            --output "$RUNNER_TEMP/iga-site"
+
+      - name: Verify original result files unchanged
+        run: git diff --exit-code -- results reproducibility
+
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build controlled execution context
+        run: |
+          python3 containers/build_context.py \
+            --output "$RUNNER_TEMP/iga-context"
+
+      - name: Build and execute Docker container
+        run: |
+          bash containers/smoke_test.sh \
+            "$RUNNER_TEMP/iga-context"

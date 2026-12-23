@@ -1,0 +1,1973 @@
+{
+  "title": "Immune Genomics Atlas",
+  "author": "Mrinalini Gupta",
+  "scientific_scope": "Exploratory inflammatory arthritis research",
+  "source_commit": "a4ccc85549612648304b7d47f61428140e1832ab",
+  "counts": {
+    "modules": 10,
+    "figures": 53,
+    "tables": 71
+  },
+  "overview": {
+    "name": "research_architecture",
+    "path": "results/overview/research_architecture.png",
+    "width": 3850,
+    "height": 2800,
+    "bytes": 164457,
+    "sha256": "07cd1f911c46f16a370c93f5e6ea0b4e07f07492ace6c10146ac262c89258ec6"
+  },
+  "modules": [
+    {
+      "id": "bulk_transcriptomics",
+      "title": "Bulk transcriptomics",
+      "subtitle": "Differential expression and minimum-effect inference",
+      "interpretation": "Compare edgeR, limma-voom and DESeq2 across the primary rheumatoid arthritis contrast. Cohort imbalance and method-specific test availability require careful interpretation.",
+      "documentation": "results/bulk_transcriptomics/README.md",
+      "figures": [
+        {
+          "name": "H01_Bulk_formal_minimum_effect",
+          "path": "results/bulk_transcriptomics/figures/H01_Bulk_formal_minimum_effect.png",
+          "width": 4000,
+          "height": 2400,
+          "bytes": 144690,
+          "sha256": "ffd864b8f1063eee1f4584afef8b121e7d6d570600bd3ae9fa4eea975ea42d48"
+        },
+        {
+          "name": "H02_Bulk_directional_consensus",
+          "path": "results/bulk_transcriptomics/figures/H02_Bulk_directional_consensus.png",
+          "width": 4000,
+          "height": 2400,
+          "bytes": 165282,
+          "sha256": "34e89576f115d726e52b9b25ffdb3fdf6b9699b02e60893c70ec40e7a91b6a7e"
+        },
+        {
+          "name": "H03_Observed_vs_formal_effect",
+          "path": "results/bulk_transcriptomics/figures/H03_Observed_vs_formal_effect.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 154146,
+          "sha256": "9c719cc15eb737d86b9effeafc73ce3abf0a1e2be9c668139d796f396b773e70"
+        },
+        {
+          "name": "H05_Historical_bulk_MA",
+          "path": "results/bulk_transcriptomics/figures/H05_Historical_bulk_MA.png",
+          "width": 4000,
+          "height": 2400,
+          "bytes": 1675487,
+          "sha256": "2477eab3145884215a6eacb21dfc4fb93e76a6d030cbd8810c7b1682cf2422e3"
+        },
+        {
+          "name": "H06_Extreme_effect_sparsity",
+          "path": "results/bulk_transcriptomics/figures/H06_Extreme_effect_sparsity.png",
+          "width": 4000,
+          "height": 2400,
+          "bytes": 1188063,
+          "sha256": "7c58c868d3538d8188b3078836e829d61e9cbc2975bb373583460e6f519898b8"
+        },
+        {
+          "name": "H07_Extreme_effect_uncertainty",
+          "path": "results/bulk_transcriptomics/figures/H07_Extreme_effect_uncertainty.png",
+          "width": 4000,
+          "height": 2400,
+          "bytes": 793089,
+          "sha256": "2d8830d490d58036864bda61315b8f57cf9f0c87ee3af1db8e52abe88347e02a"
+        },
+        {
+          "name": "H08_DESeq2_test_availability",
+          "path": "results/bulk_transcriptomics/figures/H08_DESeq2_test_availability.png",
+          "width": 4000,
+          "height": 1800,
+          "bytes": 140200,
+          "sha256": "32e04c4bebbace3c134dcf504d837dd4537e86b64d6370b05d2825f0177b3519"
+        },
+        {
+          "name": "H09_Cohort_balance",
+          "path": "results/bulk_transcriptomics/figures/H09_Cohort_balance.png",
+          "width": 4000,
+          "height": 2200,
+          "bytes": 157965,
+          "sha256": "b8cb4a83f8ffb35ec15e8a832b921b3e2f662eb193d16e4139dff12a71a657bc"
+        },
+        {
+          "name": "H11_Abundance_stratified_discoveries",
+          "path": "results/bulk_transcriptomics/figures/H11_Abundance_stratified_discoveries.png",
+          "width": 6000,
+          "height": 2400,
+          "bytes": 317886,
+          "sha256": "ac6f3369c4b8b8edcdfe85bed1f70564116ea8d1c241d5999a6359ec8d38ac65"
+        },
+        {
+          "name": "H12_Early_established_RA_concordance",
+          "path": "results/bulk_transcriptomics/figures/H12_Early_established_RA_concordance.png",
+          "width": 4000,
+          "height": 3200,
+          "bytes": 685944,
+          "sha256": "50856efe55a592e01b980930b5eb2924b04b98347e0198d8e0d0608604260833"
+        },
+        {
+          "name": "H13_Direct_stage_evidence",
+          "path": "results/bulk_transcriptomics/figures/H13_Direct_stage_evidence.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 179535,
+          "sha256": "1bde793582b8194bb950f7f374a9922201404de90e301aa75fbe845fef019061"
+        },
+        {
+          "name": "H14_Secondary_contrast_summary",
+          "path": "results/bulk_transcriptomics/figures/H14_Secondary_contrast_summary.png",
+          "width": 4800,
+          "height": 2600,
+          "bytes": 215954,
+          "sha256": "95c47d98ae3c82252fccde2cb847ec9ff048385e4e500f0c24f54c17234ed66e"
+        },
+        {
+          "name": "H15_Final_bulk_formal_volcano",
+          "path": "results/bulk_transcriptomics/figures/H15_Final_bulk_formal_volcano.png",
+          "width": 4800,
+          "height": 3600,
+          "bytes": 1354582,
+          "sha256": "e232d09d067834fa73722652760bff350eaad7b48346588d7a55aa179fed716a"
+        }
+      ],
+      "tables": [
+        {
+          "name": "abundance_stratified_discovery_summary.tsv",
+          "path": "results/bulk_transcriptomics/tables/abundance_stratified_discovery_summary.tsv",
+          "columns": [
+            "method",
+            "threshold",
+            "abundance",
+            "family_records",
+            "available",
+            "discoveries",
+            "discovery_fraction_all",
+            "discovery_fraction_available"
+          ],
+          "rows": 42,
+          "bytes": 3064,
+          "sha256": "ab092f8c3ff8558c23c031c94d834d9ea8f3d258d4ff26080d87ddbf651dc782"
+        },
+        {
+          "name": "bulk_formal_inference_summary.tsv",
+          "path": "results/bulk_transcriptomics/tables/bulk_formal_inference_summary.tsv",
+          "columns": [
+            "method",
+            "minimum_log2FC",
+            "family_size",
+            "available",
+            "unavailable",
+            "discoveries",
+            "positive_discoveries",
+            "negative_discoveries",
+            "discovery_fraction"
+          ],
+          "rows": 7,
+          "bytes": 557,
+          "sha256": "1155e2d0d46192cf9d6cc9e01c51b59255d23064a388a5df320d08e2add9042e"
+        },
+        {
+          "name": "bulk_minimum_effect_agreement.tsv",
+          "path": "results/bulk_transcriptomics/tables/bulk_minimum_effect_agreement.tsv",
+          "columns": [
+            "threshold",
+            "jointly_evaluable",
+            "limma_discoveries",
+            "DESeq2_discoveries",
+            "shared_discoveries",
+            "shared_directional_discoveries",
+            "opposite_direction_discoveries",
+            "discovery_Jaccard",
+            "effect_spearman"
+          ],
+          "rows": 3,
+          "bytes": 384,
+          "sha256": "e1bea989919a9842e22df03fbdb26a231293ae93936553ea7b12af86658767b1"
+        },
+        {
+          "name": "cohort_covariate_summary.tsv",
+          "path": "results/bulk_transcriptomics/tables/cohort_covariate_summary.tsv",
+          "columns": [
+            "group",
+            "samples",
+            "age10_mean",
+            "age10_SD",
+            "age10_median",
+            "age10_min",
+            "age10_max",
+            "male_samples",
+            "male_fraction",
+            "median_retained_library_size",
+            "median_DESeq2_size_factor"
+          ],
+          "rows": 2,
+          "bytes": 425,
+          "sha256": "f02615d1c0a7de5aa5f5b0d6aa7ad7a63fcfe8bc423094a209f047b495943965"
+        },
+        {
+          "name": "cohort_standardised_differences.tsv",
+          "path": "results/bulk_transcriptomics/tables/cohort_standardised_differences.tsv",
+          "columns": [
+            "covariate",
+            "standardised_difference"
+          ],
+          "rows": 4,
+          "bytes": 193,
+          "sha256": "56947fed3b0ff0dc7d469404de3d935fa215038ce7e59d8225ad2515cfc351cf"
+        },
+        {
+          "name": "direct_stage_evidence_summary.tsv",
+          "path": "results/bulk_transcriptomics/tables/direct_stage_evidence_summary.tsv",
+          "columns": [
+            "discovery_category",
+            "comparable_features",
+            "significant_direct_stage_contrast",
+            "fraction_with_stage_evidence"
+          ],
+          "rows": 5,
+          "bytes": 298,
+          "sha256": "35762889749647bc30bfe9143f5530bdbe84c0e8b14020d0e6ad52a5cd005f47"
+        },
+        {
+          "name": "discordant_feature_summary.tsv",
+          "path": "results/bulk_transcriptomics/tables/discordant_feature_summary.tsv",
+          "columns": [
+            "discordant_features",
+            "median_DESeq2_absolute_effect",
+            "median_limma_absolute_effect",
+            "maximum_group_zero_fraction",
+            "edgeR_agrees_with_DESeq2",
+            "edgeR_agrees_with_limma"
+          ],
+          "rows": 1,
+          "bytes": 215,
+          "sha256": "0681ff1bc0c82d310aa32c647733c1fa0ab222d83c261d952c8facbe1b3266f9"
+        },
+        {
+          "name": "early_established_RA_concordance.tsv",
+          "path": "results/bulk_transcriptomics/tables/early_established_RA_concordance.tsv",
+          "columns": [
+            "comparable_features",
+            "effect_spearman",
+            "early_only",
+            "established_only",
+            "shared_directional",
+            "shared_opposite",
+            "neither"
+          ],
+          "rows": 1,
+          "bytes": 153,
+          "sha256": "671caddab83cb7cfdd6c68494c5f145679c389f64e18974f1d8d3c8d8a8ac236"
+        },
+        {
+          "name": "extreme_effect_summary.tsv",
+          "path": "results/bulk_transcriptomics/tables/extreme_effect_summary.tsv",
+          "columns": [
+            "threshold",
+            "features",
+            "available_pvalues",
+            "FDR_discoveries",
+            "median_baseMean",
+            "median_SE",
+            "median_maximum_zero_fraction",
+            "at_least_one_group_all_zero",
+            "at_least_one_group_90pct_zero",
+            "median_limma_effect_difference",
+            "median_edgeR_effect_difference"
+          ],
+          "rows": 3,
+          "bytes": 498,
+          "sha256": "3e19a790027786a962aa4d401509c8150bc1add7ca55f9e623f37efa2df05be0"
+        },
+        {
+          "name": "historical_edgeR_object_audit.tsv",
+          "path": "results/bulk_transcriptomics/tables/historical_edgeR_object_audit.tsv",
+          "columns": [
+            "biological_samples",
+            "design_columns",
+            "coefficient",
+            "orientation",
+            "genes",
+            "historical_discoveries",
+            "saved_fit_discoveries",
+            "maximum_pvalue_difference",
+            "discovery_set_identical"
+          ],
+          "rows": 1,
+          "bytes": 216,
+          "sha256": "0b2f36ad58fe8fed3c1ca3af7791ee8d127517f8a4208ff8c2ef8600b93ec681"
+        },
+        {
+          "name": "model_summary.tsv",
+          "path": "results/bulk_transcriptomics/tables/model_summary.tsv",
+          "columns": [
+            "model",
+            "samples",
+            "cases",
+            "controls",
+            "tested_features",
+            "omitted_zero_features",
+            "design_rank",
+            "design_columns",
+            "residual_df",
+            "condition_number",
+            "FDR_significant",
+            "higher_in_RA",
+            "lower_in_RA",
+            "FDR_significant_abs_logFC_ge_1",
+            "minimum_FDR"
+          ],
+          "rows": 5,
+          "bytes": 730,
+          "sha256": "9774547de11953bafcf7c5fbcdd80fe37bb3c9364e1f63413a591915d75ddff3"
+        },
+        {
+          "name": "observed_filter_vs_formal_inference.tsv",
+          "path": "results/bulk_transcriptomics/tables/observed_filter_vs_formal_inference.tsv",
+          "columns": [
+            "method",
+            "threshold",
+            "jointly_evaluable",
+            "observed_effect_filter",
+            "formal_minimum_effect"
+          ],
+          "rows": 4,
+          "bytes": 194,
+          "sha256": "5a4775533e3b1fe2bcfc5f26934ff308f97e0fd10147e11e7fd6b49b7f003efa"
+        },
+        {
+          "name": "secondary_full_family_audit.tsv",
+          "path": "results/bulk_transcriptomics/tables/secondary_full_family_audit.tsv",
+          "columns": [
+            "contrast",
+            "label",
+            "cases",
+            "controls",
+            "tested_features",
+            "local_discoveries",
+            "pooled_discoveries",
+            "local_fraction",
+            "pooled_fraction",
+            "higher_in_case",
+            "lower_in_case"
+          ],
+          "rows": 4,
+          "bytes": 610,
+          "sha256": "98c3bd37d20a9cc72bad290b555e2b1fdad3d98652145391ee09ddc5f0908ee8"
+        },
+        {
+          "name": "secondary_pooled_count_verification.tsv",
+          "path": "results/bulk_transcriptomics/tables/secondary_pooled_count_verification.tsv",
+          "columns": [
+            "contrast",
+            "tested",
+            "historical_local",
+            "recomputed_local",
+            "historical_pooled",
+            "recomputed_pooled",
+            "local_match",
+            "pooled_match"
+          ],
+          "rows": 4,
+          "bytes": 366,
+          "sha256": "5fe4856123b135960bf07a0567036560338b0e4341ba48aeb0cb9a7a774c8862"
+        }
+      ],
+      "charts": [
+        {
+          "table": "bulk_formal_inference_summary.tsv",
+          "title": "Method-specific differential expression",
+          "label": "method",
+          "value": "discoveries",
+          "where": {
+            "minimum_log2FC": 0
+          },
+          "unit": "Discoveries",
+          "note": "Ordinary null tests; method-specific evaluable families.",
+          "points": [
+            {
+              "label": "DESeq2",
+              "value": 14626.0
+            },
+            {
+              "label": "Historical_edgeR_QL",
+              "value": 14885.0
+            },
+            {
+              "label": "Limma_voom",
+              "value": 14177.0
+            }
+          ],
+          "source": "results/bulk_transcriptomics/tables/bulk_formal_inference_summary.tsv"
+        }
+      ]
+    },
+    {
+      "id": "single_cell_atlas",
+      "title": "Single-cell atlas",
+      "subtitle": "Cell populations and annotation uncertainty",
+      "interpretation": "Explore provisional cell populations, balanced embeddings and strict marker-supported annotations. Retained profiles are not independent biological replicates.",
+      "documentation": "results/single_cell_atlas/README.md",
+      "figures": [
+        {
+          "name": "S01_Atlas_annotation_profile_counts",
+          "path": "results/single_cell_atlas/figures/S01_Atlas_annotation_profile_counts.png",
+          "width": 5200,
+          "height": 2800,
+          "bytes": 174801,
+          "sha256": "eda4be7b38713e46b72c88e8b6c93ccaeef761a66b759b49a98c251ca58e2547"
+        },
+        {
+          "name": "S02_Atlas_annotation_fractions",
+          "path": "results/single_cell_atlas/figures/S02_Atlas_annotation_fractions.png",
+          "width": 5200,
+          "height": 2800,
+          "bytes": 200667,
+          "sha256": "3a2182a890a2d2173d07396882ab91b9c37442e655713b65a5f30485640462a1"
+        },
+        {
+          "name": "UMAP_annotation_uncertainty",
+          "path": "results/single_cell_atlas/figures/UMAP_annotation_uncertainty.png",
+          "width": 2640,
+          "height": 1760,
+          "bytes": 1164307,
+          "sha256": "81635a0b83b973edc203c7439ac8b6b61fa89e8655b219491de66a13681c8824"
+        },
+        {
+          "name": "UMAP_balanced_lineage_comparison",
+          "path": "results/single_cell_atlas/figures/UMAP_balanced_lineage_comparison.png",
+          "width": 3200,
+          "height": 1400,
+          "bytes": 1466735,
+          "sha256": "9d7554bb85ca619140759591fe5884144a29ae2c389a28605b2003e82f2c3535"
+        },
+        {
+          "name": "UMAP_provisional_cell_types",
+          "path": "results/single_cell_atlas/figures/UMAP_provisional_cell_types.png",
+          "width": 2640,
+          "height": 1760,
+          "bytes": 864432,
+          "sha256": "7dc820ab46b9cedbd433738c8fc5a06065375f8ddeb535290e200a1e038c2cf2"
+        },
+        {
+          "name": "cluster_annotation_evidence",
+          "path": "results/single_cell_atlas/figures/cluster_annotation_evidence.png",
+          "width": 2640,
+          "height": 1540,
+          "bytes": 78711,
+          "sha256": "70d261a8a5b68257fba16a0784e84bdff4c650aeee6121fb53e27e0970debcae"
+        }
+      ],
+      "tables": [
+        {
+          "name": "atlas_population_annotation_inventory.tsv",
+          "path": "results/single_cell_atlas/tables/atlas_population_annotation_inventory.tsv",
+          "columns": [
+            "population",
+            "summed_broad_annotation_records",
+            "summed_strict_annotation_records",
+            "annotation_categories",
+            "interpretation"
+          ],
+          "rows": 2,
+          "bytes": 311,
+          "sha256": "a4e5bb464002688658c027acd4cc3e77de5dfbc3671978b41b433fd901663bd4"
+        },
+        {
+          "name": "balanced_embedding_group_summary.tsv",
+          "path": "results/single_cell_atlas/tables/balanced_embedding_group_summary.tsv",
+          "columns": [
+            "disease_group",
+            "biological_samples",
+            "available_profiles",
+            "training_profiles",
+            "training_fraction"
+          ],
+          "rows": 3,
+          "bytes": 192,
+          "sha256": "f942acdde65161631bf5b4a74ea6d9e03c54b771bc560a327d82be51ba0cdb83"
+        },
+        {
+          "name": "cohort_annotation_summary.tsv",
+          "path": "results/single_cell_atlas/tables/cohort_annotation_summary.tsv",
+          "columns": [
+            "population",
+            "annotation",
+            "broad_cluster_profiles",
+            "strict_marker_supported_profiles",
+            "broad_cluster_fraction",
+            "strict_annotation_fraction"
+          ],
+          "rows": 14,
+          "bytes": 999,
+          "sha256": "a49643ee876b0921aab9f7c6bcc76501f4880a977c922627555a5dddf5102e7c"
+        }
+      ],
+      "charts": [
+        {
+          "table": "balanced_embedding_group_summary.tsv",
+          "title": "Retained profiles by disease group",
+          "label": "disease_group",
+          "value": "available_profiles",
+          "unit": "Profiles",
+          "note": "Profiles are nested within sample-associated captures.",
+          "points": [
+            {
+              "label": "HC",
+              "value": 32492.0
+            },
+            {
+              "label": "PsA",
+              "value": 125617.0
+            },
+            {
+              "label": "RA",
+              "value": 32737.0
+            }
+          ],
+          "source": "results/single_cell_atlas/tables/balanced_embedding_group_summary.tsv"
+        }
+      ]
+    },
+    {
+      "id": "differential_abundance",
+      "title": "Differential abundance",
+      "subtitle": "Sample-level permutation inference",
+      "interpretation": "Compare rheumatoid and psoriatic arthritis using exact sample-label permutations. The primary comparison does not establish significant abundance changes after FDR control.",
+      "documentation": "results/differential_abundance/README.md",
+      "figures": [
+        {
+          "name": "A01_Differential_abundance_effects",
+          "path": "results/differential_abundance/figures/A01_Differential_abundance_effects.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 175161,
+          "sha256": "8f31f6a3137648e30a99e8c53ae3b7e9f843b4bcd26165afb79311e32d6b36a1"
+        },
+        {
+          "name": "A02_Exact_permutation_distributions",
+          "path": "results/differential_abundance/figures/A02_Exact_permutation_distributions.png",
+          "width": 5200,
+          "height": 3200,
+          "bytes": 213410,
+          "sha256": "98f12f782751882ca1aae875712285f4114cf30ad1c95bf7a460ed71ea3adba7"
+        },
+        {
+          "name": "A03_Differential_abundance_probabilities",
+          "path": "results/differential_abundance/figures/A03_Differential_abundance_probabilities.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 201198,
+          "sha256": "5f7dc82f3256718793db08a6ac5a872ddcf578a355ab69046b3835595a302314"
+        }
+      ],
+      "tables": [
+        {
+          "name": "permutation_probability_verification.tsv",
+          "path": "results/differential_abundance/tables/permutation_probability_verification.tsv",
+          "columns": [
+            "annotation",
+            "extreme"
+          ],
+          "rows": 6,
+          "bytes": 193,
+          "sha256": "e52d7a237a0870ded23bec3e22da36caf70bde4af940415c72dcb68ea75fc58b"
+        },
+        {
+          "name": "primary_B2_abundance_results.tsv",
+          "path": "results/differential_abundance/tables/primary_B2_abundance_results.tsv",
+          "columns": [
+            "arm",
+            "annotation",
+            "primary_analysis",
+            "RA_samples",
+            "PsA_samples",
+            "RA_mean_abundance_pct",
+            "PsA_mean_abundance_pct",
+            "RA_minus_PsA_difference_pp",
+            "absolute_effect_pp",
+            "exact_permutation_pvalue",
+            "extreme_allocations",
+            "total_allocations",
+            "leave_one_out_min_pp",
+            "leave_one_out_max_pp",
+            "leave_one_out_direction_stable",
+            "clinical_adjustment_performed",
+            "validated_disease_association",
+            "BH_FDR",
+            "FDR_below_0_05"
+          ],
+          "rows": 6,
+          "bytes": 1589,
+          "sha256": "966a93333d8dd8ae922e1f713f89ac53e4a832203eda3b0039f3b11b955e45ba"
+        }
+      ],
+      "charts": [
+        {
+          "table": "primary_B2_abundance_results.tsv",
+          "title": "RA minus PsA abundance differences",
+          "label": "annotation",
+          "value": "RA_minus_PsA_difference_pp",
+          "unit": "Percentage points",
+          "note": "Descriptive effects; consult the FDR and permutation results.",
+          "points": [
+            {
+              "label": "Fibroblast",
+              "value": -16.508065098567226
+            },
+            {
+              "label": "Endothelial",
+              "value": 9.72263469108756
+            },
+            {
+              "label": "T_NK_lymphocyte",
+              "value": 4.158568266091846
+            },
+            {
+              "label": "Mural",
+              "value": 0.23762159915700454
+            },
+            {
+              "label": "Plasma_cell",
+              "value": -1.0697316614919938
+            },
+            {
+              "label": "Myeloid",
+              "value": 1.0172366616616162
+            }
+          ],
+          "source": "results/differential_abundance/tables/primary_B2_abundance_results.tsv"
+        }
+      ]
+    },
+    {
+      "id": "pseudobulk_expression",
+      "title": "Pseudobulk expression",
+      "subtitle": "Population-specific expression models",
+      "interpretation": "Inspect sample-level differential expression and model sensitivity. TMEM196 is an exploratory, method-dependent finding rather than a validated biomarker.",
+      "documentation": "results/pseudobulk_expression/README.md",
+      "figures": [
+        {
+          "name": "G01_QL_effect_concordance",
+          "path": "results/pseudobulk_expression/figures/G01_QL_effect_concordance.png",
+          "width": 4800,
+          "height": 2000,
+          "bytes": 296328,
+          "sha256": "f9e2cd32270f76cb2f4a4f6ffe14f54fc41c9d567efa3c8fb64a41f2f61b556c"
+        },
+        {
+          "name": "G02_QL_probability_concordance",
+          "path": "results/pseudobulk_expression/figures/G02_QL_probability_concordance.png",
+          "width": 4800,
+          "height": 2000,
+          "bytes": 553390,
+          "sha256": "af8a9b58e85cc3a1c71510100e59abfb8f1b657d91a525b350bf28bc4e88a61b"
+        },
+        {
+          "name": "G03_QL_discovery_sensitivity",
+          "path": "results/pseudobulk_expression/figures/G03_QL_discovery_sensitivity.png",
+          "width": 3600,
+          "height": 2200,
+          "bytes": 99719,
+          "sha256": "3a22ae333994b627f4d042ca6547f022764687197380a827954765e8e181d6a1"
+        },
+        {
+          "name": "G04_Final_minimum_effect_inference",
+          "path": "results/pseudobulk_expression/figures/G04_Final_minimum_effect_inference.png",
+          "width": 5200,
+          "height": 3600,
+          "bytes": 229593,
+          "sha256": "0109f92cc4ced32fc1053ccb805c0ff1a6b3ead093dcda4bc17645679fcd8852"
+        },
+        {
+          "name": "G05_Numerical_failure_diagnostics",
+          "path": "results/pseudobulk_expression/figures/G05_Numerical_failure_diagnostics.png",
+          "width": 3600,
+          "height": 2200,
+          "bytes": 155552,
+          "sha256": "5daf9006e47548bf9c7eb6aa7902b5ded4a39d764b36b68a07df33aaf622b4b1"
+        },
+        {
+          "name": "T02_TMEM196_exact_model_evidence",
+          "path": "results/pseudobulk_expression/figures/T02_TMEM196_exact_model_evidence.png",
+          "width": 4800,
+          "height": 3600,
+          "bytes": 337932,
+          "sha256": "e5568a45cd0681eba018d106234c6ae7110119ba3d2f09deb82e8ed938988e65"
+        }
+      ],
+      "tables": [
+        {
+          "name": "QL_statistic_diagnostics.tsv",
+          "path": "results/pseudobulk_expression/tables/QL_statistic_diagnostics.tsv",
+          "columns": [
+            "annotation",
+            "implementation",
+            "input_common_dispersion",
+            "median_df_total",
+            "median_F_statistic",
+            "minimum_pvalue",
+            "FDR_discoveries"
+          ],
+          "rows": 6,
+          "bytes": 675,
+          "sha256": "afccdd855ae8e66d5cd70da5bd027a6db3bed17063a905cfef26f0f538a24030"
+        },
+        {
+          "name": "TMEM196_controlled_QL_evidence.tsv",
+          "path": "results/pseudobulk_expression/tables/TMEM196_controlled_QL_evidence.tsv",
+          "columns": [
+            "gene_id",
+            "annotation",
+            "modern_logFC",
+            "modern_F",
+            "modern_pvalue",
+            "modern_FDR",
+            "legacy_logFC",
+            "legacy_F",
+            "legacy_pvalue",
+            "legacy_FDR",
+            "historical_logFC",
+            "historical_pvalue",
+            "historical_FDR"
+          ],
+          "rows": 1,
+          "bytes": 394,
+          "sha256": "a111c8e51bb1872aa6cb1bb41550c98df6e28624909c7d915f0e085d8fa9a9ad"
+        },
+        {
+          "name": "TMEM196_controlled_pooled_evidence.tsv",
+          "path": "results/pseudobulk_expression/tables/TMEM196_controlled_pooled_evidence.tsv",
+          "columns": [
+            "gene_id",
+            "annotation",
+            "modern_logFC",
+            "modern_F",
+            "modern_pvalue",
+            "modern_FDR",
+            "legacy_logFC",
+            "legacy_F",
+            "legacy_pvalue",
+            "legacy_FDR",
+            "historical_logFC",
+            "historical_pvalue",
+            "historical_FDR",
+            "modern_pooled_FDR",
+            "legacy_pooled_FDR"
+          ],
+          "rows": 1,
+          "bytes": 467,
+          "sha256": "115de1011e79f7983ec4b23f94946aaeb47c6b7a4709facb1f08a7cd9864a5d1"
+        },
+        {
+          "name": "TMEM196_exact_model_evidence.tsv",
+          "path": "results/pseudobulk_expression/tables/TMEM196_exact_model_evidence.tsv",
+          "columns": [
+            "model",
+            "threshold",
+            "log2FC",
+            "pvalue",
+            "local_FDR",
+            "pooled_FDR",
+            "gene_id",
+            "annotation",
+            "RA_samples",
+            "PsA_samples"
+          ],
+          "rows": 9,
+          "bytes": 1157,
+          "sha256": "e93d0a8149c639ddf29558b52b52863047e52baab5fabae3c69d854621f96161"
+        },
+        {
+          "name": "TMEM196_omission_summary.tsv",
+          "path": "results/pseudobulk_expression/tables/TMEM196_omission_summary.tsv",
+          "columns": [
+            "method",
+            "planned",
+            "filtered",
+            "estimated",
+            "failed",
+            "negative_effects",
+            "complete_direction_stability"
+          ],
+          "rows": 1,
+          "bytes": 114,
+          "sha256": "f6ae2c59bd7c94a23a59c881077b363fa1e1139415fe9cc87514398f5b4bd953"
+        },
+        {
+          "name": "TMEM196_valid_method_evidence.tsv",
+          "path": "results/pseudobulk_expression/tables/TMEM196_valid_method_evidence.tsv",
+          "columns": [
+            "annotation",
+            "method",
+            "threshold",
+            "gene_id",
+            "RA_samples",
+            "PsA_samples",
+            "log2FC",
+            "pvalue",
+            "local_FDR",
+            "pooled_FDR",
+            "pooled_status"
+          ],
+          "rows": 7,
+          "bytes": 1070,
+          "sha256": "ff98ca3ed0c6938cd637bfcb8f3491589716048f8efe5cae33a5e328c2dcf89e"
+        },
+        {
+          "name": "aggregate_omission_fit_inventory.tsv",
+          "path": "results/pseudobulk_expression/tables/aggregate_omission_fit_inventory.tsv",
+          "columns": [
+            "job_id",
+            "omission_records",
+            "minimum_retained_genes",
+            "maximum_retained_genes",
+            "minimum_overlapping_genes",
+            "maximum_overlapping_genes"
+          ],
+          "rows": 3,
+          "bytes": 236,
+          "sha256": "64d510a224bded4470c1e21db69dbaa611ac36b1a15fb87d49873b70b6578b69"
+        },
+        {
+          "name": "biological_sample_inventory.tsv",
+          "path": "results/pseudobulk_expression/tables/biological_sample_inventory.tsv",
+          "columns": [
+            "annotation",
+            "RA_samples",
+            "PsA_samples",
+            "original_genes",
+            "retained_genes"
+          ],
+          "rows": 3,
+          "bytes": 141,
+          "sha256": "fe2c65234f2b7474ba4ea56c9c5635ad22719914e8b75aea0ffb16a56aff0202"
+        },
+        {
+          "name": "controlled_QL_pooled_discoveries.tsv",
+          "path": "results/pseudobulk_expression/tables/controlled_QL_pooled_discoveries.tsv",
+          "columns": [
+            "annotation",
+            "modern",
+            "legacy"
+          ],
+          "rows": 3,
+          "bytes": 68,
+          "sha256": "6cf87be253088ddb596ec1ac0a9e90955a66319e1e4078d57ff2d6e2ca04ce50"
+        },
+        {
+          "name": "controlled_QL_summary.tsv",
+          "path": "results/pseudobulk_expression/tables/controlled_QL_summary.tsv",
+          "columns": [
+            "annotation",
+            "RA_samples",
+            "PsA_samples",
+            "tested_genes",
+            "historical_discoveries",
+            "modern_discoveries",
+            "legacy_discoveries",
+            "shared_modern_legacy",
+            "modern_historical_set_identical",
+            "modern_historical_max_p_difference",
+            "modern_legacy_effect_spearman",
+            "median_absolute_effect_difference",
+            "modern_legacy_p_spearman",
+            "median_modern_F",
+            "median_legacy_F"
+          ],
+          "rows": 3,
+          "bytes": 751,
+          "sha256": "24d90a26218a003b00a90d76833a576bd6270713f258f8e63c423e0483d17b4a"
+        },
+        {
+          "name": "cross_method_agreement.tsv",
+          "path": "results/pseudobulk_expression/tables/cross_method_agreement.tsv",
+          "columns": [
+            "annotation",
+            "threshold",
+            "method_A",
+            "method_B",
+            "comparable_genes",
+            "shared_local_discoveries",
+            "shared_directional_discoveries",
+            "local_discovery_Jaccard"
+          ],
+          "rows": 19,
+          "bytes": 1230,
+          "sha256": "1d94ca591526ae4c6bcaecb180e26926cb9d0ae919e46570035189cad17d61a5"
+        },
+        {
+          "name": "formal_inference_summary.tsv",
+          "path": "results/pseudobulk_expression/tables/formal_inference_summary.tsv",
+          "columns": [
+            "annotation",
+            "method",
+            "threshold",
+            "RA_samples",
+            "PsA_samples",
+            "family_size",
+            "available",
+            "unavailable",
+            "local_discoveries",
+            "pooled_status",
+            "pooled_discoveries"
+          ],
+          "rows": 23,
+          "bytes": 1672,
+          "sha256": "751b02cf3a394c2699f775daa2a331212b6e7bb361ac85acece6f406ae9e9829"
+        },
+        {
+          "name": "historical_model_comparison.tsv",
+          "path": "results/pseudobulk_expression/tables/historical_model_comparison.tsv",
+          "columns": [
+            "annotation",
+            "new_method",
+            "historical_tested",
+            "new_tested",
+            "shared_genes",
+            "effect_spearman",
+            "median_absolute_effect_difference",
+            "historical_discoveries",
+            "new_discoveries",
+            "shared_directional_discoveries"
+          ],
+          "rows": 9,
+          "bytes": 929,
+          "sha256": "1072dd1eda56ef27185599c333e8fe92ac160d18c416c8bf0dd9af40341652e1"
+        },
+        {
+          "name": "primary_expression_summary.tsv",
+          "path": "results/pseudobulk_expression/tables/primary_expression_summary.tsv",
+          "columns": [
+            "job_id",
+            "source_design",
+            "annotation",
+            "arm",
+            "primary",
+            "fit_scope",
+            "samples",
+            "retained_genes",
+            "edgeR_FDR_below_0_05",
+            "edgeR_higher_in_RA",
+            "edgeR_higher_in_PsA",
+            "DESeq2_FDR_below_0_05",
+            "limma_FDR_below_0_05",
+            "edgeR_supported_by_either_method",
+            "all_three_methods_FDR_same_direction",
+            "edgeR_FDR_and_large_observed_effect",
+            "DESeq2_missing_retained_pvalues",
+            "pooled_primary_family_discoveries",
+            "all_seven_arms_FDR_same_direction",
+            "edgeR_discoveries_stable_across_all_omissions"
+          ],
+          "rows": 3,
+          "bytes": 754,
+          "sha256": "03d445f40404e12eda6fe4740677ad4bc429979a4ac850b505e82c3df86a2701"
+        }
+      ],
+      "charts": [
+        {
+          "table": "controlled_QL_summary.tsv",
+          "title": "Modern edgeR discoveries",
+          "label": "annotation",
+          "value": "modern_discoveries",
+          "unit": "Discoveries",
+          "note": "Controlled QL implementation comparison.",
+          "points": [
+            {
+              "label": "Endothelial",
+              "value": 0.0
+            },
+            {
+              "label": "Fibroblast",
+              "value": 0.0
+            },
+            {
+              "label": "Myeloid",
+              "value": 37.0
+            }
+          ],
+          "source": "results/pseudobulk_expression/tables/controlled_QL_summary.tsv"
+        }
+      ]
+    },
+    {
+      "id": "functional_enrichment",
+      "title": "Functional enrichment",
+      "subtitle": "Pathway-level statistical evidence",
+      "interpretation": "Compare GSEA, ORA and CAMERA evidence. Redundancy reduction organises overlapping biological terms without establishing independent pathway replication.",
+      "documentation": "results/functional_enrichment/README.md",
+      "figures": [
+        {
+          "name": "E01_Pathway_redundancy_reduction",
+          "path": "results/functional_enrichment/figures/E01_Pathway_redundancy_reduction.png",
+          "width": 4800,
+          "height": 2400,
+          "bytes": 165999,
+          "sha256": "d967c2413b9ce2df2aa278aeebc7f7f45684fd64d96e08af67ca3bd62be00212"
+        },
+        {
+          "name": "E02_Endothelial_representative_pathways",
+          "path": "results/functional_enrichment/figures/E02_Endothelial_representative_pathways.png",
+          "width": 4800,
+          "height": 3783,
+          "bytes": 393478,
+          "sha256": "b90777b09e74d3fe9ab464fb84237abc3b77f3618b0ab941d60ad77fa2816a55"
+        },
+        {
+          "name": "E02_Fibroblast_representative_pathways",
+          "path": "results/functional_enrichment/figures/E02_Fibroblast_representative_pathways.png",
+          "width": 4800,
+          "height": 3783,
+          "bytes": 401938,
+          "sha256": "7a6c1e5f91ff6f64e0e8908d551f092884a0c260a1ee2ad0cdbcb14e259232cf"
+        },
+        {
+          "name": "E02_Myeloid_representative_pathways",
+          "path": "results/functional_enrichment/figures/E02_Myeloid_representative_pathways.png",
+          "width": 4800,
+          "height": 3783,
+          "bytes": 423667,
+          "sha256": "1435bc01f473f24614d95f3e001867ee943bb5a7f1274e8a22747e970e3cf5a1"
+        },
+        {
+          "name": "E03_Pathway_method_comparison",
+          "path": "results/functional_enrichment/figures/E03_Pathway_method_comparison.png",
+          "width": 5200,
+          "height": 2400,
+          "bytes": 258631,
+          "sha256": "85ac90e1ef9c2241312df767249293d6d6379060de94e3ae0b254d518617a0c0"
+        }
+      ],
+      "tables": [
+        {
+          "name": "pathway_figure_display_audit.tsv",
+          "path": "results/functional_enrichment/tables/pathway_figure_display_audit.tsv",
+          "columns": [
+            "population",
+            "displayed_pathways",
+            "common_NES_minimum",
+            "common_NES_maximum"
+          ],
+          "rows": 3,
+          "bytes": 123,
+          "sha256": "a14ba7b72c848902159a69c6b1d09da785f1b7102911f28c1776a16c598bfa47"
+        },
+        {
+          "name": "pathway_integration_summary.tsv",
+          "path": "results/functional_enrichment/tables/pathway_integration_summary.tsv",
+          "columns": [
+            "database",
+            "direction",
+            "primary_significant",
+            "robust_GSEA",
+            "ORA_supported"
+          ],
+          "rows": 4,
+          "bytes": 162,
+          "sha256": "21ea6cf1d8f3d481af38ef029b3f9fecb92c0aad307ec44847c068239d7a6e90"
+        },
+        {
+          "name": "pathway_method_evidence_summary.tsv",
+          "path": "results/functional_enrichment/tables/pathway_method_evidence_summary.tsv",
+          "columns": [
+            "annotation",
+            "database",
+            "method",
+            "records",
+            "evaluable",
+            "discoveries"
+          ],
+          "rows": 30,
+          "bytes": 1341,
+          "sha256": "040c668f23ebebdf2154ee7a609d00db5d3d54fd93057c9e065b8e687d1afa26"
+        },
+        {
+          "name": "pathway_redundancy_summary.tsv",
+          "path": "results/functional_enrichment/tables/pathway_redundancy_summary.tsv",
+          "columns": [
+            "annotation",
+            "database",
+            "native_discoveries",
+            "representatives",
+            "redundant"
+          ],
+          "rows": 6,
+          "bytes": 236,
+          "sha256": "b9f685e6e11918e484e1d1142e8f1d79162c262dbe3029d34b32fb9c1064c1c8"
+        },
+        {
+          "name": "selected_representative_pathways.tsv",
+          "path": "results/functional_enrichment/tables/selected_representative_pathways.tsv",
+          "columns": [
+            "annotation",
+            "database",
+            "direction",
+            "term_id",
+            "term_name",
+            "NES",
+            "native_FDR",
+            "pooled_FDR",
+            "pooled_supported"
+          ],
+          "rows": 36,
+          "bytes": 4731,
+          "sha256": "c01fb277be26ac5874f5bbd372efea42d444ec637db8dbd9833353587f8f6a08"
+        }
+      ],
+      "charts": [
+        {
+          "table": "pathway_redundancy_summary.tsv",
+          "title": "Representative pathway counts",
+          "label": "annotation",
+          "value": "representatives",
+          "unit": "Pathways",
+          "note": "Individual annotation/database rows; not independent pathways.",
+          "points": [
+            {
+              "label": "Endothelial / GO_BP",
+              "value": 19.0
+            },
+            {
+              "label": "Endothelial / Reactome",
+              "value": 67.0
+            },
+            {
+              "label": "Fibroblast / GO_BP",
+              "value": 196.0
+            },
+            {
+              "label": "Fibroblast / Reactome",
+              "value": 160.0
+            },
+            {
+              "label": "Myeloid / GO_BP",
+              "value": 146.0
+            },
+            {
+              "label": "Myeloid / Reactome",
+              "value": 69.0
+            }
+          ],
+          "source": "results/functional_enrichment/tables/pathway_redundancy_summary.tsv"
+        }
+      ]
+    },
+    {
+      "id": "cross_transcriptomic_integration",
+      "title": "Cross-transcriptomic integration",
+      "subtitle": "Gene and pathway concordance",
+      "interpretation": "Examine agreement across studies and transcriptomic scales. The contrasts differ and must not be interpreted as independent replication.",
+      "documentation": "results/cross_transcriptomic_integration/README.md",
+      "figures": [
+        {
+          "name": "C01_Cross_study_gene_concordance",
+          "path": "results/cross_transcriptomic_integration/figures/C01_Cross_study_gene_concordance.png",
+          "width": 5600,
+          "height": 2200,
+          "bytes": 1116040,
+          "sha256": "92d0ec5b2ad358c1bd3a824d8e79924a9e491126fadd48bc48d042bf0b44236b"
+        },
+        {
+          "name": "C02_Cross_study_pathway_concordance",
+          "path": "results/cross_transcriptomic_integration/figures/C02_Cross_study_pathway_concordance.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 184957,
+          "sha256": "b5ff3d66bf68196447397d686f4f44919ac44405bd191bfa8f3098023b9c6569"
+        }
+      ],
+      "tables": [
+        {
+          "name": "cross_study_candidate_summary.tsv",
+          "path": "results/cross_transcriptomic_integration/tables/cross_study_candidate_summary.tsv",
+          "columns": [
+            "annotation",
+            "cross_study_multi_evidence_pathways",
+            "reference_redundancy_groups",
+            "candidate_gene_lineage_direction_records",
+            "unique_candidate_genes",
+            "direct_gene_level_concordance_candidates",
+            "stringent_candidate_gene_records"
+          ],
+          "rows": 3,
+          "bytes": 296,
+          "sha256": "0155f7b039a580dff46c0e7bef060a71ccad6630c3c8dc23000dc537fe535f6b"
+        },
+        {
+          "name": "cross_study_gene_concordance.tsv",
+          "path": "results/cross_transcriptomic_integration/tables/cross_study_gene_concordance.tsv",
+          "columns": [
+            "annotation",
+            "comparable_genes",
+            "spearman_rho",
+            "directional_agreement"
+          ],
+          "rows": 3,
+          "bytes": 221,
+          "sha256": "578cd99f3c663e95df7395c23bf520fd1b962310d1824623a4d9bcb2e8e7bb16"
+        },
+        {
+          "name": "cross_study_pathway_concordance.tsv",
+          "path": "results/cross_transcriptomic_integration/tables/cross_study_pathway_concordance.tsv",
+          "columns": [
+            "annotation",
+            "database",
+            "comparable_pathways",
+            "spearman_rho"
+          ],
+          "rows": 6,
+          "bytes": 300,
+          "sha256": "2a3d1d563bd74c520d40c573d4e136bd21977c491f63046f270fd4f46f2519f1"
+        }
+      ],
+      "charts": [
+        {
+          "table": "cross_study_gene_concordance.tsv",
+          "title": "Cross-study gene concordance",
+          "label": "annotation",
+          "value": "spearman_rho",
+          "unit": "Spearman correlation",
+          "note": "Different study contrasts; not biological replication.",
+          "points": [
+            {
+              "label": "Endothelial",
+              "value": 0.0172665863133373
+            },
+            {
+              "label": "Fibroblast",
+              "value": 0.0156535294574702
+            },
+            {
+              "label": "Myeloid",
+              "value": 0.0624585078350949
+            }
+          ],
+          "source": "results/cross_transcriptomic_integration/tables/cross_study_gene_concordance.tsv"
+        }
+      ]
+    },
+    {
+      "id": "statistical_genetics",
+      "title": "Statistical genetics",
+      "subtitle": "GWAS probability reconstruction and MHC sensitivity",
+      "interpretation": "Explore reported and reconstructed Wald probabilities, genomic inflation and MHC-excluded analyses. Significant variant records are not independent genetic loci.",
+      "documentation": "results/statistical_genetics/README.md",
+      "figures": [
+        {
+          "name": "I01_Manhattan_reported_full",
+          "path": "results/statistical_genetics/figures/I01_Manhattan_reported_full.png",
+          "width": 5600,
+          "height": 2400,
+          "bytes": 370646,
+          "sha256": "3697f5a5afedcf57895213dc80db900105455f58e9e01f07cff29c2eff767938"
+        },
+        {
+          "name": "I02_Manhattan_reported_MHC_excluded",
+          "path": "results/statistical_genetics/figures/I02_Manhattan_reported_MHC_excluded.png",
+          "width": 5600,
+          "height": 2400,
+          "bytes": 603299,
+          "sha256": "cd04577f2f3cdaad93f320c3dc4b98028e8ef83f63684f2f5316a8c3adf7fff0"
+        },
+        {
+          "name": "I03_Manhattan_Wald_full",
+          "path": "results/statistical_genetics/figures/I03_Manhattan_Wald_full.png",
+          "width": 5600,
+          "height": 2400,
+          "bytes": 371478,
+          "sha256": "4f6cc2da31738bb1a30f0235228fdac267e1ac62595368d54cca5373833a0463"
+        },
+        {
+          "name": "I04_Manhattan_Wald_MHC_excluded",
+          "path": "results/statistical_genetics/figures/I04_Manhattan_Wald_MHC_excluded.png",
+          "width": 5600,
+          "height": 2400,
+          "bytes": 602970,
+          "sha256": "d3a5bb606d894e1be59f9c44a0f6046e3f7787be39ecd5165a5b0c286592dd13"
+        },
+        {
+          "name": "I05_GWAS_QQ_full_scale",
+          "path": "results/statistical_genetics/figures/I05_GWAS_QQ_full_scale.png",
+          "width": 4800,
+          "height": 3600,
+          "bytes": 459928,
+          "sha256": "cd83e7f53325ef9cc91ba59177df4f64f2c8fef190517a52fd4e313d5cce65a4"
+        },
+        {
+          "name": "I06_GWAS_QQ_central_range",
+          "path": "results/statistical_genetics/figures/I06_GWAS_QQ_central_range.png",
+          "width": 4800,
+          "height": 3600,
+          "bytes": 504473,
+          "sha256": "208387c258f3c1f400df0d4998c370749dea0ecfdcab7f44796d00c010c10f3b"
+        },
+        {
+          "name": "I07_GWAS_probability_agreement",
+          "path": "results/statistical_genetics/figures/I07_GWAS_probability_agreement.png",
+          "width": 3600,
+          "height": 3200,
+          "bytes": 318398,
+          "sha256": "f63b8aafdf1874ae9b3b6cfcc831c3957d90eacd6c96f22f70bede6813322e0c"
+        },
+        {
+          "name": "I08_GWAS_genomic_inflation",
+          "path": "results/statistical_genetics/figures/I08_GWAS_genomic_inflation.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 167274,
+          "sha256": "7326c92e4f910ed72ccf8113a68bed7bca17500bd25311399d41bd9582837f48"
+        },
+        {
+          "name": "I09_Manhattan_central_range",
+          "path": "results/statistical_genetics/figures/I09_Manhattan_central_range.png",
+          "width": 5600,
+          "height": 2400,
+          "bytes": 1294355,
+          "sha256": "411c900c76b2de7dba7abba28e6d86110ea5c3009cb6046cb69b3d9ac1793d23"
+        }
+      ],
+      "tables": [
+        {
+          "name": "GWAS_MHC_sensitivity_summary.tsv",
+          "path": "results/statistical_genetics/tables/GWAS_MHC_sensitivity_summary.tsv",
+          "columns": [
+            "scenario",
+            "coordinate_eligible",
+            "reported_available",
+            "reported_unavailable",
+            "Wald_available",
+            "lambda_reported",
+            "lambda_Wald",
+            "maximum_reported_logp",
+            "maximum_Wald_logp",
+            "reported_genomewide_significant",
+            "Wald_genomewide_significant"
+          ],
+          "rows": 3,
+          "bytes": 600,
+          "sha256": "78d247537486ff1a45c5898061a8f15332f19f1ad848fa8cc381c5182d274643"
+        },
+        {
+          "name": "GWAS_Manhattan_chromosome_coverage.tsv",
+          "path": "results/statistical_genetics/tables/GWAS_Manhattan_chromosome_coverage.tsv",
+          "columns": [
+            "figure",
+            "chromosome",
+            "plotted",
+            "significant"
+          ],
+          "rows": 88,
+          "bytes": 3682,
+          "sha256": "47c27865f9ca2100d448bf1e96c109d29a667d433ad2bc93e5d3cea0202ef471"
+        },
+        {
+          "name": "GWAS_Manhattan_plot_audit.tsv",
+          "path": "results/statistical_genetics/tables/GWAS_Manhattan_plot_audit.tsv",
+          "columns": [
+            "figure",
+            "eligible",
+            "significant",
+            "significant_plotted",
+            "background_plotted",
+            "total_plotted",
+            "chromosomes_plotted",
+            "missing_coordinates",
+            "unexpected_removed_records"
+          ],
+          "rows": 4,
+          "bytes": 432,
+          "sha256": "400fec46f3ab7be9642fb0b800f29b3714e5b3849b880061fa2a90f861b4ba98"
+        },
+        {
+          "name": "GWAS_chromosome_coverage.tsv",
+          "path": "results/statistical_genetics/tables/GWAS_chromosome_coverage.tsv",
+          "columns": [
+            "chromosome",
+            "autosomal_records"
+          ],
+          "rows": 22,
+          "bytes": 242,
+          "sha256": "75d4ce9791bd33890141cc0246f6b969b82c7e4c4bf342409c41e95a1cedb216"
+        },
+        {
+          "name": "GWAS_chromosome_offsets.tsv",
+          "path": "results/statistical_genetics/tables/GWAS_chromosome_offsets.tsv",
+          "columns": [
+            "chromosome",
+            "maximum_position",
+            "records",
+            "offset",
+            "centre"
+          ],
+          "rows": 22,
+          "bytes": 960,
+          "sha256": "95bdc2643f4e80398f593322408ae6978795412c8d79332269e392f454f274ca"
+        },
+        {
+          "name": "GWAS_coordinate_validation.tsv",
+          "path": "results/statistical_genetics/tables/GWAS_coordinate_validation.tsv",
+          "columns": [
+            "eligible_records",
+            "chromosomes",
+            "missing_coordinates",
+            "maximum_possible_cumulative_coordinate",
+            "all_significant_records_retained"
+          ],
+          "rows": 1,
+          "bytes": 151,
+          "sha256": "a3cf98df1b3595bc8e0ed1f28d8b61e3a9546c9eca1d00b1334d3d5810c82dd8"
+        },
+        {
+          "name": "GWAS_probability_reconstruction_summary.tsv",
+          "path": "results/statistical_genetics/tables/GWAS_probability_reconstruction_summary.tsv",
+          "columns": [
+            "eligible_autosomal_records",
+            "reported_logp_available",
+            "reconstructed_Wald_available",
+            "jointly_comparable",
+            "maximum_reported_neglog10p",
+            "maximum_reconstructed_neglog10p",
+            "median_absolute_logp_difference",
+            "maximum_absolute_logp_difference",
+            "difference_above_0_1",
+            "difference_above_1"
+          ],
+          "rows": 1,
+          "bytes": 381,
+          "sha256": "23fd4090e1f71c341398f5163d0670aef6fdd54ba3b9dfbddf7b339a3b5a6964"
+        },
+        {
+          "name": "GWAS_probability_representation.tsv",
+          "path": "results/statistical_genetics/tables/GWAS_probability_representation.tsv",
+          "columns": [
+            "metric",
+            "value"
+          ],
+          "rows": 9,
+          "bytes": 305,
+          "sha256": "84e5eefdea57eb733157f341423fd32d8c23835ee9eda93ea7a023fd903f94ae"
+        }
+      ],
+      "charts": [
+        {
+          "table": "GWAS_MHC_sensitivity_summary.tsv",
+          "title": "Genome-wide significant GWAS records",
+          "label": "scenario",
+          "value": "reported_genomewide_significant",
+          "unit": "Variant records",
+          "note": "Counts are not numbers of independent loci.",
+          "points": [
+            {
+              "label": "All autosomal records",
+              "value": 35226.0
+            },
+            {
+              "label": "MHC 25-35 Mb excluded",
+              "value": 3951.0
+            },
+            {
+              "label": "MHC 25-34 Mb excluded",
+              "value": 3951.0
+            }
+          ],
+          "source": "results/statistical_genetics/tables/GWAS_MHC_sensitivity_summary.tsv"
+        }
+      ]
+    },
+    {
+      "id": "regulatory_genomics",
+      "title": "Regulatory genomics",
+      "subtitle": "Regulatory and genetic evidence integration",
+      "interpretation": "Inspect regulatory direction consistency and candidate context coverage. Contextual associations do not establish causal regulatory mechanisms.",
+      "documentation": "results/regulatory_genomics/README.md",
+      "figures": [
+        {
+          "name": "R01_Regulatory_direction_robustness",
+          "path": "results/regulatory_genomics/figures/R01_Regulatory_direction_robustness.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 154765,
+          "sha256": "0c56e2bed722616fa782b76ba2df0080ab37dd631b2b1957016b6e6b3a869eab"
+        },
+        {
+          "name": "R02_Multiomics_evidence_coverage",
+          "path": "results/regulatory_genomics/figures/R02_Multiomics_evidence_coverage.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 221436,
+          "sha256": "3aa5087de45bbaab60eeb8439ec66d942781322d4c02bf1997e1ce4b41a60993"
+        }
+      ],
+      "tables": [
+        {
+          "name": "cross_study_regulatory_summary.tsv",
+          "path": "results/regulatory_genomics/tables/cross_study_regulatory_summary.tsv",
+          "columns": [
+            "annotation",
+            "shared_regulators",
+            "spearman_concordance",
+            "same_direction_fraction"
+          ],
+          "rows": 3,
+          "bytes": 237,
+          "sha256": "c99ce3874b315ccd0120c14359de5f9a6bf5e846142a4a1087f86775a929ecff"
+        },
+        {
+          "name": "multiomics_evidence_coverage.tsv",
+          "path": "results/regulatory_genomics/tables/multiomics_evidence_coverage.tsv",
+          "columns": [
+            "annotation",
+            "evidence",
+            "supported",
+            "candidates",
+            "fraction",
+            "label"
+          ],
+          "rows": 18,
+          "bytes": 1021,
+          "sha256": "7432ccbf4a65429af4e4b0317314d66cc91a9ea12b21d85f4fadb6e8dde8af72"
+        },
+        {
+          "name": "primary_multiomics_summary.tsv",
+          "path": "results/regulatory_genomics/tables/primary_multiomics_summary.tsv",
+          "columns": [
+            "annotation",
+            "candidate_records",
+            "unique_genes",
+            "coordinates_available",
+            "regulatory_direction_support",
+            "RA_genetic_context",
+            "PsA_genetic_context",
+            "cCRE_variant_context",
+            "promoter_context",
+            "all_context_layers_present"
+          ],
+          "rows": 3,
+          "bytes": 300,
+          "sha256": "a0f5328fd5686fe4fba42de8d6e5d550ceddb22b2057b726625a14493b6c914c"
+        },
+        {
+          "name": "primary_regulatory_summary.tsv",
+          "path": "results/regulatory_genomics/tables/primary_regulatory_summary.tsv",
+          "columns": [
+            "annotation",
+            "regulators_tested",
+            "FDR_discoveries",
+            "pooled_FDR_discoveries",
+            "direction_robust_signatures",
+            "FDR_supported_robust_signatures"
+          ],
+          "rows": 3,
+          "bytes": 201,
+          "sha256": "012092514bc220cbdb6494daecb3026cc686b9d66d8e9257d07d903cdfaeb1f8"
+        },
+        {
+          "name": "verified_regulatory_robustness.tsv",
+          "path": "results/regulatory_genomics/tables/verified_regulatory_robustness.tsv",
+          "columns": [
+            "annotation",
+            "evaluated",
+            "robust",
+            "not_robust"
+          ],
+          "rows": 3,
+          "bytes": 106,
+          "sha256": "9c85cf97351afd8aee76f71802c945659537889ce0c41062631e9b1f0dc83cf3"
+        }
+      ],
+      "charts": [
+        {
+          "table": "primary_multiomics_summary.tsv",
+          "title": "Candidate regulatory support",
+          "label": "annotation",
+          "value": "regulatory_direction_support",
+          "unit": "Candidate records",
+          "note": "Direction consistency is contextual, not causal evidence.",
+          "points": [
+            {
+              "label": "Endothelial",
+              "value": 20.0
+            },
+            {
+              "label": "Fibroblast",
+              "value": 22.0
+            },
+            {
+              "label": "Myeloid",
+              "value": 48.0
+            }
+          ],
+          "source": "results/regulatory_genomics/tables/primary_multiomics_summary.tsv"
+        }
+      ]
+    },
+    {
+      "id": "candidate_prioritisation",
+      "title": "Candidate prioritisation",
+      "subtitle": "Evidence weighting and rank robustness",
+      "interpretation": "Examine candidate evidence coverage and ranking sensitivity. Composite scores are exploratory priorities, not probabilities of therapeutic success.",
+      "documentation": "results/candidate_prioritisation/README.md",
+      "figures": [
+        {
+          "name": "I10_Candidate_evidence_coverage",
+          "path": "results/candidate_prioritisation/figures/I10_Candidate_evidence_coverage.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 184264,
+          "sha256": "37d80ce2562265595b864efabf341d3cf3a24b0b7e95cc5fd2dfd3ae5cb98f55"
+        },
+        {
+          "name": "I11_Active_ablation_top25_Jaccard",
+          "path": "results/candidate_prioritisation/figures/I11_Active_ablation_top25_Jaccard.png",
+          "width": 4800,
+          "height": 2800,
+          "bytes": 229696,
+          "sha256": "b03c61bd306a268f1e01915ca562566f0ba21118d581297455a5db19c39f77bc"
+        },
+        {
+          "name": "I12_Active_ablation_rank_correlation",
+          "path": "results/candidate_prioritisation/figures/I12_Active_ablation_rank_correlation.png",
+          "width": 4800,
+          "height": 2800,
+          "bytes": 229264,
+          "sha256": "e76646be9aa8011a60732eea6bf6cad5fae89db7cb712fc5c344fb757a2dede5"
+        },
+        {
+          "name": "I13_Genetic_ablation_rank_displacement",
+          "path": "results/candidate_prioritisation/figures/I13_Genetic_ablation_rank_displacement.png",
+          "width": 5600,
+          "height": 2400,
+          "bytes": 400040,
+          "sha256": "11fffe70f71a12fe24e3807c0bed3ee0708d167978820eefb2d915a943004f44"
+        },
+        {
+          "name": "I14_Candidate_ablation_rank_heatmap",
+          "path": "results/candidate_prioritisation/figures/I14_Candidate_ablation_rank_heatmap.png",
+          "width": 5600,
+          "height": 4400,
+          "bytes": 636574,
+          "sha256": "c73c2c8d64586ca25a6aec547b0714fa422ab2f6c60f35ef8f818b0f8f1492ca"
+        },
+        {
+          "name": "T01_Nominal_realised_score_contributions",
+          "path": "results/candidate_prioritisation/figures/T01_Nominal_realised_score_contributions.png",
+          "width": 4400,
+          "height": 2400,
+          "bytes": 216749,
+          "sha256": "baf9ae658d8c4a5b06c0b32f06c345ecfe4f2082dc16260a0b8d1e9e5c9c1101"
+        }
+      ],
+      "tables": [
+        {
+          "name": "ablation_perturbation_activity.tsv",
+          "path": "results/candidate_prioritisation/tables/ablation_perturbation_activity.tsv",
+          "columns": [
+            "scenario",
+            "removed_weight",
+            "lineage_records_changed",
+            "genes_with_removed_contribution",
+            "mean_removed_contribution",
+            "maximum_removed_contribution"
+          ],
+          "rows": 9,
+          "bytes": 587,
+          "sha256": "6c624ebc796fa83e159ea45b09c5f3fed11d330f38ac3f17c11066e55883a5cf"
+        },
+        {
+          "name": "ablation_weight_specifications.tsv",
+          "path": "results/candidate_prioritisation/tables/ablation_weight_specifications.tsv",
+          "columns": [
+            "scenario",
+            "component",
+            "original_weight",
+            "retained_weight",
+            "renormalised_weight"
+          ],
+          "rows": 54,
+          "bytes": 3471,
+          "sha256": "370f5195628c8917ba8a3162ade6810643d0fb1046400df02bbdd7950d2fe1b7"
+        },
+        {
+          "name": "active_ablation_sensitivity_summary.tsv",
+          "path": "results/candidate_prioritisation/tables/active_ablation_sensitivity_summary.tsv",
+          "columns": [
+            "scenario",
+            "common_genes",
+            "spearman_rank_correlation",
+            "balanced_top_set",
+            "ablated_top_set",
+            "shared_top_candidates",
+            "top25_Jaccard",
+            "genes_leaving_top_set",
+            "genes_entering_top_set",
+            "genes_with_changed_rank",
+            "median_absolute_rank_change",
+            "maximum_absolute_rank_change"
+          ],
+          "rows": 9,
+          "bytes": 896,
+          "sha256": "46677f75b1d4a8fb9db1c09b1c8e692fe29093179ef21f806568f1e2da9d93d0"
+        },
+        {
+          "name": "all_ablation_robust_top25_candidates.tsv",
+          "path": "results/candidate_prioritisation/tables/all_ablation_robust_top25_candidates.tsv",
+          "columns": [
+            "gene_id",
+            "scenarios_evaluated",
+            "top25_scenarios",
+            "best_rank",
+            "worst_rank",
+            "median_rank",
+            "top25_every_scenario",
+            "gene_symbol"
+          ],
+          "rows": 2,
+          "bytes": 182,
+          "sha256": "b77f2b15cffacc7f6e6cff8c8dccadb9e5fc245d591300cc46b4893c85e6e3de"
+        },
+        {
+          "name": "candidate_evidence_component_summary.tsv",
+          "path": "results/candidate_prioritisation/tables/candidate_evidence_component_summary.tsv",
+          "columns": [
+            "component",
+            "nonzero_lineage_records",
+            "mean_score",
+            "maximum_score",
+            "nonzero_fraction"
+          ],
+          "rows": 6,
+          "bytes": 444,
+          "sha256": "d4673d91ad4bd6fdd4dad3cfcf565efe4c6e597682cf62cb5ffef60fb6a06d33"
+        },
+        {
+          "name": "evidence_tier_summary.tsv",
+          "path": "results/candidate_prioritisation/tables/evidence_tier_summary.tsv",
+          "columns": [
+            "annotation",
+            "research_evidence_tier",
+            "candidate_records",
+            "unique_genes"
+          ],
+          "rows": 9,
+          "bytes": 480,
+          "sha256": "20000a183fbdbb2290ed15673aa9bb39fd2a24c5d43a3dad675525e37f7d8e61"
+        },
+        {
+          "name": "historical_MHC_perturbation_activity.tsv",
+          "path": "results/candidate_prioritisation/tables/historical_MHC_perturbation_activity.tsv",
+          "columns": [
+            "candidate_lineage_records",
+            "unique_genes",
+            "broad_MHC_records",
+            "broad_MHC_unique_genes",
+            "genetic_context_changed_records",
+            "genetic_context_changed_genes",
+            "changed_balanced_score_records",
+            "maximum_genetic_context_change"
+          ],
+          "rows": 1,
+          "bytes": 224,
+          "sha256": "ce9df7665ba5e1db2ada4a7472f5f12b5c027444b2f15d00bff1e3d2549fc10d"
+        },
+        {
+          "name": "historical_gene_ranking_audit.tsv",
+          "path": "results/candidate_prioritisation/tables/historical_gene_ranking_audit.tsv",
+          "columns": [
+            "scenario",
+            "genes",
+            "maximum_score_difference",
+            "identical_ranks",
+            "all_ranks_match"
+          ],
+          "rows": 4,
+          "bytes": 193,
+          "sha256": "0a17ee423e0da302c764fda8677c00d86ca12663b842a9e16bef7a7c45e161ab"
+        },
+        {
+          "name": "historical_score_reconstruction.tsv",
+          "path": "results/candidate_prioritisation/tables/historical_score_reconstruction.tsv",
+          "columns": [
+            "scenario",
+            "maximum_score_difference",
+            "passed"
+          ],
+          "rows": 4,
+          "bytes": 206,
+          "sha256": "7b755e39f2571bf3b10f1fff11fd3620893621aa7ebafd0fae09b7607842ba0d"
+        },
+        {
+          "name": "ranking_policy_verification.tsv",
+          "path": "results/candidate_prioritisation/tables/ranking_policy_verification.tsv",
+          "columns": [
+            "policy",
+            "matches_historical"
+          ],
+          "rows": 4,
+          "bytes": 91,
+          "sha256": "9d582cb423b7d6b80a4646a9dabe4abb59cbbc0f3f06ceacc526119e7f2a8336"
+        },
+        {
+          "name": "ranking_sensitivity_summary.tsv",
+          "path": "results/candidate_prioritisation/tables/ranking_sensitivity_summary.tsv",
+          "columns": [
+            "scenario_1",
+            "scenario_2",
+            "common_ranked_genes",
+            "spearman_rank_concordance",
+            "top_set_1",
+            "top_set_2",
+            "shared_top_candidates",
+            "top_candidate_Jaccard"
+          ],
+          "rows": 6,
+          "bytes": 591,
+          "sha256": "0f6c7caa2255930faa0434f2689a3fbb09711402b37621195ad72dfdfcb7f647"
+        },
+        {
+          "name": "realised_score_contribution.tsv",
+          "path": "results/candidate_prioritisation/tables/realised_score_contribution.tsv",
+          "columns": [
+            "component",
+            "nominal_weight",
+            "mean_component_score",
+            "mean_weighted_contribution",
+            "nonzero_records",
+            "total_records",
+            "realised_contribution_fraction"
+          ],
+          "rows": 6,
+          "bytes": 669,
+          "sha256": "5d1a442a6e1f487d8370306ca015379fd27c599b1e8acc3f88aa8d1349237d6f"
+        }
+      ],
+      "charts": [
+        {
+          "table": "realised_score_contribution.tsv",
+          "title": "Realised evidence score composition",
+          "label": "component",
+          "value": "realised_contribution_fraction",
+          "scale": 100,
+          "unit": "Percent",
+          "note": "Realised score contribution, not biological feature importance.",
+          "points": [
+            {
+              "label": "pathway_support_score",
+              "value": 37.668980683559624
+            },
+            {
+              "label": "gene_expression_support_score",
+              "value": 0.0
+            },
+            {
+              "label": "expression_direction_stability_score",
+              "value": 50.86356818732075
+            },
+            {
+              "label": "regulatory_support_score",
+              "value": 9.399838063365246
+            },
+            {
+              "label": "genetic_context_score",
+              "value": 0.5222132257425128
+            },
+            {
+              "label": "external_disease_score",
+              "value": 1.545399840011868
+            }
+          ],
+          "source": "results/candidate_prioritisation/tables/realised_score_contribution.tsv"
+        }
+      ]
+    },
+    {
+      "id": "statistical_validation",
+      "title": "Statistical validation",
+      "subtitle": "Numerical safeguards and execution evidence",
+      "interpretation": "Inspect valid and rejected statistical test families, numerical checks and reproducibility limitations.",
+      "documentation": "results/statistical_validation/README.md",
+      "figures": [],
+      "tables": [
+        {
+          "name": "DESeq2_unavailable_test_summary.tsv",
+          "path": "results/statistical_validation/tables/DESeq2_unavailable_test_summary.tsv",
+          "columns": [
+            "retained_features",
+            "unavailable_original",
+            "restored_without_Cooks_filter",
+            "still_unavailable",
+            "all_zero_features"
+          ],
+          "rows": 1,
+          "bytes": 123,
+          "sha256": "780d1ad28dfea9ba8ca4263fcd981adf34b716725242c2f4b0f84fbe5ada0e71"
+        },
+        {
+          "name": "candidate_ablation_validation.tsv",
+          "path": "results/statistical_validation/tables/candidate_ablation_validation.tsv",
+          "columns": [
+            "check",
+            "status"
+          ],
+          "rows": 10,
+          "bytes": 436,
+          "sha256": "dd3d60807ce3765c30b1ae8308d06a98a0000d7c72bf5df1ba1b146769721caa"
+        },
+        {
+          "name": "execution_status.tsv",
+          "path": "results/statistical_validation/tables/execution_status.tsv",
+          "columns": [
+            "annotation",
+            "method",
+            "threshold",
+            "status",
+            "tested",
+            "available",
+            "invalid_probabilities",
+            "maximum_pvalue",
+            "minimum_pvalue",
+            "detail"
+          ],
+          "rows": 27,
+          "bytes": 2707,
+          "sha256": "f0c870232fcf19a2614e2828ecfe56cc14ef67a6d933dd160dfb84464de4637f"
+        },
+        {
+          "name": "final_bulk_validation.tsv",
+          "path": "results/statistical_validation/tables/final_bulk_validation.tsv",
+          "columns": [
+            "check",
+            "status"
+          ],
+          "rows": 8,
+          "bytes": 315,
+          "sha256": "b9279a522d242738738e3b08234962729b0aba582bb321ff327f94956422e7fb"
+        },
+        {
+          "name": "formal_volcano_plotting_audit.tsv",
+          "path": "results/statistical_validation/tables/formal_volcano_plotting_audit.tsv",
+          "columns": [
+            "method",
+            "threshold",
+            "family_size",
+            "unavailable_FDR",
+            "zero_FDR",
+            "nonfinite_effect"
+          ],
+          "rows": 4,
+          "bytes": 161,
+          "sha256": "75998a7ae2a09f6b14256ea7b8302b1eb2ae6758a289644366b647495df976aa"
+        }
+      ],
+      "charts": []
+    }
+  ],
+  "documentation": [
+    "results/ANALYSIS_GUIDE.md",
+    "results/DATA_SOURCES.md",
+    "results/METHOD_REFERENCES.md",
+    "results/FINAL_PUBLICATION_REVIEW.md",
+    "reproducibility/REPRODUCTION_STATUS.md",
+    "reproducibility/README.md",
+    "THIRD_PARTY_NOTICES.md"
+  ]
+}
