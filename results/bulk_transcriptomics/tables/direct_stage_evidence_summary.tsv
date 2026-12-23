@@ -1,0 +1,6 @@
+discovery_category	comparable_features	significant_direct_stage_contrast	fraction_with_stage_evidence
+Both: same direction	12684	1272	0.100283822138127
+Both: opposite direction	2	2	1
+Early only	660	96	0.145454545454545
+Established only	1456	217	0.149038461538462
+Neither	4628	221	0.047752808988764

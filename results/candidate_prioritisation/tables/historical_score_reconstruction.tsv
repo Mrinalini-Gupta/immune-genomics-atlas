@@ -1,0 +1,5 @@
+scenario	maximum_score_difference	passed
+balanced	5.55111512312578e-17	TRUE
+local_transcriptomic	1.11022302462516e-16	TRUE
+genetic_emphasis	2.77555756156289e-17	TRUE
+MHC_exclusion	5.55111512312578e-17	TRUE

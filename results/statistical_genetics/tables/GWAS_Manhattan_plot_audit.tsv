@@ -1,0 +1,5 @@
+figure	eligible	significant	significant_plotted	background_plotted	total_plotted	chromosomes_plotted	missing_coordinates	unexpected_removed_records
+I01_Manhattan_reported_full	13297690	35226	35226	132625	167851	22	0	0
+I02_Manhattan_reported_MHC_excluded	13194751	3951	3951	131908	135859	22	0	0
+I03_Manhattan_Wald_full	13297690	35211	35211	132625	167836	22	0	0
+I04_Manhattan_Wald_MHC_excluded	13194751	3944	3944	131909	135853	22	0	0

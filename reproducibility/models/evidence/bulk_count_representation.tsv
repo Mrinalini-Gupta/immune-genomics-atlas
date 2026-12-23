@@ -1,0 +1,2 @@
+features	samples	matrix_entries	non_integer_entries	non_integer_entries_gt_1e_minus_8	non_integer_fraction	maximum_distance_from_integer	original_minimum	original_maximum	DESeq2_integer_entries	DESeq2_total_entries
+20177	165	3329205	445576	445576	0.13383855905539	0.5	0	51370860	3329205	3329205

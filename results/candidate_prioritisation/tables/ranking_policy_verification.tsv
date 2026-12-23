@@ -1,0 +1,5 @@
+policy	matches_historical
+min_exact	TRUE
+min_round12	TRUE
+min_round10	TRUE
+min_round8	TRUE

@@ -1,0 +1,5 @@
+scenario	genes	maximum_score_difference	identical_ranks	all_ranks_match
+balanced	458	0	458	TRUE
+local_transcriptomic	458	0	458	TRUE
+genetic_emphasis	458	0	458	TRUE
+MHC_exclusion	458	0	458	TRUE

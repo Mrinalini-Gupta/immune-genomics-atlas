@@ -1,0 +1,7 @@
+annotation	database	native_discoveries	representatives	redundant
+Endothelial	GO_BP	39	19	20
+Endothelial	Reactome	158	67	91
+Fibroblast	GO_BP	365	196	169
+Fibroblast	Reactome	340	160	180
+Myeloid	GO_BP	235	146	89
+Myeloid	Reactome	137	69	68

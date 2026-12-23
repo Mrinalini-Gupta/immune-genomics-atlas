@@ -1,0 +1,5 @@
+method	threshold	jointly_evaluable	observed_effect_filter	formal_minimum_effect
+Limma_voom	0.5	20177	11724	7380
+Limma_voom	1	20177	6315	2023
+DESeq2	0.5	19888	11789	7910
+DESeq2	1	19888	6559	3257

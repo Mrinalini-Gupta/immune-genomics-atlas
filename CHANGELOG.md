@@ -1,5 +1,52 @@
 # Changelog
 
+## Scientific results consolidation — 2026-12-23
+
+### Scientific evidence
+
+- Consolidated the exploratory inflammatory arthritis results,
+  scientific figures, numerical tables and analysis scripts.
+- Added model-dependent statistical interpretation and explicit
+  numerical-failure safeguards.
+- Documented exploratory genetic and multi-omics prioritisation.
+
+### Reproducibility
+
+- Reconstructed the primary bulk analytical inputs from the
+  original deposited count matrix and recovered metadata.
+- Passed 17 upstream input-equivalence comparisons.
+- Passed seven fresh primary bulk model benchmarks.
+- Verified historical reports covering 148 bulk table comparisons.
+- Verified both original single-cell archives, 47 outer and
+  nested archive members, and 14 sparse matrix dimensions.
+- Added portable reproduction controllers and input contracts.
+
+### Governance
+
+- Recorded recovered historical reference-resource versions.
+- Added explicit computational reproduction limitations.
+- Added third-party source attribution notices.
+- Retained original raw data and private analytical checkpoints
+  outside the proposed release.
+
+Independent environment installation, complete single-cell
+upstream replay and final source-specific redistribution
+approval remain outside the completed validation scope.
+
+## Unreleased — scientific results portfolio
+
+- Added ten scientific research results sections.
+- Added 52 research figures and 71 numerical evidence tables.
+- Integrated 16 analytical source scripts.
+- Added exact TMEM196 model evidence.
+- Added atlas annotation uncertainty summaries.
+- Added candidate evidence-layer ablation results.
+- Added corrected source-wide GWAS visualisations.
+- Added methodological references and dataset accession manifest.
+- Preserved data-protection rules and historical analytical checkpoints.
+- Documented outstanding reproducibility and redistribution limitations.
+
+
 All notable changes to ImmuneGenomics Atlas will be
 documented in this file.
 

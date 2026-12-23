@@ -1,0 +1,4 @@
+annotation	cross_study_multi_evidence_pathways	reference_redundancy_groups	candidate_gene_lineage_direction_records	unique_candidate_genes	direct_gene_level_concordance_candidates	stringent_candidate_gene_records
+Fibroblast	57	31	315	315	0	0
+Endothelial	33	17	78	78	0	0
+Myeloid	26	14	147	147	0	0

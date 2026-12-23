@@ -1,0 +1,3 @@
+gene_id	scenarios_evaluated	top25_scenarios	best_rank	worst_rank	median_rank	top25_every_scenario	gene_symbol
+ENSG00000170315	9	9	1	22	2	TRUE	UBB
+ENSG00000150991	9	9	3	25	5	TRUE	UBC

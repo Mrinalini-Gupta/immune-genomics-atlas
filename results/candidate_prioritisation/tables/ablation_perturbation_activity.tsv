@@ -1,0 +1,10 @@
+scenario	removed_weight	lineage_records_changed	genes_with_removed_contribution	mean_removed_contribution	maximum_removed_contribution
+Balanced	0	0	0	0	0
+No_pathway	0.2	540	458	0.100185185185185	0.2
+No_expression	0.2	0	0	0	0
+No_stability	0.15	487	414	0.135277777777778	0.15
+No_regulatory	0.15	90	83	0.025	0.15
+No_local_genetics	0.15	16	15	0.00138888888888889	0.1125
+No_external_disease	0.15	324	258	0.00411017676473301	0.107451671468558
+No_local_genetics_or_external	0.3	326	260	0.00549906565362189	0.186102178810176
+Transcriptomic_only	0.45	341	274	0.0304990656536219	0.248875796454458

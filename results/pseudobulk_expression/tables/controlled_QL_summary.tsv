@@ -1,0 +1,4 @@
+annotation	RA_samples	PsA_samples	tested_genes	historical_discoveries	modern_discoveries	legacy_discoveries	shared_modern_legacy	modern_historical_set_identical	modern_historical_max_p_difference	modern_legacy_effect_spearman	median_absolute_effect_difference	modern_legacy_p_spearman	median_modern_F	median_legacy_F
+Endothelial	4	5	8414	0	0	0	0	TRUE	0.00867809798866048	0.999755321759238	0.00355140132560376	0.974837472118819	0.529469610227933	0.499651554566268
+Fibroblast	4	5	13421	0	0	0	0	TRUE	0.00145232206493778	0.999983788096	0.000329076972492237	0.999854106142542	0.785190310870744	0.752384820621409
+Myeloid	3	5	9621	35	37	1	1	FALSE	0.00360687369628132	0.99975328595969	0.00501510563695396	0.984538748381995	0.588502031311062	0.598035405725256

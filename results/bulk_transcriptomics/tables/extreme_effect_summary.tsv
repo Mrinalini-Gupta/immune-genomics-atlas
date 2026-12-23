@@ -1,0 +1,4 @@
+threshold	features	available_pvalues	FDR_discoveries	median_baseMean	median_SE	median_maximum_zero_fraction	at_least_one_group_all_zero	at_least_one_group_90pct_zero	median_limma_effect_difference	median_edgeR_effect_difference
+5	176	95	95	214.11006534108	0.733702900964729	0.507142857142857	8	28	3.38143551672607	0.165786627919295
+10	6	1	1	38.6575964776013	1.57572487926299	1	5	5	22.0139563172274	15.2814248629777
+20	4	1	1	38.6575964776013	1.57572487926299	1	4	4	22.4892873178066	15.3066233567001

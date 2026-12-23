@@ -1,0 +1,9 @@
+check	status
+Four full secondary contrast families	PASS
+80,100 feature-contrast tests	PASS
+Historical local BH discoveries reproduced	PASS
+Historical pooled BH discovery counts	PASS
+Cohort axis formatting	PASS
+Direct-stage percentage axis	PASS
+Abundance denominators verified	PASS
+DESeq2 missingness explained	PASS

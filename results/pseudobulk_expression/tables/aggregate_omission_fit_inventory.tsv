@@ -1,0 +1,4 @@
+job_id	omission_records	minimum_retained_genes	maximum_retained_genes	minimum_overlapping_genes	maximum_overlapping_genes
+B2__Endothelial	9	7217	8685	7217	8362
+B2__Fibroblast	9	13221	14000	13152	13421
+B2__Myeloid	8	8321	10873	8321	9621

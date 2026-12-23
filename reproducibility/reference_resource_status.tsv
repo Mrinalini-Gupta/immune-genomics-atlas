@@ -1,0 +1,12 @@
+resource	observed_version	evidence	status	analysis_specific_use
+Reactome	98	Matching before-and-after release records	LOCAL_RELEASE_OBSERVED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+Gene Ontology	2025-07-22	Ontology data-version header	LOCAL_RELEASE_OBSERVED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+Human GO annotations	GAF 2.2; generated 2025-07-24	Annotation header; mixed upstream release dates	LOCAL_RELEASE_OBSERVED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+Ensembl	75; GRCh37.p13	Local release filename and assembly header	LOCAL_FILENAME_AND_ASSEMBLY_OBSERVED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+GENCODE	47; Ensembl 113; GRCh38.p14	GTF header and historical reference report	LOCAL_RELEASE_OBSERVED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+1000 Genomes	Phase 3 v5b 20130502; GRCh37	Historical acquisition report	LOCAL_RELEASE_OBSERVED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+PANTHER	19.0	GO annotation component header	LOCAL_COMPONENT_VERSION_OBSERVED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+HGNC	Exact release unresolved	Local mapping resource recovered	VERSION_REVIEW_REQUIRED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+ENCODE	Exact release unresolved	Historical acquisition and analysis evidence	VERSION_REVIEW_REQUIRED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+Open Targets	Exact release unresolved	Historical acquisition and analysis evidence	VERSION_REVIEW_REQUIRED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION
+Regulatory signatures	Exact release unresolved	Historical analysis evidence	VERSION_REVIEW_REQUIRED	REQUIRES_ANALYSIS_SPECIFIC_RECONCILIATION

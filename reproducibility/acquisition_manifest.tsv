@@ -1,0 +1,2 @@
+input_id	accession	genome_assembly	filename	source_url	bytes	sha256	historical_identity	remote_download_status
+GWAS_RAW	GCST90132223	GRCh37	GCST90132223_buildGRCh37.tsv.gz	https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90132001-GCST90133000/GCST90132223/GCST90132223_buildGRCh37.tsv.gz	323861720	bce30ae497edda9201d8a03fd02798f57bd8cede608a5684f83c5f7380510615	MATCHED_HISTORICAL_SHA256	NOT_TESTED

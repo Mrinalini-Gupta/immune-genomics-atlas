@@ -1,0 +1,81 @@
+schema_version: 1
+
+project: immune-genomics-atlas
+
+datasets:
+
+  - accession: GSE89408
+    repository: NCBI GEO
+    modality: bulk RNA sequencing
+    tissue: synovium
+    application: bulk transcriptomic inference
+    source_url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89408
+    raw_data_redistributed: false
+    derived_results_review: required
+
+  - accession: GSE200815
+    repository: NCBI GEO
+    modality: single-cell RNA sequencing
+    tissue: synovium
+    application: rheumatoid versus psoriatic arthritis
+    source_url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200815
+    raw_data_redistributed: false
+    derived_results_review: required
+
+  - accession: GSE246416
+    repository: NCBI GEO
+    modality: single-cell RNA sequencing
+    tissue: synovium
+    application: selected healthy-control captures
+    source_url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246416
+    raw_data_redistributed: false
+    derived_results_review: required
+
+  - accession: GCST90132223
+    repository: NHGRI-EBI GWAS Catalog
+    modality: genome-wide association summary statistics
+    trait: rheumatoid arthritis
+    analysis_genome_assembly: GRCh37
+    source_url: https://www.ebi.ac.uk/gwas/studies/GCST90132223
+    complete_summary_statistics_redistributed: false
+    derived_results_review: required
+
+reference_resources:
+
+  - name: Gene Ontology
+    url: https://geneontology.org/
+    licence_url: https://geneontology.org/docs/go-citation-policy/
+    exact_historical_release: not_reconciled
+
+  - name: Reactome
+    url: https://reactome.org/
+    licence_url: https://reactome.org/license/
+    exact_historical_release: not_reconciled
+
+  - name: Ensembl
+    url: https://www.ensembl.org/
+    exact_historical_release: not_reconciled
+
+  - name: ENCODE
+    url: https://www.encodeproject.org/
+    exact_historical_release: not_reconciled
+
+  - name: Open Targets
+    url: https://platform.opentargets.org/
+    licence_url: https://platform-docs.opentargets.org/licence
+    exact_historical_release: not_reconciled
+
+publication_policy:
+
+  raw_data: excluded
+  individual_expression_matrices: excluded
+  sample_specific_metadata: excluded
+  private_checkpoints: excluded
+  aggregate_results: subject_to_source_conditions
+
+provenance_note: >
+  This manifest records primary dataset accessions and reference
+  resource identities. It is not a complete acquisition ledger.
+  Original retrieval dates, file checksums, exact resource
+  releases and study-specific usage conditions require
+  reconciliation with historical acquisition records.

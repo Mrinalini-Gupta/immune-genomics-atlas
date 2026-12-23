@@ -1,0 +1,37 @@
+annotation	database	direction	term_id	term_name	NES	native_FDR	pooled_FDR	pooled_supported
+Endothelial	GO_BP	negative	GO:0045444	fat cell differentiation	-2.10648054078172	0.0054619342922831	0.0004795016599422	TRUE
+Endothelial	GO_BP	negative	GO:0051385	response to mineralocorticoid	-2.10389691874894	0.0269378517923973	0.0045396839321127	TRUE
+Endothelial	GO_BP	negative	GO:0007622	rhythmic behavior	-2.00805393704788	0.0490732172439927	0.0105247897187772	TRUE
+Fibroblast	GO_BP	negative	GO:0051056	regulation of small GTPase mediated signal transduction	-2.26816129689234	3.48142857142857e-08	2.18275e-08	TRUE
+Fibroblast	GO_BP	negative	GO:0045321	leukocyte activation	-1.93901634314444	8.87594424484404e-08	7.01303805512849e-08	TRUE
+Fibroblast	GO_BP	negative	GO:0098657	import into cell	-1.87121334428878	1.4162377933627e-07	1.14881478221906e-07	TRUE
+Myeloid	GO_BP	negative	GO:0048514	blood vessel morphogenesis	-2.16502262165426	7.27833333333333e-08	2.18275e-08	TRUE
+Myeloid	GO_BP	negative	GO:0007155	cell adhesion	-2.08987953679445	7.27833333333333e-08	2.18275e-08	TRUE
+Myeloid	GO_BP	negative	GO:0035295	tube development	-2.06767733468791	7.27833333333333e-08	2.18275e-08	TRUE
+Endothelial	Reactome	negative	R-HSA-9031628	NGF-stimulated transcription	-2.18514807747163	0.0004603747349655	0.0010902670812019	TRUE
+Endothelial	Reactome	negative	R-HSA-877300	Interferon gamma signaling	-1.93698858239746	0.002351517679089	0.0047222705492232	TRUE
+Endothelial	Reactome	negative	R-HSA-909733	Interferon alpha/beta signaling	-1.92279738380393	0.0028354316504009	0.0056186512101896	TRUE
+Fibroblast	Reactome	negative	R-HSA-372790	Signaling by GPCR	-2.12607321067152	2.51186440677966e-09	2.18275e-08	TRUE
+Fibroblast	Reactome	negative	R-HSA-9013149	RAC1 GTPase cycle	-2.01399737102791	8.05834130061848e-06	4.84356385388942e-05	TRUE
+Fibroblast	Reactome	negative	R-HSA-1483255	PI Metabolism	-2.23544158335024	9.33525369040794e-06	5.52130443559674e-05	TRUE
+Myeloid	Reactome	negative	R-HSA-1474244	Extracellular matrix organization	-2.07006784153332	4.12822078263284e-05	1.81349937386277e-05	TRUE
+Myeloid	Reactome	negative	R-HSA-3000171	Non-integrin membrane-ECM interactions	-2.15790327068345	0.0015127263334096	0.0008732030814973	TRUE
+Myeloid	Reactome	negative	R-HSA-381426	Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs)	-2.04771499806428	0.0019783156825333	0.0011699541783516	TRUE
+Endothelial	GO_BP	positive	GO:0010498	proteasomal protein catabolic process	1.87823345775927	2.39224148854877e-05	7.9361135461821e-07	TRUE
+Endothelial	GO_BP	positive	GO:0031647	regulation of protein stability	1.85296802817286	0.0003349686688879	1.45920127332114e-05	TRUE
+Endothelial	GO_BP	positive	GO:1902600	proton transmembrane transport	2.10226628397935	0.0004617897365091	3.37579058700153e-05	TRUE
+Fibroblast	GO_BP	positive	GO:0002181	cytoplasmic translation	3.31372818847553	3.48142857142857e-08	2.18275e-08	TRUE
+Fibroblast	GO_BP	positive	GO:0006412	translation	3.13442714305303	3.48142857142857e-08	2.18275e-08	TRUE
+Fibroblast	GO_BP	positive	GO:0042254	ribosome biogenesis	2.85580207585611	3.48142857142857e-08	2.18275e-08	TRUE
+Myeloid	GO_BP	positive	GO:0043632	modification-dependent macromolecule catabolic process	1.78661383029447	2.44895689972647e-06	7.59105649365017e-07	TRUE
+Myeloid	GO_BP	positive	GO:0006914	autophagy	1.7544896137512	0.0001196202104904	5.68115372285603e-05	TRUE
+Myeloid	GO_BP	positive	GO:0016050	vesicle organization	1.77248231856274	0.0001752172633342	9.06407260882617e-05	TRUE
+Endothelial	Reactome	positive	R-HSA-5607761	Dectin-1 mediated noncanonical NF-kB signaling	2.42008853968504	2.23530349172634e-05	3.09636125926838e-06	TRUE
+Endothelial	Reactome	positive	R-HSA-351202	Metabolism of polyamines	2.39436125786348	2.23530349172634e-05	3.9675171698257e-06	TRUE
+Endothelial	Reactome	positive	R-HSA-4086400	PCP/CE pathway	2.25828430016054	2.58605565148714e-05	2.53331583186798e-05	TRUE
+Fibroblast	Reactome	positive	R-HSA-72689	Formation of a pool of free 40S subunits	3.5514954514465	2.51186440677966e-09	2.18275e-08	TRUE
+Fibroblast	Reactome	positive	R-HSA-72766	Translation	3.50618876421815	2.51186440677966e-09	2.18275e-08	TRUE
+Fibroblast	Reactome	positive	R-HSA-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	3.37214301645362	2.51186440677966e-09	2.18275e-08	TRUE
+Myeloid	Reactome	positive	R-HSA-6798695	Neutrophil degranulation	2.00285391772204	1.381e-07	2.18275e-08	TRUE
+Myeloid	Reactome	positive	R-HSA-9612973	Autophagy	2.17396240351271	5.93854761627796e-06	1.10426074962139e-06	TRUE
+Myeloid	Reactome	positive	R-HSA-9755511	KEAP1-NFE2L2 pathway	2.25490752924056	9.63978716660259e-06	3.04724771005095e-06	TRUE

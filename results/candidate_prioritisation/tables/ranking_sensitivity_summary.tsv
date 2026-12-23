@@ -1,0 +1,7 @@
+scenario_1	scenario_2	common_ranked_genes	spearman_rank_concordance	top_set_1	top_set_2	shared_top_candidates	top_candidate_Jaccard
+local_transcriptomic	balanced	458	0.9219536754818822	30	25	24	0.7741935483870968
+local_transcriptomic	genetic_emphasis	458	0.8875506543983523	30	25	21	0.6176470588235294
+local_transcriptomic	MHC_exclusion	458	0.9219536754818822	30	25	24	0.7741935483870968
+balanced	genetic_emphasis	458	0.9837488366694679	25	25	22	0.7857142857142857
+balanced	MHC_exclusion	458	1.0	25	25	25	1.0
+genetic_emphasis	MHC_exclusion	458	0.9837488366694679	25	25	22	0.7857142857142857

@@ -1,0 +1,5 @@
+method	threshold	family_size	unavailable_FDR	zero_FDR	nonfinite_effect
+DESeq2	0.5	20177	289	0	0
+limma	0.5	20177	0	0	0
+DESeq2	1	20177	289	0	0
+limma	1	20177	0	0	0

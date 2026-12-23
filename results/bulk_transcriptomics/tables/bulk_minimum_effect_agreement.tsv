@@ -1,0 +1,4 @@
+threshold	jointly_evaluable	limma_discoveries	DESeq2_discoveries	shared_discoveries	shared_directional_discoveries	opposite_direction_discoveries	discovery_Jaccard	effect_spearman
+0	19888	14052	14626	13252	13246	6	0.859069104109944	0.960711323086688
+0.5	19888	7305	7910	6395	6395	0	0.725056689342404	0.960711323086688
+1	19888	1990	3257	1744	1744	0	0.497858978018841	0.960711323086688

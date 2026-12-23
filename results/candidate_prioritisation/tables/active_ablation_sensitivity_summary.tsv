@@ -1,0 +1,10 @@
+scenario	common_genes	spearman_rank_correlation	balanced_top_set	ablated_top_set	shared_top_candidates	top25_Jaccard	genes_leaving_top_set	genes_entering_top_set	genes_with_changed_rank	median_absolute_rank_change	maximum_absolute_rank_change
+Balanced	458	1	25	25	25	1	0	0	0	0	0
+No_pathway	458	0.817569234357817	25	25	11	0.282051282051282	14	14	457	29	190
+No_expression	458	1	25	25	25	1	0	0	0	0	0
+No_stability	458	0.91255078272086	25	25	23	0.851851851851852	2	2	448	15	317
+No_regulatory	458	0.820995100749748	25	25	7	0.162790697674419	18	18	441	31	335
+No_local_genetics	458	0.996458097745787	25	25	23	0.851851851851852	2	2	293	1	181
+No_external_disease	458	0.940663062660112	25	30	24	0.774193548387097	1	6	454	32	179
+No_local_genetics_or_external	458	0.923077672704874	25	28	22	0.709677419354839	3	6	456	34	320
+Transcriptomic_only	458	0.556138991640653	25	25	7	0.162790697674419	18	18	456	90	382

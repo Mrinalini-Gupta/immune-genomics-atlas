@@ -1,0 +1,5 @@
+contrast	label	cases	controls	tested_features	local_discoveries	pooled_discoveries	local_fraction	pooled_fraction	higher_in_case	lower_in_case
+C01_early_RA_vs_healthy	Early RA vs healthy	57	25	19668	13534	13316	0.68812283912955	0.67703884482408	6714	6820
+C02_established_RA_vs_healthy	Established RA vs healthy	83	25	20134	14603	14321	0.725290553292937	0.711284394556472	7571	7032
+C03_established_vs_early_RA	Established vs early RA	83	57	19835	1896	4204	0.0955886059994958	0.211948575749937	1223	673
+C04_all_RA_vs_OA	RA vs osteoarthritis	140	14	20463	13442	13254	0.656892928700582	0.647705615012461	6782	6660

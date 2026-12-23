@@ -1,0 +1,2 @@
+discordant_features	median_DESeq2_absolute_effect	median_limma_absolute_effect	maximum_group_zero_fraction	edgeR_agrees_with_DESeq2	edgeR_agrees_with_limma
+6	1.88554399965592	0.873140777883475	0.628571428571429	6	0

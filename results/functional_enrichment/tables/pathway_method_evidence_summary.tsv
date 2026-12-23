@@ -1,0 +1,31 @@
+annotation	database	method	records	evaluable	discoveries
+Endothelial	GO_BP	Native GSEA	4049	4049	39
+Endothelial	GO_BP	Pooled GSEA	4049	4049	112
+Endothelial	GO_BP	CAMERA	4049	4049	0
+Endothelial	GO_BP	limma GSEA	4049	4049	31
+Endothelial	GO_BP	Directional ORA	4049	4049	0
+Fibroblast	GO_BP	Native GSEA	4874	4874	365
+Fibroblast	GO_BP	Pooled GSEA	4874	4874	365
+Fibroblast	GO_BP	CAMERA	4874	4874	74
+Fibroblast	GO_BP	limma GSEA	4874	4874	265
+Fibroblast	GO_BP	Directional ORA	4874	4874	0
+Myeloid	GO_BP	Native GSEA	4367	4367	235
+Myeloid	GO_BP	Pooled GSEA	4367	4367	272
+Myeloid	GO_BP	CAMERA	4367	4367	18
+Myeloid	GO_BP	limma GSEA	4367	4367	181
+Myeloid	GO_BP	Directional ORA	4367	4367	14
+Endothelial	Reactome	Native GSEA	1309	1309	158
+Endothelial	Reactome	Pooled GSEA	1309	1309	146
+Endothelial	Reactome	CAMERA	1309	1309	94
+Endothelial	Reactome	limma GSEA	1309	1309	142
+Endothelial	Reactome	Directional ORA	1309	1309	0
+Fibroblast	Reactome	Native GSEA	1482	1482	340
+Fibroblast	Reactome	Pooled GSEA	1482	1482	277
+Fibroblast	Reactome	CAMERA	1482	1482	230
+Fibroblast	Reactome	limma GSEA	1482	1482	324
+Fibroblast	Reactome	Directional ORA	1482	1482	0
+Myeloid	Reactome	Native GSEA	1381	1381	137
+Myeloid	Reactome	Pooled GSEA	1381	1381	125
+Myeloid	Reactome	CAMERA	1381	1381	84
+Myeloid	Reactome	limma GSEA	1381	1381	109
+Myeloid	Reactome	Directional ORA	1381	1381	0

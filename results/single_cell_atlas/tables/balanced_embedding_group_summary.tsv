@@ -1,0 +1,4 @@
+disease_group	biological_samples	available_profiles	training_profiles	training_fraction
+HC	5	32492	5000	0.153884032992737
+PsA	5	125617	5000	0.0398035297770206
+RA	4	32737	4000	0.12218590585576

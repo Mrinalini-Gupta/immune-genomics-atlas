@@ -1,0 +1,5 @@
+module	execution_status	scope
+pseudobulk	EXECUTED	Fresh_model_fitting_from_counts
+controlled_QL	EXECUTED	Fresh_modern_and_legacy_QL_fits
+bulk	EXECUTED	Saved_model_object_inference
+candidate	EXECUTED	Score_formula_and_ranking_reconstruction

@@ -1,0 +1,8 @@
+method	minimum_log2FC	tested_features	available_pvalues	unavailable_pvalues	historical_discoveries	fresh_discoveries	identical_discovery_set	maximum_log2FC_difference	maximum_pvalue_difference	maximum_FDR_difference	status
+edgeR_modern_QL	0	20177	20177	0	14885	14885	TRUE	5.32907051820075e-15	5.55111512312578e-16	5.55111512312578e-16	PASS
+limma_voom	0	20177	20177	0	14177	14177	TRUE	0	0	0	PASS
+limma_voom	0.5	20177	20177	0	7380	7380	TRUE	0	0	0	PASS
+limma_voom	1	20177	20177	0	2023	2023	TRUE	0	0	0	PASS
+DESeq2	0	20177	19888	289	14626	14626	TRUE	0	0	0	PASS
+DESeq2	0.5	20177	19888	289	7910	7910	TRUE	0	0	0	PASS
+DESeq2	1	20177	19888	289	3257	3257	TRUE	0	0	0	PASS

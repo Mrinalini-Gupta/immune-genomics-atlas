@@ -1,0 +1,5 @@
+database	direction	primary_significant	robust_GSEA	ORA_supported
+GO_BP	higher	187	132	100
+GO_BP	lower	48	35	23
+Reactome	higher	208	184	52
+Reactome	lower	45	38	25

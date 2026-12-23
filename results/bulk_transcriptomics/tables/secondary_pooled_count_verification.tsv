@@ -1,0 +1,5 @@
+contrast	tested	historical_local	recomputed_local	historical_pooled	recomputed_pooled	local_match	pooled_match
+C01_early_RA_vs_healthy	19668	13534	13534	13316	13316	TRUE	TRUE
+C02_established_RA_vs_healthy	20134	14603	14603	14321	14321	TRUE	TRUE
+C03_established_vs_early_RA	19835	1896	1896	4204	4204	TRUE	TRUE
+C04_all_RA_vs_OA	20463	13442	13442	13254	13254	TRUE	TRUE

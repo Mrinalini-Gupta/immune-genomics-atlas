@@ -1,0 +1,6 @@
+accession	validation_scope	status	records
+GSE200815	Outer_archive_members	MATCHED_ARCHIVE_MEMBER	27
+GSE246416	Outer_archive_members	MATCHED_ARCHIVE_MEMBER	5
+GSE246416	Nested_archive_members	MATCHED_NESTED_MEMBER	15
+GSE200815	Sparse_matrix_dimensions	DIMENSIONS_MATCH	9
+GSE246416	Sparse_matrix_dimensions	DIMENSIONS_MATCH	5

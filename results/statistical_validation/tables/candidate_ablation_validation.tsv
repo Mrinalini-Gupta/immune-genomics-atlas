@@ -1,0 +1,11 @@
+check	status
+All 540 candidate-lineage records retained	PASS
+All 458 unique genes retained	PASS
+Four historical score formulae reproduced	PASS
+Four historical gene rankings reproduced	PASS
+MHC perturbation activity quantified	PASS
+Nine ranking scenarios evaluated	PASS
+Six individual evidence removals evaluated	PASS
+Gene-level maximum score recalculated	PASS
+Top-25 ties retained	PASS
+No causal or therapeutic validation inferred	PASS

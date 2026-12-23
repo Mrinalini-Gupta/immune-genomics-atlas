@@ -1,0 +1,5 @@
+covariate	standardised_difference
+Age model covariate	1.12856475958523
+Male indicator	-0.354943134552301
+Log10 retained count total	0.549760370114546
+Log10 DESeq2 size factor	0.958072260204717
