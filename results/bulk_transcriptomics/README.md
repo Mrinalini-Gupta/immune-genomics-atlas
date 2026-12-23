@@ -58,7 +58,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Formal bulk minimum-effect discoveries by statistical method. Threshold zero denotes ordinary differential-expression testing.
 
-[Vector PDF](figures/H01_Bulk_formal_minimum_effect.pdf)
+[Vector PNG](figures/H01_Bulk_formal_minimum_effect.png)
 
 ### H02 Bulk directional consensus
 
@@ -66,7 +66,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Same-direction cross-method discoveries on jointly evaluable features. Shared evidence is not independent replication.
 
-[Vector PDF](figures/H02_Bulk_directional_consensus.pdf)
+[Vector PNG](figures/H02_Bulk_directional_consensus.png)
 
 ### H03 Observed vs formal effect
 
@@ -74,7 +74,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Comparison of observed effect filtering with formal minimum-effect hypothesis testing.
 
-[Vector PDF](figures/H03_Observed_vs_formal_effect.pdf)
+[Vector PNG](figures/H03_Observed_vs_formal_effect.png)
 
 ### H05 Historical bulk MA
 
@@ -82,7 +82,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Historical bulk expression-effect estimates against average expression abundance.
 
-[Vector PDF](figures/H05_Historical_bulk_MA.pdf)
+[Vector PNG](figures/H05_Historical_bulk_MA.png)
 
 ### H06 Extreme effect sparsity
 
@@ -90,7 +90,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Extreme DESeq2 effects and observed group-level count sparsity.
 
-[Vector PDF](figures/H06_Extreme_effect_sparsity.pdf)
+[Vector PNG](figures/H06_Extreme_effect_sparsity.png)
 
 ### H07 Extreme effect uncertainty
 
@@ -98,7 +98,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Relationship between estimated effect magnitude and Wald standard error.
 
-[Vector PDF](figures/H07_Extreme_effect_uncertainty.pdf)
+[Vector PNG](figures/H07_Extreme_effect_uncertainty.png)
 
 ### H08 DESeq2 test availability
 
@@ -106,7 +106,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Original DESeq2 test availability and Cook's-filtered records.
 
-[Vector PDF](figures/H08_DESeq2_test_availability.pdf)
+[Vector PNG](figures/H08_DESeq2_test_availability.png)
 
 ### H09 Cohort balance
 
@@ -114,7 +114,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Descriptive age, sex and technical cohort imbalance.
 
-[Vector PDF](figures/H09_Cohort_balance.pdf)
+[Vector PNG](figures/H09_Cohort_balance.png)
 
 ### H11 Abundance stratified discoveries
 
@@ -122,7 +122,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Discovery fractions stratified by average expression abundance.
 
-[Vector PDF](figures/H11_Abundance_stratified_discoveries.pdf)
+[Vector PNG](figures/H11_Abundance_stratified_discoveries.png)
 
 ### H12 Early established RA concordance
 
@@ -130,7 +130,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Early and established RA effect concordance using shared controls.
 
-[Vector PDF](figures/H12_Early_established_RA_concordance.pdf)
+[Vector PNG](figures/H12_Early_established_RA_concordance.png)
 
 ### H13 Direct stage evidence
 
@@ -138,7 +138,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Direct disease-stage evidence within discovery-set categories.
 
-[Vector PDF](figures/H13_Direct_stage_evidence.pdf)
+[Vector PNG](figures/H13_Direct_stage_evidence.png)
 
 ### H14 Secondary contrast summary
 
@@ -146,7 +146,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Within-contrast and pooled BH discoveries across four secondary disease contrasts.
 
-[Vector PDF](figures/H14_Secondary_contrast_summary.pdf)
+[Vector PNG](figures/H14_Secondary_contrast_summary.png)
 
 ### H15 Final bulk formal volcano
 
@@ -154,7 +154,7 @@ of the same cohort, rather than independent replication.
 
 **Figure interpretation.** Formal minimum-effect differential expression. Vertical lines indicate tested minimum-effect thresholds.
 
-[Vector PDF](figures/H15_Final_bulk_formal_volcano.pdf)
+[Vector PNG](figures/H15_Final_bulk_formal_volcano.png)
 
 ## Numerical evidence
 

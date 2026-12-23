@@ -67,7 +67,7 @@ remain outside the established reproduction scope.
 
 ![Research architecture](results/overview/research_architecture.png)
 
-[Vector architecture figure](results/overview/research_architecture.pdf)
+[Vector architecture figure](results/overview/research_architecture.png)
 
 ## Principal findings
 

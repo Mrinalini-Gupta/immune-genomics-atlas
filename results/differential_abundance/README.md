@@ -42,7 +42,7 @@ to establish population-specific disease associations.
 
 **Figure interpretation.** Observed biological-sample abundance effects and omission ranges. Ranges are not confidence intervals.
 
-[Vector PDF](figures/A01_Differential_abundance_effects.pdf)
+[Vector PNG](figures/A01_Differential_abundance_effects.png)
 
 ### A02 Exact permutation distributions
 
@@ -50,7 +50,7 @@ to establish population-specific disease associations.
 
 **Figure interpretation.** Exact disease-label permutation distributions and observed abundance effects.
 
-[Vector PDF](figures/A02_Exact_permutation_distributions.pdf)
+[Vector PNG](figures/A02_Exact_permutation_distributions.png)
 
 ### A03 Differential abundance probabilities
 
@@ -58,7 +58,7 @@ to establish population-specific disease associations.
 
 **Figure interpretation.** Exact permutation probabilities and within-family BH FDR.
 
-[Vector PDF](figures/A03_Differential_abundance_probabilities.pdf)
+[Vector PNG](figures/A03_Differential_abundance_probabilities.png)
 
 ## Numerical evidence
 

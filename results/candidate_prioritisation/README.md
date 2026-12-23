@@ -57,7 +57,7 @@ framework.
 
 **Figure interpretation.** Candidate-lineage evidence-component coverage.
 
-[Vector PDF](figures/I10_Candidate_evidence_coverage.pdf)
+[Vector PNG](figures/I10_Candidate_evidence_coverage.png)
 
 ### I11 Active ablation top25 Jaccard
 
@@ -65,7 +65,7 @@ framework.
 
 **Figure interpretation.** Top-candidate Jaccard similarity after evidence removal.
 
-[Vector PDF](figures/I11_Active_ablation_top25_Jaccard.pdf)
+[Vector PNG](figures/I11_Active_ablation_top25_Jaccard.png)
 
 ### I12 Active ablation rank correlation
 
@@ -73,7 +73,7 @@ framework.
 
 **Figure interpretation.** Global gene-ranking correlation under component ablation.
 
-[Vector PDF](figures/I12_Active_ablation_rank_correlation.pdf)
+[Vector PNG](figures/I12_Active_ablation_rank_correlation.png)
 
 ### I13 Genetic ablation rank displacement
 
@@ -81,7 +81,7 @@ framework.
 
 **Figure interpretation.** Candidate rank displacement after genetic and external disease-evidence removal.
 
-[Vector PDF](figures/I13_Genetic_ablation_rank_displacement.pdf)
+[Vector PNG](figures/I13_Genetic_ablation_rank_displacement.png)
 
 ### I14 Candidate ablation rank heatmap
 
@@ -89,7 +89,7 @@ framework.
 
 **Figure interpretation.** Rank sensitivity of the original balanced top-candidate set.
 
-[Vector PDF](figures/I14_Candidate_ablation_rank_heatmap.pdf)
+[Vector PNG](figures/I14_Candidate_ablation_rank_heatmap.png)
 
 ### T01 Nominal realised score contributions
 
@@ -97,7 +97,7 @@ framework.
 
 **Figure interpretation.** Nominal weights compared with realised aggregate score contributions.
 
-[Vector PDF](figures/T01_Nominal_realised_score_contributions.pdf)
+[Vector PNG](figures/T01_Nominal_realised_score_contributions.png)
 
 ## Numerical evidence
 

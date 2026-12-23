@@ -41,7 +41,7 @@ gene-level concordance across distinct biological settings.
 
 **Figure interpretation.** Matched bulk and synovial expression effects under distinct disease contrasts.
 
-[Vector PDF](figures/C01_Cross_study_gene_concordance.pdf)
+[Vector PNG](figures/C01_Cross_study_gene_concordance.png)
 
 ### C02 Cross study pathway concordance
 
@@ -49,7 +49,7 @@ gene-level concordance across distinct biological settings.
 
 **Figure interpretation.** Matched pathway enrichment-score correlations by cell population and pathway database.
 
-[Vector PDF](figures/C02_Cross_study_pathway_concordance.pdf)
+[Vector PNG](figures/C02_Cross_study_pathway_concordance.png)
 
 ## Numerical evidence
 

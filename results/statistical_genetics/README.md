@@ -56,7 +56,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Full source-wide reported-probability Manhattan plot.
 
-[Vector PDF](figures/I01_Manhattan_reported_full.pdf)
+[Vector PNG](figures/I01_Manhattan_reported_full.png)
 
 ### I02 Manhattan reported MHC excluded
 
@@ -64,7 +64,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Reported association probabilities following broad MHC exclusion.
 
-[Vector PDF](figures/I02_Manhattan_reported_MHC_excluded.pdf)
+[Vector PNG](figures/I02_Manhattan_reported_MHC_excluded.png)
 
 ### I03 Manhattan Wald full
 
@@ -72,7 +72,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Manhattan plot using reconstructed Wald probabilities.
 
-[Vector PDF](figures/I03_Manhattan_Wald_full.pdf)
+[Vector PNG](figures/I03_Manhattan_Wald_full.png)
 
 ### I04 Manhattan Wald MHC excluded
 
@@ -80,7 +80,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Wald association statistics following broad MHC exclusion.
 
-[Vector PDF](figures/I04_Manhattan_Wald_MHC_excluded.pdf)
+[Vector PNG](figures/I04_Manhattan_Wald_MHC_excluded.png)
 
 ### I05 GWAS QQ full scale
 
@@ -88,7 +88,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Full-scale reported and reconstructed probability quantile plots.
 
-[Vector PDF](figures/I05_GWAS_QQ_full_scale.pdf)
+[Vector PNG](figures/I05_GWAS_QQ_full_scale.png)
 
 ### I06 GWAS QQ central range
 
@@ -96,7 +96,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Central-range QQ display without changing underlying statistics.
 
-[Vector PDF](figures/I06_GWAS_QQ_central_range.pdf)
+[Vector PNG](figures/I06_GWAS_QQ_central_range.png)
 
 ### I07 GWAS probability agreement
 
@@ -104,7 +104,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Reported and complementary Wald log-probability agreement.
 
-[Vector PDF](figures/I07_GWAS_probability_agreement.pdf)
+[Vector PNG](figures/I07_GWAS_probability_agreement.png)
 
 ### I08 GWAS genomic inflation
 
@@ -112,7 +112,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Genomic inflation across alternative MHC exclusion boundaries.
 
-[Vector PDF](figures/I08_GWAS_genomic_inflation.pdf)
+[Vector PNG](figures/I08_GWAS_genomic_inflation.png)
 
 ### I09 Manhattan central range
 
@@ -120,7 +120,7 @@ as ordinary double-precision probabilities.
 
 **Figure interpretation.** Central-range Manhattan display. Extreme observations remain in the full-scale figure.
 
-[Vector PDF](figures/I09_Manhattan_central_range.pdf)
+[Vector PNG](figures/I09_Manhattan_central_range.png)
 
 ## Numerical evidence
 

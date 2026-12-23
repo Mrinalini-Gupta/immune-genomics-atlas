@@ -98,14 +98,14 @@ marker-supported profiles describe alternative levels of annotation
 evidence. These counts are descriptive and do not measure independent
 biological replication. Population-specific panels may overlap.
 
-[Vector PDF](figures/S01_Atlas_annotation_profile_counts.pdf)
+[Vector PNG](figures/S01_Atlas_annotation_profile_counts.png)
 
 ![Annotation fractions](figures/S02_Atlas_annotation_fractions.png)
 
 **Figure interpretation.** Original source fractions are retained
 without assuming identical denominators across annotation methods.
 
-[Vector PDF](figures/S02_Atlas_annotation_fractions.pdf)
+[Vector PNG](figures/S02_Atlas_annotation_fractions.png)
 
 ## Numerical evidence
 

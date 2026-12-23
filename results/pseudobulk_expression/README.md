@@ -49,7 +49,7 @@ TMEM196 remains an exploratory candidate.
 
 **Figure interpretation.** Effect concordance under controlled modern and legacy quasi-likelihood implementations.
 
-[Vector PDF](figures/G01_QL_effect_concordance.pdf)
+[Vector PNG](figures/G01_QL_effect_concordance.png)
 
 ### G02 QL probability concordance
 
@@ -57,7 +57,7 @@ TMEM196 remains an exploratory candidate.
 
 **Figure interpretation.** Probability sensitivity to quasi-likelihood implementation.
 
-[Vector PDF](figures/G02_QL_probability_concordance.pdf)
+[Vector PNG](figures/G02_QL_probability_concordance.png)
 
 ### G03 QL discovery sensitivity
 
@@ -65,7 +65,7 @@ TMEM196 remains an exploratory candidate.
 
 **Figure interpretation.** Historical and controlled-refit local differential-expression discovery counts.
 
-[Vector PDF](figures/G03_QL_discovery_sensitivity.pdf)
+[Vector PNG](figures/G03_QL_discovery_sensitivity.png)
 
 ### G04 Final minimum effect inference
 
@@ -73,7 +73,7 @@ TMEM196 remains an exploratory candidate.
 
 **Figure interpretation.** Formal minimum-effect inference under complementary biological-sample models.
 
-[Vector PDF](figures/G04_Final_minimum_effect_inference.pdf)
+[Vector PNG](figures/G04_Final_minimum_effect_inference.png)
 
 ### G05 Numerical failure diagnostics
 
@@ -81,7 +81,7 @@ TMEM196 remains an exploratory candidate.
 
 **Figure interpretation.** Invalid probability records from excluded edgeR minimum-effect configurations.
 
-[Vector PDF](figures/G05_Numerical_failure_diagnostics.pdf)
+[Vector PNG](figures/G05_Numerical_failure_diagnostics.png)
 
 ### TMEM196 statistical evidence
 
@@ -99,7 +99,7 @@ two are filtered out. No fitting failures occur.
 Historical pooled FDR is not available in the supplied exact
 source tables and is not reconstructed from rounded values.
 
-[Vector PDF](figures/T02_TMEM196_exact_model_evidence.pdf)
+[Vector PNG](figures/T02_TMEM196_exact_model_evidence.png)
 
 ## Numerical evidence
 

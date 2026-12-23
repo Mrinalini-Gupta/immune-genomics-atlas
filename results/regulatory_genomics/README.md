@@ -44,7 +44,7 @@ regulatory activity or causal gene regulation.
 
 **Figure interpretation.** Regulatory direction robustness, distinct from FDR-supported regulatory discovery.
 
-[Vector PDF](figures/R01_Regulatory_direction_robustness.pdf)
+[Vector PNG](figures/R01_Regulatory_direction_robustness.png)
 
 ### R02 Multiomics evidence coverage
 
@@ -52,7 +52,7 @@ regulatory activity or causal gene regulation.
 
 **Figure interpretation.** Coverage of candidate genetic, regulatory and multiomics context.
 
-[Vector PDF](figures/R02_Multiomics_evidence_coverage.pdf)
+[Vector PNG](figures/R02_Multiomics_evidence_coverage.png)
 
 ## Numerical evidence
 

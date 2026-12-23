@@ -44,7 +44,7 @@ discoveries.
 
 **Figure interpretation.** Native pathway discoveries classified as representative or redundant using membership overlap.
 
-[Vector PDF](figures/E01_Pathway_redundancy_reduction.pdf)
+[Vector PNG](figures/E01_Pathway_redundancy_reduction.png)
 
 ### Endothelial representative pathways
 
@@ -52,7 +52,7 @@ discoveries.
 
 Previously selected representative pathway records, displayed on a common NES scale. Positive NES indicates enrichment towards the positive end of the RA-versus-PsA ranking; negative NES indicates the opposite direction. Representatives are not independent discoveries.
 
-[Vector PDF](figures/E02_Endothelial_representative_pathways.pdf)
+[Vector PNG](figures/E02_Endothelial_representative_pathways.png)
 
 ### Fibroblast representative pathways
 
@@ -60,7 +60,7 @@ Previously selected representative pathway records, displayed on a common NES sc
 
 Previously selected representative pathway records, displayed on a common NES scale. Positive NES indicates enrichment towards the positive end of the RA-versus-PsA ranking; negative NES indicates the opposite direction. Representatives are not independent discoveries.
 
-[Vector PDF](figures/E02_Fibroblast_representative_pathways.pdf)
+[Vector PNG](figures/E02_Fibroblast_representative_pathways.png)
 
 ### Myeloid representative pathways
 
@@ -68,7 +68,7 @@ Previously selected representative pathway records, displayed on a common NES sc
 
 Previously selected representative pathway records, displayed on a common NES scale. Positive NES indicates enrichment towards the positive end of the RA-versus-PsA ranking; negative NES indicates the opposite direction. Representatives are not independent discoveries.
 
-[Vector PDF](figures/E02_Myeloid_representative_pathways.pdf)
+[Vector PNG](figures/E02_Myeloid_representative_pathways.png)
 
 ### E03 Pathway method comparison
 
@@ -76,7 +76,7 @@ Previously selected representative pathway records, displayed on a common NES sc
 
 **Figure interpretation.** Functional discovery counts across complementary methods.
 
-[Vector PDF](figures/E03_Pathway_method_comparison.pdf)
+[Vector PNG](figures/E03_Pathway_method_comparison.png)
 
 ## Numerical evidence
 
