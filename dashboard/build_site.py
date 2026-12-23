@@ -95,6 +95,39 @@ def build(output):
             "sha256": sha256(destination)
         })
 
+
+    # Automatic dashboard asset versioning
+    # Change browser asset URLs whenever file content changes.
+
+    html_path = output / "dashboard/index.html"
+    html = html_path.read_text(encoding="utf-8")
+
+    for asset in ["app.js", "styles.css"]:
+
+        asset_path = output / "dashboard/assets" / asset
+
+        version = sha256(asset_path)[:16]
+
+        original = "assets/" + asset
+        versioned = original + "?v=" + version
+
+        assert original in html, original
+
+        html = html.replace(original, versioned)
+
+        print("Versioned:", versioned)
+
+    html_path.write_text(html, encoding="utf-8")
+
+    # Update the manifest for the generated HTML document.
+
+    for record in manifest:
+
+        if record["path"] == "dashboard/index.html":
+
+            record["bytes"] = html_path.stat().st_size
+            record["sha256"] = sha256(html_path)
+
     (output / "index.html").write_text(
         """<!doctype html>
 <html lang="en">
