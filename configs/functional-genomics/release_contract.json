@@ -1,0 +1,75 @@
+{
+  "checkpoints": {
+    "functional_genomics": {
+      "expected_metrics": {
+        "direction_robust_candidate_connections": 222,
+        "eligible_unique_signed_edges": 35924,
+        "primary_FDR_discoveries": 0,
+        "primary_FDR_supported_robust_signatures": 0,
+        "primary_direction_robust_signatures": 495,
+        "primary_regulator_records": 1122,
+        "protected_input_files": 74,
+        "regulator_design_records": 8920,
+        "sample_score_records": 77342,
+        "scientific_figures_generated": 5,
+        "total_regulatory_designs": 24
+      },
+      "manifest_sha256": "5270140789a65f84749809319b9d7dae414ee9c4dc3d5816a02d8ba9ad755219",
+      "protected_inventory_required": true,
+      "published_commit": "a11a74b478da72941260e9bfd7ae8681bd6416ca",
+      "relative_path": "scratch/real-synovial-functional-genomics-Smts3YJW",
+      "status": "real_synovial_functional_genomics_review_ready"
+    },
+    "multiomics": {
+      "expected_metrics": {
+        "ENCODE_cCRE_elements_scanned": 1063878,
+        "GWAS_catalog_association_rows_scanned": 1213683,
+        "PsA_unique_GWAS_variants": 62,
+        "RA_unique_GWAS_variants": 508,
+        "candidate_genes_with_coordinates": 458,
+        "coordinate_eligible_background_genes": 15621,
+        "protected_input_files": 12,
+        "reference_promoter_gene_records": 24815,
+        "scientific_figures_generated": 4,
+        "unique_candidate_genes": 458,
+        "unique_genes_with_all_context_layers": 0,
+        "variant_gene_context_records": 1248
+      },
+      "manifest_sha256": "c478da20d70c42f05e1f94b8ebfddad90b6f3432fbab7957f081ddc349144a12",
+      "protected_inventory_required": true,
+      "published_commit": "a11a74b478da72941260e9bfd7ae8681bd6416ca",
+      "relative_path": "scratch/real-synovial-multiomics-KJ7N2qji",
+      "status": "real_synovial_multiomics_evidence_review_ready"
+    },
+    "target_prioritisation": {
+      "expected_metrics": {
+        "cached_external_API_responses": 71,
+        "exploratory_tier_A_records": 0,
+        "external_PsA_associated_candidate_genes": 73,
+        "external_RA_associated_candidate_genes": 250,
+        "external_target_records_found": 458,
+        "gene_scenario_records": 1832,
+        "original_candidate_gene_lineage_records": 540,
+        "protected_input_files": 6,
+        "robust_top_25_priority_candidates": 21,
+        "scientific_figures_generated": 5,
+        "tractability_annotation_records": 12824,
+        "unique_candidate_genes": 458,
+        "validated_therapeutic_targets": 0,
+        "weighting_scenarios": 4
+      },
+      "manifest_sha256": "7e7095cbe419d05304e1b14f732433aabdd64fcc377785b8e8f64baee9320448",
+      "protected_inventory_required": true,
+      "published_commit": "a11a74b478da72941260e9bfd7ae8681bd6416ca",
+      "relative_path": "scratch/real-synovial-target-prioritisation-MmctbnHh",
+      "status": "real_synovial_target_prioritisation_review_ready"
+    }
+  },
+  "external_reference_data_in_package": false,
+  "full_raw_data_reconstruction_supported": false,
+  "historical_published_commit": "a11a74b478da72941260e9bfd7ae8681bd6416ca",
+  "human_data_in_package": false,
+  "schema_version": 1,
+  "scope": "offline_frozen_evidence_integrity_and_ranking_audit",
+  "software_version": "0.1.0"
+}

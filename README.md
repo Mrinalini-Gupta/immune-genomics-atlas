@@ -542,3 +542,59 @@ or clinical records.
 
 The current workflow verifies frozen local checkpoints.
 It is not an end-to-end raw-data reconstruction pipeline.
+
+
+## Milestone VI — Integrated functional genomics and research software
+
+The Immune Genomics Atlas now includes functional regulatory
+analysis, reference-based multi-omics integration, exploratory
+candidate prioritisation and portable evidence-auditing software.
+
+### Project highlights
+
+| Analysis | Result |
+|---|---:|
+| Exploratory single-cell candidate profiles | 190,846 |
+| Original gene features | 33,538 |
+| Main expression method fits | 93 |
+| Integrated gene-lineage records | 100,614 |
+| Signed regulatory interactions | 35,924 |
+| GWAS associations screened | 1,213,683 |
+| ENCODE regulatory elements screened | 1,063,878 |
+| Exploratory candidate genes | 458 |
+| Consistently high-ranked research priorities | 21 |
+| Validated therapeutic targets | 0 |
+
+### Explore the project
+
+- [Project overview](docs/portfolio/README.md)
+- [Final scientific report](docs/portfolio/scientific_report.md)
+- [Research architecture](docs/portfolio/architecture.md)
+- [Portable Python software](software/iga-evidence/README.md)
+- [Professional portfolio](docs/portfolio/professional_summary.md)
+
+### Quick start
+
+Run synthetic software tests without human research data:
+
+```bash
+python3 -B software/iga-evidence/tests/test_evidence.py
+```
+
+Build the dependency-free Python application:
+
+```bash
+mkdir -p scratch
+python3 -B software/iga-evidence/build_zipapp.py --output scratch/iga-evidence.pyz
+python3 scratch/iga-evidence.pyz --help
+```
+
+Real-data integrity auditing requires the original local
+research checkpoints.
+
+The scientific results are exploratory and do not establish
+causal genes, clinical efficacy or validated therapeutic
+targets.
+
+The repository excludes individual-level human data and
+downloaded external biological reference databases.

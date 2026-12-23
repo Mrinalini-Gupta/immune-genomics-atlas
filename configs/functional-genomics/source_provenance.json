@@ -1,0 +1,26 @@
+{
+  "snapshot_count": 3,
+  "snapshots": [
+    {
+      "exact_source_snapshot": true,
+      "module": "functional_genomics",
+      "original_relative_path": "scratch/real-synovial-functional-genomics-Smts3YJW/run_functional_genomics.py",
+      "repository_path": "src/python/functional_genomics/snapshots/functional_genomics/run_functional_genomics.py",
+      "sha256": "bbfa12c430d9ce801b78aeeb00c7b5b7700d56c5e82df8e261d5a9163953bb55"
+    },
+    {
+      "exact_source_snapshot": true,
+      "module": "multiomics",
+      "original_relative_path": "scratch/real-synovial-multiomics-KJ7N2qji/run_multiomics.py",
+      "repository_path": "src/python/functional_genomics/snapshots/multiomics/run_multiomics.py",
+      "sha256": "d1b31ad4e03bbc814f1ff0fbf0454c0d9e14b6d07e7e14f830c5e576cb250760"
+    },
+    {
+      "exact_source_snapshot": true,
+      "module": "target_prioritisation",
+      "original_relative_path": "scratch/real-synovial-target-prioritisation-MmctbnHh/run_target_prioritisation.py",
+      "repository_path": "src/python/functional_genomics/snapshots/target_prioritisation/run_target_prioritisation.py",
+      "sha256": "e8f3b6ba7ab049afa2a258cf29557f5cdff73e304237c2c67f337e65689546a6"
+    }
+  ]
+}

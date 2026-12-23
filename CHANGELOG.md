@@ -194,3 +194,18 @@ not a published software version or clinical validation.
 - Preserved negative findings and scientific limitations.
 - Added ten synthetic integrity-verification tests.
 - Excluded individual-level human data files and result tables.
+
+
+## Milestone VI — Functional genomics and final research portfolio
+
+- Added signed transcriptional regulatory analysis.
+- Added reference-based GWAS and ENCODE integration.
+- Added Open Targets evidence harmonisation.
+- Added four candidate ranking sensitivity scenarios.
+- Preserved three exact analytical source snapshots.
+- Added iga-evidence version 0.1.0.
+- Added 16 synthetic software unit tests.
+- Independently verified 2,160 weighted scores.
+- Verified 1,832 gene-scenario ranking records.
+- Added the final scientific report and architecture.
+- Preserved negative results and documented limitations.
